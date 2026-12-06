@@ -622,7 +622,9 @@
         {
           "name": "Animaniacs",
           "cover": "https://cdn2.steamgriddb.com/grid/3860fd984bfb595af0b498af6ba01e1f.png",
-          "completed": false
+          "completed": false,
+          "platform": "Sega",
+          "year": ""
         },
         {
           "name": "Judge Dredd",
