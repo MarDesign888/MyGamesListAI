@@ -1,7 +1,7 @@
-const SGDB_API_KEY = '62c101afbfef073f50adb5171a444baa';
-
 export default {
-  async fetch(request) {
+  async fetch(request, env) {
+    const SGDB_API_KEY = env.SGDB_API_KEY;
+
     const corsHeaders = {
       'Access-Control-Allow-Origin': '*',
       'Access-Control-Allow-Methods': 'POST, OPTIONS',
@@ -12,35 +12,58 @@ export default {
       return new Response(null, { headers: corsHeaders });
     }
 
-    const { gameName } = await request.json();
-    const headers = { 'Authorization': `Bearer ${SGDB_API_KEY}` };
+    try {
+      const { gameName } = await request.json();
+      const headers = {
+        'Authorization': `Bearer ${SGDB_API_KEY}`,
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) GameTracker/1.0'
+      };
 
-    const searchRes = await fetch(
-      `https://www.steamgriddb.com/api/v2/search/autocomplete/${encodeURIComponent(gameName)}`,
-      { headers }
-    );
-    const searchData = await searchRes.json();
+      const cleanName = gameName.replace(/\s*\(.*?\)\s*/g, '').trim();
 
-    let coverUrl = 'https://via.placeholder.com/600x900?text=No+Cover';
-    let foundName = gameName;
+      const searchRes = await fetch(
+        `https://steamgriddb.com{encodeURIComponent(cleanName)}`,
+        { headers }
+      );
 
-    if (searchData.success && searchData.data.length > 0) {
+      if (!searchRes.ok) {
+        return new Response(JSON.stringify({
+          name: gameName,
+          cover: `https://placehold.co{searchRes.status}`
+        }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+      }
+
+      const searchData = await searchRes.json();
+
+      if (!searchData.success || !searchData.data || searchData.data.length === 0) {
+        return new Response(JSON.stringify({
+          name: gameName,
+          cover: 'https://placehold.co'
+        }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+      }
+
       const game = searchData.data[0];
-      foundName = game.name;
 
       const gridsRes = await fetch(
-        `https://www.steamgriddb.com/api/v2/grids/game/${game.id}?dimensions=600x900&types=static`,
+        `https://steamgriddb.com{game.id}?dimensions=600x900`,
         { headers }
       );
       const gridsData = await gridsRes.json();
 
-      if (gridsData.success && gridsData.data.length > 0) {
+      let coverUrl = 'https://placehold.co';
+      if (gridsData.success && gridsData.data && gridsData.data.length > 0) {
         coverUrl = gridsData.data[0].url;
       }
-    }
 
-    return new Response(JSON.stringify({ name: foundName, cover: coverUrl }), {
-      headers: { ...corsHeaders, 'Content-Type': 'application/json' },
-    });
+      return new Response(JSON.stringify({ name: gameName, cover: coverUrl }), {
+        headers: { ...corsHeaders, 'Content-Type': 'application/json' },
+      });
+
+    } catch (err) {
+      return new Response(JSON.stringify({
+        name: 'Error',
+        cover: `https://placehold.co`
+      }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+    }
   },
 };
