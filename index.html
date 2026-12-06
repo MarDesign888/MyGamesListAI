@@ -6,429 +6,612 @@
   <title>Мой трекер игр</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>">
   <style>
-    * { box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: #121212;
-      color: #e0e0e0;
-      margin: 0;
-      padding: 20px;
+    :root {
+      --steam-bg: #1b2838;
+      --steam-bg-dark: #171a21;
+      --steam-card: #16202d;
+      --steam-card-hover: #213245;
+      --steam-accent: #66c0f4;
+      --steam-accent-bright: #1a9fff;
+      --steam-green: #5c7e10;
+      --steam-green-bright: #75b022;
+      --steam-text: #c7d5e0;
+      --steam-text-muted: #8f98a0;
+      --steam-border: #2a475e;
+      --hero-opacity: 0.42;
+      --hero-height: 480px;
     }
-    .container { max-width: 1320px; margin: 0 auto; }
 
-    /* Шапка */
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: "Motiva Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--steam-bg);
+      color: var(--steam-text);
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Фоновый Hero-баннер с плавным переходом в цвет фона Steam */
+    .hero-bg-wrap {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--hero-height);
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      transition: height 0.25s ease;
+    }
+
+    .hero-bg-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      opacity: var(--hero-opacity);
+      transition: opacity 0.25s ease, background-image 0.3s ease;
+      display: block;
+    }
+
+    .hero-bg-gradient {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(23, 26, 33, 0.55) 0%, rgba(27, 40, 56, 0.35) 45%, rgba(27, 40, 56, 0.92) 85%, var(--steam-bg) 100%),
+        radial-gradient(ellipse at center top, transparent 40%, var(--steam-bg) 100%);
+    }
+
+    .page-container {
+      position: relative;
+      z-index: 1;
+      max-width: 1520px;
+      margin: 0 auto;
+      padding: 20px 24px 48px;
+    }
+
+    /* Верхняя шапка в стиле Steam */
     .header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 18px;
+      gap: 16px;
       flex-wrap: wrap;
-      gap: 15px;
+      background: rgba(23, 26, 33, 0.88);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--steam-border);
+      padding: 14px 20px;
+      border-radius: 6px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
     }
-    .header h1 { margin: 0; font-size: 24px; white-space: nowrap; }
 
-    /* Верхнее меню навигации между трекерами */
+    .header h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 600;
+      color: #ffffff;
+      letter-spacing: 0.3px;
+      white-space: nowrap;
+    }
+
+    /* Навигационное меню в центре шапки */
     .top-nav {
       display: flex;
       align-items: center;
       gap: 8px;
       flex-wrap: wrap;
-      background: #1a1a1a;
-      padding: 6px 10px;
-      border-radius: 10px;
-      border: 1px solid #2e2e2e;
+      justify-content: center;
+      flex: 1;
     }
-    .nav-link {
-      color: #cccccc;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 500;
-      padding: 6px 12px;
-      border-radius: 6px;
-      transition: 0.2s;
+
+    .nav-item {
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      background: rgba(42, 71, 94, 0.55);
+      border: 1px solid var(--steam-border);
+      color: var(--steam-text);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.2s;
     }
-    .nav-link:hover {
-      background: #2b2b2b;
-      color: #fff;
+
+    .nav-item:hover {
+      background: var(--steam-accent);
+      color: #0e141b;
+      border-color: var(--steam-accent);
     }
-    .nav-link.active {
-      background: #0066cc;
-      color: #fff;
+
+    .nav-item.active {
+      background: linear-gradient(90deg, #06bfff 0%, #2d73ff 100%);
+      color: #ffffff;
+      border-color: transparent;
+      font-weight: 600;
     }
-    .nav-item-wrap {
-      display: inline-flex;
-      align-items: center;
-      background: #232323;
-      border-radius: 6px;
-      padding-right: 4px;
-    }
-    .nav-del-btn {
+
+    .nav-mini-btn {
       background: transparent;
       border: none;
-      color: #888;
+      color: inherit;
       cursor: pointer;
-      font-size: 13px;
-      padding: 2px 5px;
-      border-radius: 4px;
+      font-size: 11px;
+      padding: 0 2px;
+      opacity: 0.75;
     }
-    .nav-del-btn:hover { color: #ff5555; background: rgba(255,85,85,0.15); }
-    .nav-add-btn {
-      background: #282828;
-      color: #66b2ff;
-      border: 1px dashed #444;
-      padding: 5px 10px;
-      border-radius: 6px;
-      font-size: 13px;
-      cursor: pointer;
-    }
-    .nav-add-btn:hover { background: #333; border-color: #66b2ff; }
+    .nav-mini-btn:hover { opacity: 1; }
 
     .header-actions {
       display: flex;
-      gap: 10px;
       align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
     }
 
-    /* Прогресс-бар */
-    .stats-bar {
-      background: #1e1e1e;
-      border: 1px solid #333;
-      border-radius: 10px;
-      padding: 14px 18px;
-      margin-bottom: 20px;
-    }
-    .stats-info {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 8px;
-      font-size: 14px;
-      font-weight: 500;
-    }
-    .progress-track {
-      width: 100%;
-      height: 8px;
-      background: #2c2c2c;
+    button, .btn {
+      background: rgba(103, 193, 245, 0.18);
+      color: var(--steam-accent);
+      border: 1px solid rgba(103, 193, 245, 0.35);
+      padding: 7px 13px;
       border-radius: 4px;
-      overflow: hidden;
-    }
-    .progress-fill {
-      height: 100%;
-      background: #28a745;
-      width: 0%;
-      transition: width 0.3s ease;
-    }
-
-    /* Кнопки и инпуты */
-    button {
-      background: #2b2b2b;
-      color: #fff;
-      border: 1px solid #444;
-      padding: 8px 14px;
-      border-radius: 6px;
       cursor: pointer;
-      font-size: 14px;
-      transition: background 0.2s, border-color 0.2s;
-    }
-    button:hover { background: #3a3a3a; }
-    .btn-primary { background: #0066cc; border-color: #0066cc; }
-    .btn-primary:hover { background: #0052a3; }
-    .btn-success { background: #28a745; border-color: #28a745; }
-    .btn-success:hover { background: #218838; }
-    .btn-danger { background: #8b2020; border-color: #a32626; }
-    .btn-danger:hover { background: #a82828; }
-    .btn-link {
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.18s ease;
+      text-decoration: none;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: #2b2b2b;
-      color: #fff;
-      border: 1px solid #444;
-      padding: 8px 14px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-size: 14px;
-    }
-    .btn-link:hover { background: #3a3a3a; }
-
-    input[type="text"], input[type="file"], select {
-      background: #1a1a1a;
-      color: #fff;
-      border: 1px solid #444;
-      padding: 8px 12px;
-      border-radius: 6px;
-      font-size: 14px;
     }
 
-    /* Панель автора */
+    button:hover, .btn:hover {
+      background: var(--steam-accent);
+      color: #171a21;
+      border-color: var(--steam-accent);
+    }
+
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .primary-btn {
+      background: linear-gradient(90deg, #06bfff 0%, #2d73ff 100%);
+      color: #ffffff;
+      border: none;
+      font-weight: 600;
+    }
+    .primary-btn:hover {
+      background: linear-gradient(90deg, #33ccff 0%, #4d88ff 100%);
+      color: #ffffff;
+    }
+
+    .danger-btn {
+      background: rgba(180, 45, 45, 0.25);
+      color: #ff8a8a;
+      border-color: rgba(220, 70, 70, 0.45);
+    }
+    .danger-btn:hover {
+      background: #c93b3b;
+      color: #ffffff;
+      border-color: #c93b3b;
+    }
+
+    /* Панель общего прогресса */
+    .stats-bar {
+      background: rgba(23, 26, 33, 0.78);
+      backdrop-filter: blur(6px);
+      border: 1px solid var(--steam-border);
+      border-radius: 6px;
+      padding: 12px 18px;
+      margin-bottom: 18px;
+    }
+
+    .stats-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: #0e141b;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid rgba(102, 192, 244, 0.2);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--steam-green) 0%, var(--steam-green-bright) 100%);
+      transition: width 0.35s ease;
+    }
+
+    /* Панель администратора */
     .admin-panel {
-      background: #1e1e1e;
-      padding: 16px;
-      border-radius: 10px;
-      margin-bottom: 20px;
       display: none;
-      border: 1px solid #333;
       flex-direction: column;
       gap: 12px;
+      background: rgba(22, 32, 45, 0.92);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--steam-accent);
+      border-radius: 6px;
+      padding: 16px 18px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
     }
+
     .admin-panel.visible { display: flex; }
+
     .admin-row {
       display: flex;
+      align-items: center;
       gap: 10px;
       flex-wrap: wrap;
-      align-items: center;
     }
+
     .admin-row-label {
       font-size: 13px;
-      color: #aaa;
-      min-width: 125px;
-      font-weight: 500;
+      font-weight: 600;
+      color: var(--steam-accent);
+      min-width: 135px;
     }
+
+    input[type="text"], select {
+      background: #0e141b;
+      border: 1px solid var(--steam-border);
+      color: #ffffff;
+      padding: 8px 12px;
+      border-radius: 4px;
+      font-size: 13px;
+      outline: none;
+    }
+
+    input[type="text"]:focus, select:focus {
+      border-color: var(--steam-accent);
+    }
+
     #tabNameInput {
       width: 420px;
       max-width: 100%;
     }
-    #singleGameName {
-      width: 280px;
-      max-width: 100%;
-    }
-    #singleGamePlatform {
-      width: 160px;
-    }
-    .status-msg { font-size: 13px; color: #aaa; }
 
-    /* Вкладки */
+    /* Слайдеры настройки Hero-фона */
+    .hero-controls {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      background: rgba(14, 20, 27, 0.65);
+      padding: 8px 14px;
+      border-radius: 4px;
+      border: 1px solid rgba(42, 71, 94, 0.7);
+      font-size: 12px;
+      color: var(--steam-text);
+    }
+
+    .hero-control-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    input[type="range"] {
+      accent-color: var(--steam-accent);
+      cursor: pointer;
+    }
+
+    /* Вкладки списков */
     .tabs {
       display: flex;
-      gap: 8px;
-      margin-bottom: 14px;
+      gap: 6px;
       flex-wrap: wrap;
-      border-bottom: 1px solid #333;
-      padding-bottom: 10px;
-    }
-    .tab {
-      padding: 8px 16px;
-      background: #1e1e1e;
-      border-radius: 6px;
-      cursor: pointer;
-      border: 1px solid transparent;
-      font-size: 14px;
-      user-select: none;
-    }
-    .tab:hover { background: #292929; }
-    .tab.active {
-      background: #0066cc;
-      color: #fff;
+      margin-bottom: 14px;
+      border-bottom: 2px solid var(--steam-border);
+      padding-bottom: 8px;
     }
 
-    /* Панель управления списком */
-    .controls-bar {
+    .tab {
+      background: rgba(42, 71, 94, 0.45);
+      color: var(--steam-text);
+      border: 1px solid transparent;
+      padding: 8px 16px;
+      border-radius: 4px 4px 0 0;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+
+    .tab:hover {
+      background: rgba(102, 192, 244, 0.2);
+      color: #ffffff;
+    }
+
+    .tab.active {
+      background: var(--steam-accent);
+      color: #171a21;
+      font-weight: 700;
+    }
+
+    /* Панель поиска, фильтров и управления списком */
+    .toolbar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 18px;
+      gap: 12px;
       flex-wrap: wrap;
-      gap: 10px;
-      background: #1a1a1a;
+      background: rgba(23, 26, 33, 0.75);
       padding: 10px 14px;
-      border-radius: 8px;
-      border: 1px solid #2c2c2c;
+      border-radius: 6px;
+      border: 1px solid var(--steam-border);
+      margin-bottom: 20px;
     }
-    .controls-group {
+
+    .toolbar-left, .toolbar-right {
       display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
       align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
     }
-    .search-input {
-      width: 230px;
-      max-width: 100%;
-    }
+
     .checkbox-label {
       display: inline-flex;
       align-items: center;
       gap: 6px;
       font-size: 13px;
-      color: #ccc;
+      color: var(--steam-text);
       cursor: pointer;
       user-select: none;
     }
 
-    /* Сетка карточек */
-    .games-grid {
+    /* Сетка карточек: ровно 6 штук в ряд на широких экранах */
+    .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 16px;
     }
-    .game-card {
-      background: #1e1e1e;
-      border-radius: 8px;
+
+    @media (max-width: 1280px) {
+      .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    /* Карточка игры в стиле Steam */
+    .card {
+      background: linear-gradient(180deg, #16202d 0%, #1b2838 100%);
+      border: 1px solid var(--steam-border);
+      border-radius: 4px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      border: 1px solid #2c2c2c;
-      transition: transform 0.2s, border-color 0.2s;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
     }
-    .game-card:hover { transform: translateY(-4px); border-color: #444; }
 
-    /* Обложка */
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--steam-accent);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.65);
+    }
+
     .cover-wrap {
       position: relative;
       width: 100%;
       aspect-ratio: 2 / 3;
-      background: #141414;
+      background: #0e141b;
       overflow: hidden;
     }
-    .cover-wrap.has-gameplay { cursor: pointer; }
+
+    .cover-wrap.has-gameplay {
+      cursor: pointer;
+    }
+
     .cover-wrap img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
-      transition: filter 0.3s ease, opacity 0.2s ease;
+      transition: filter 0.25s ease, transform 0.25s ease;
     }
 
-    /* Пройденные игры */
-    .game-card.completed .cover-wrap img {
-      filter: brightness(0.32) grayscale(35%);
+    /* Затемнение пройденных игр + яркость при наведении */
+    .card.completed .cover-wrap img {
+      filter: brightness(0.32) saturate(0.75);
     }
-    .game-card.completed:hover .cover-wrap img {
-      filter: brightness(1) grayscale(0%);
+
+    .card.completed:hover .cover-wrap img {
+      filter: brightness(1) saturate(1);
     }
+
     .completed-badge {
       position: absolute;
       top: 10px;
       left: 10px;
-      background: rgba(40, 167, 69, 0.94);
-      color: #fff;
+      background: linear-gradient(90deg, var(--steam-green) 0%, var(--steam-green-bright) 100%);
+      color: #ffffff;
       font-size: 11px;
       font-weight: 700;
-      padding: 4px 9px;
-      border-radius: 4px;
-      letter-spacing: 0.4px;
-      z-index: 3;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
+      padding: 4px 8px;
+      border-radius: 3px;
+      letter-spacing: 0.5px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+      z-index: 2;
       pointer-events: none;
     }
 
-    /* Всплывающий комментарий при наведении на карточку */
+    /* Всплывающий комментарий при наведении на обложку */
     .comment-overlay {
       position: absolute;
       inset: 0;
-      background: rgba(12, 12, 12, 0.88);
-      color: #f0f0f0;
+      background: rgba(14, 20, 27, 0.92);
+      color: #e5eef5;
       padding: 14px;
+      font-size: 12.5px;
+      line-height: 1.45;
+      opacity: 0;
+      transition: opacity 0.22s ease;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      font-size: 13px;
-      line-height: 1.45;
-      opacity: 0;
-      transition: opacity 0.2s ease;
-      z-index: 2;
-      pointer-events: none;
       overflow-y: auto;
+      z-index: 3;
+      pointer-events: none;
     }
-    .game-card:hover .comment-overlay {
+
+    .cover-wrap:hover .comment-overlay {
       opacity: 1;
     }
 
-    /* Нижняя часть карточки */
     .card-info {
-      padding: 12px;
+      padding: 10px 10px 8px;
       display: flex;
       flex-direction: column;
-      flex-grow: 1;
-      justify-content: space-between;
-      gap: 8px;
+      gap: 6px;
+      flex: 1;
     }
+
     .game-title {
+      font-size: 13.5px;
       font-weight: 600;
-      font-size: 14px;
-      line-height: 1.35;
-      word-break: break-word;
+      color: #ffffff;
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
-    .game-meta {
+
+    .meta-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 5px;
-      margin-top: 5px;
+      gap: 4px;
+      margin-top: auto;
     }
-    .meta-badge {
-      font-size: 11px;
-      background: #2a2a2a;
-      color: #bbb;
-      padding: 2px 7px;
-      border-radius: 4px;
-      border: 1px solid #383838;
-    }
-    .meta-badge.tab-badge {
-      background: #17365d;
-      color: #8cc2ff;
-      border-color: #24508a;
-    }
-    .note-indicator {
-      font-size: 12px;
-      color: #9e9e9e;
-      margin-top: 6px;
-    }
-    .game-link {
-      display: inline-block;
-      margin-top: 5px;
-      font-size: 12px;
-      color: #66b2ff;
-      text-decoration: none;
-      word-break: break-all;
-    }
-    .game-link:hover { text-decoration: underline; }
 
-    /* Кнопки редактирования ПОД карточкой (внутри нижней панели) */
+    .badge {
+      background: rgba(102, 192, 244, 0.14);
+      color: var(--steam-accent);
+      border: 1px solid rgba(102, 192, 244, 0.25);
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 3px;
+    }
+
+    .tab-badge {
+      background: rgba(45, 115, 255, 0.25);
+      color: #8ab4ff;
+      border-color: rgba(45, 115, 255, 0.45);
+    }
+
+    .note-indicator {
+      font-size: 11.5px;
+      color: var(--steam-text-muted);
+    }
+
+    .game-link {
+      font-size: 12px;
+      color: var(--steam-accent);
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      display: block;
+    }
+    .game-link:hover {
+      text-decoration: underline;
+      color: #ffffff;
+    }
+
+    /* Панель кнопок редактирования внизу карточки */
     .actions {
       display: flex;
-      gap: 4px;
       flex-wrap: wrap;
-      padding-top: 8px;
-      border-top: 1px solid #2b2b2b;
-      margin-top: 4px;
+      gap: 4px;
+      padding: 7px 8px;
+      background: rgba(14, 20, 27, 0.7);
+      border-top: 1px solid var(--steam-border);
+      justify-content: space-between;
     }
+
     .icon-btn {
-      padding: 4px 7px;
+      padding: 4px 6px;
       font-size: 12px;
-      background: #262626;
-      border: 1px solid #3c3c3c;
-      border-radius: 4px;
-      color: #e0e0e0;
+      background: rgba(42, 71, 94, 0.45);
+      border: 1px solid rgba(102, 192, 244, 0.2);
+      color: var(--steam-text);
+      border-radius: 3px;
+      flex: 1;
+      justify-content: center;
+      min-width: 26px;
     }
-    .icon-btn:hover { background: #383838; }
-    .icon-btn.check-btn { margin-left: auto; }
-    .game-card.completed .icon-btn.check-btn {
-      background: #28a745;
-      border-color: #28a745;
-      color: #fff;
+
+    .icon-btn:hover {
+      background: var(--steam-accent);
+      color: #171a21;
     }
+
+    .icon-btn.check-btn {
+      background: rgba(92, 126, 16, 0.35);
+      color: #a4d007;
+      border-color: rgba(117, 176, 34, 0.45);
+      font-weight: bold;
+    }
+    .icon-btn.check-btn:hover {
+      background: var(--steam-green-bright);
+      color: #ffffff;
+    }
+
     .icon-btn.danger-btn:hover {
-      background: #8b2020;
-      border-color: #a32626;
+      background: #c93b3b;
+      color: #ffffff;
+    }
+
+    .status-text {
+      font-size: 13px;
+      color: var(--steam-accent);
+      font-weight: 500;
     }
   </style>
 </head>
 <body>
-  <div class="container">
+  <!-- Широкий фоновый Hero-баннер с плавным переходом -->
+  <div class="hero-bg-wrap" id="heroBgWrap">
+    <img id="heroBgImg" class="hero-bg-img" src="" alt="" style="display: none;">
+    <div class="hero-bg-gradient"></div>
+  </div>
+
+  <div class="page-container">
     <div class="header">
       <h1>🎮 Трекер прохождения игр</h1>
+
+      <!-- Навигационное меню по центру шапки -->
       <nav class="top-nav" id="topNav"></nav>
+
       <div class="header-actions">
-        <button type="button" id="backupBtn" onclick="downloadBackup()">📥 Скачать бэкап (JSON)</button>
-        <button type="button" id="loginBtn" onclick="toggleAuth()">Вход для автора</button>
+        <button type="button" id="changeHeroBtn" onclick="editHeroBackground()" style="display: none;" title="Задать Hero-фон для текущей вкладки или общий">🖼️ Сменить фон</button>
+        <button type="button" onclick="downloadBackup()">📥 Скачать бэкап (JSON)</button>
+        <button type="button" id="loginBtn" onclick="toggleAdmin()">Вход для автора</button>
       </div>
     </div>
 
     <div class="stats-bar">
-      <div class="stats-info">
+      <div class="stats-top">
         <span id="globalStatsText">Общий прогресс: 0 из 0 игр</span>
         <span id="globalStatsPercent">0%</span>
       </div>
@@ -440,35 +623,51 @@
     <div class="admin-panel" id="adminPanel">
       <div class="admin-row">
         <span class="admin-row-label">Новый список:</span>
-        <input type="text" id="tabNameInput" placeholder="Название списка / платформы (например: Sega Mega Drive)">
+        <input type="text" id="tabNameInput" placeholder="Название списка (например, Sega, PlayStation, PC)">
         <input type="file" id="txtFileInput" accept=".txt">
-        <button type="button" class="btn-primary" onclick="processTxtUpload()">Загрузить из TXT</button>
-        <a href="https://www.steamgriddb.com/" target="_blank" rel="noopener noreferrer" class="btn-link">🖼 Открыть SteamGridDB</a>
+        <button type="button" class="primary-btn" id="uploadBtn" onclick="uploadTxt()">Загрузить из TXT</button>
+        <a href="https://www.steamgriddb.com/" target="_blank" rel="noopener noreferrer" class="btn">🖼️ Открыть SteamGridDB</a>
+        <span class="status-text" id="statusMsg"></span>
       </div>
+
       <div class="admin-row">
         <span class="admin-row-label">В текущий список:</span>
-        <input type="text" id="singleGameName" placeholder="Название игры">
-        <input type="text" id="singleGamePlatform" placeholder="Платформа (необяз.)">
-        <button type="button" class="btn-success" onclick="addSingleGame()">+ Добавить игру</button>
-        <span class="status-msg" id="uploadStatus"></span>
+        <input type="text" id="singleGameName" placeholder="Название игры" style="width: 260px;">
+        <input type="text" id="singleGamePlatform" placeholder="Платформа (необязательно)" style="width: 190px;">
+        <button type="button" class="primary-btn" id="addSingleBtn" onclick="addSingleGame()">+ Добавить игру</button>
+      </div>
+
+      <div class="admin-row">
+        <span class="admin-row-label">Настройка Hero-фона:</span>
+        <div class="hero-controls">
+          <div class="hero-control-group">
+            <label for="heroOpacityRange">Яркость фона: <strong id="heroOpacityVal">42%</strong></label>
+            <input type="range" id="heroOpacityRange" min="10" max="85" value="42" oninput="updateHeroSettings()">
+          </div>
+          <div class="hero-control-group">
+            <label for="heroHeightRange">Высота: <strong id="heroHeightVal">480px</strong></label>
+            <input type="range" id="heroHeightRange" min="260" max="800" step="20" value="480" oninput="updateHeroSettings()">
+          </div>
+          <button type="button" onclick="editGlobalHeroBackground()" title="Общий фон по умолчанию для вкладок без своего фона">🌐 Общий фон</button>
+          <button type="button" class="danger-btn" onclick="clearCurrentHeroBackground()" title="Удалить фон текущей вкладки">✖ Сбросить фон вкладки</button>
+        </div>
       </div>
     </div>
 
     <div class="tabs" id="tabsContainer"></div>
 
-    <div class="controls-bar" id="controlsBar" style="display: none;">
-      <div class="controls-group">
-        <input type="text" id="searchInput" class="search-input" placeholder="🔍 Поиск игры..." oninput="renderGames()">
+    <div class="toolbar">
+      <div class="toolbar-left">
+        <input type="text" id="searchInput" placeholder="🔍 Поиск по названию, заметке, платформе..." oninput="renderGrid()" style="width: 290px;">
         <label class="checkbox-label">
-          <input type="checkbox" id="globalSearchCheck" onchange="renderGames()">
-          По всем спискам
+          <input type="checkbox" id="globalSearchCheck" onchange="renderGrid()"> По всем спискам
         </label>
-        <select id="filterSelect" onchange="renderGames()">
+        <select id="filterSelect" onchange="renderGrid()">
           <option value="all">Все игры</option>
           <option value="uncompleted">Непройденные</option>
           <option value="completed">Пройденные</option>
         </select>
-        <select id="sortSelect" onchange="renderGames()">
+        <select id="sortSelect" onchange="renderGrid()">
           <option value="default">По порядку</option>
           <option value="name-asc">Название (А → Я)</option>
           <option value="name-desc">Название (Я → А)</option>
@@ -477,15 +676,15 @@
         </select>
       </div>
 
-      <div class="controls-group" id="tabAdminControls" style="display: none;">
+      <div class="toolbar-right" id="tabAdminControls" style="display: none;">
         <button type="button" onclick="moveTab(-1)">◀ Влево</button>
         <button type="button" onclick="moveTab(1)">Вправо ▶</button>
         <button type="button" onclick="renameCurrentTab()">✏️ Переименовать список</button>
-        <button type="button" class="btn-danger" onclick="deleteCurrentTab()">🗑️ Удалить список</button>
+        <button type="button" class="danger-btn" onclick="deleteCurrentTab()">🗑️ Удалить список</button>
       </div>
     </div>
 
-    <div class="games-grid" id="gamesContainer"></div>
+    <div class="grid" id="gamesGrid"></div>
   </div>
 
   <script src="app.js"></script>
