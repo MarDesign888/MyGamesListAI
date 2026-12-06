@@ -9,68 +9,64 @@
     body { font-family: system-ui, -apple-system, sans-serif; background: #121212; color: #fff; margin: 0; padding: 20px; }
     .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px; }
     .header h1 { margin: 0; font-size: 24px; }
-    .header-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .header-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 
-    .global-stats { background: #1a1a1a; border: 1px solid #2c2c2c; border-radius: 8px; padding: 12px 16px; margin-bottom: 18px; }
-    .stats-top { display: flex; justify-content: space-between; font-size: 13px; color: #ccc; margin-bottom: 8px; }
-    .progress-bar-bg { width: 100%; height: 8px; background: #2c2c2c; border-radius: 4px; overflow: hidden; }
-    .progress-bar-fill { height: 100%; background: linear-gradient(90deg, #2b7de9, #2ecc71); width: 0%; transition: width 0.3s ease; }
+    .global-stats { background: #1b1b1b; border: 1px solid #2e2e2e; border-radius: 8px; padding: 12px 16px; margin-bottom: 18px; }
+    .stats-top { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 8px; color: #ddd; }
+    .progress-track { width: 100%; height: 10px; background: #2c2c2c; border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, #2b7de9, #2ecc71); width: 0%; transition: width 0.3s ease; }
 
-    .admin-panel { background: #1a1a1a; padding: 15px; border-radius: 8px; margin-bottom: 20px; display: none; flex-direction: column; gap: 12px; border: 1px solid #333; }
+    .admin-panel { background: #1c1c1c; padding: 14px; border-radius: 8px; margin-bottom: 18px; display: none; flex-direction: column; gap: 10px; border: 1px solid #333; }
     .admin-panel.visible { display: flex; }
-    .admin-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
-    .admin-row-label { font-size: 12px; color: #999; min-width: 115px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }
-
-    input, select, button { padding: 8px 12px; border-radius: 6px; border: 1px solid #333; background: #252525; color: #fff; font-size: 13px; }
-    input:focus, select:focus { outline: none; border-color: #2b7de9; }
+    .admin-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .admin-label { font-size: 13px; color: #aaa; min-width: 130px; }
     #tabTitle { width: 420px; max-width: 100%; }
     #singleGameName { width: 280px; max-width: 100%; }
     #singleGamePlatform { width: 150px; max-width: 100%; }
 
-    button { cursor: pointer; transition: background 0.15s; }
-    button:hover { background: #333; }
-    button.primary { background: #2b7de9; border: none; font-weight: 600; }
-    button.primary:hover { background: #1f6fd8; }
-    button.danger { background: #c0392b; border: none; }
-    button.danger:hover { background: #a93226; }
-
     .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
-    .tab { padding: 9px 16px; background: #222; border: 1px solid #2e2e2e; color: #ccc; border-radius: 6px; font-size: 14px; }
+    .tab { padding: 9px 16px; background: #222; border: 1px solid #333; color: #ccc; cursor: pointer; border-radius: 6px; font-size: 14px; transition: 0.15s; }
+    .tab:hover { background: #2a2a2a; }
     .tab.active { background: #2b7de9; border-color: #2b7de9; color: #fff; font-weight: 600; }
 
-    .toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 10px; background: #181818; padding: 10px 12px; border-radius: 8px; border: 1px solid #282828; }
+    .toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 10px; background: #191919; padding: 10px 12px; border-radius: 8px; border: 1px solid #292929; }
     .toolbar-group { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
     .checkbox-label { display: flex; align-items: center; gap: 5px; font-size: 13px; color: #ccc; cursor: pointer; user-select: none; }
-    .checkbox-label input { width: auto; margin: 0; cursor: pointer; }
+
+    input, select, button { padding: 8px 12px; border-radius: 5px; border: 1px solid #353535; background: #262626; color: #fff; font-size: 13px; }
+    input:focus, select:focus { outline: none; border-color: #2b7de9; }
+    button { cursor: pointer; transition: 0.15s; }
+    button:hover { filter: brightness(1.12); }
+    button.primary { background: #2b7de9; border-color: #2b7de9; font-weight: 500; }
+    button.danger { background: #c0392b; border-color: #c0392b; }
 
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); gap: 18px; }
-    .card { background: #1e1e1e; border-radius: 8px; overflow: hidden; position: relative; display: flex; flex-direction: column; border: 1px solid #2a2a2a; transition: transform 0.15s; }
+    .card { background: #1e1e1e; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; border: 1px solid #2b2b2b; transition: transform 0.15s; }
     .card:hover { transform: translateY(-2px); border-color: #444; }
 
-    .cover-wrap { position: relative; width: 100%; aspect-ratio: 2/3; background: #262626; overflow: hidden; }
+    .cover-wrap { position: relative; width: 100%; aspect-ratio: 2/3; background: #2a2a2a; overflow: hidden; }
     .cover-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: filter 0.25s ease, opacity 0.25s ease; }
 
-    .card.completed .cover-wrap img { filter: brightness(0.32) grayscale(65%); }
+    .card.completed .cover-wrap img { filter: brightness(0.32) grayscale(75%); }
     .card.completed:hover .cover-wrap img { filter: brightness(1) grayscale(0%); }
 
-    .completed-badge { position: absolute; top: 8px; left: 8px; background: #2ecc71; color: #000; font-weight: 800; font-size: 11px; padding: 4px 8px; border-radius: 4px; z-index: 3; letter-spacing: 0.4px; box-shadow: 0 2px 6px rgba(0,0,0,0.6); pointer-events: none; }
+    .done-badge { position: absolute; top: 8px; left: 8px; background: #2ecc71; color: #0b2414; font-weight: 800; font-size: 11px; padding: 4px 8px; border-radius: 4px; letter-spacing: 0.4px; z-index: 3; box-shadow: 0 2px 6px rgba(0,0,0,0.6); pointer-events: none; }
     .tab-badge { position: absolute; bottom: 8px; left: 8px; background: rgba(43, 125, 233, 0.92); color: #fff; font-size: 11px; font-weight: 600; padding: 3px 7px; border-radius: 4px; z-index: 3; max-width: calc(100% - 16px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; }
 
-    .comment-overlay { position: absolute; inset: 0; background: rgba(15, 15, 18, 0.92); color: #f1f1f1; padding: 12px; font-size: 12px; line-height: 1.45; display: flex; flex-direction: column; justify-content: flex-end; opacity: 0; transition: opacity 0.2s ease; pointer-events: none; z-index: 2; overflow-y: auto; }
+    .comment-overlay { position: absolute; inset: 0; background: rgba(10, 10, 10, 0.88); color: #f1f1f1; padding: 38px 12px 12px 12px; font-size: 12.5px; line-height: 1.4; opacity: 0; transition: opacity 0.2s ease; z-index: 2; overflow-y: auto; pointer-events: none; }
     .card:hover .comment-overlay { opacity: 1; }
-    .comment-overlay-title { font-size: 10px; text-transform: uppercase; color: #2b7de9; font-weight: 700; margin-bottom: 4px; letter-spacing: 0.5px; }
 
     .card-body { padding: 10px; display: flex; flex-direction: column; gap: 6px; flex-grow: 1; justify-content: space-between; }
-    .game-title { font-size: 13px; font-weight: 600; line-height: 1.3; color: #f5f5f5; word-break: break-word; }
-    .game-meta { font-size: 11px; color: #999; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-    .meta-tag { background: #282828; padding: 2px 6px; border-radius: 4px; color: #bbb; }
-    .comment-indicator { font-size: 11px; color: #64b5f6; }
+    .game-title { font-size: 13.5px; font-weight: 600; line-height: 1.3; word-break: break-word; }
+    .meta-row { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+    .meta-tag { background: #2c2c2c; color: #bbb; font-size: 11px; padding: 2px 6px; border-radius: 4px; }
+    .note-hint { background: #2c2516; color: #f1c40f; font-size: 11px; padding: 2px 6px; border-radius: 4px; }
 
-    .card-actions { display: flex; gap: 4px; flex-wrap: wrap; padding-top: 6px; border-top: 1px solid #292929; }
-    .icon-btn { background: #2b2b2b; border: 1px solid #383838; color: #eee; padding: 4px 7px; border-radius: 4px; font-size: 12px; flex: 1; text-align: center; }
-    .icon-btn:hover { background: #3a3a3a; }
-    .card.completed .check-btn { background: #2ecc71; border-color: #2ecc71; color: #000; font-weight: bold; }
-    .icon-btn.del-btn:hover { background: #c0392b; border-color: #c0392b; }
+    .actions { display: flex; gap: 4px; flex-wrap: wrap; padding-top: 6px; border-top: 1px solid #2a2a2a; }
+    .icon-btn { background: #2d2d2d; border: none; color: #fff; padding: 5px 7px; border-radius: 4px; font-size: 12px; flex: 1; text-align: center; }
+    .icon-btn:hover { background: #3d3d3d; }
+    .card.completed .check-btn { background: #2ecc71; color: #000; font-weight: bold; }
+    .del-btn:hover { background: #c0392b; }
   </style>
 </head>
 <body>
@@ -78,40 +74,40 @@
   <div class="header">
     <h1>🎮 Трекер прохождения игр</h1>
     <div class="header-actions">
-      <button id="exportBtn">📥 Скачать бэкап (JSON)</button>
+      <button id="backupBtn" title="Скачать резервную копию games.json">📥 Скачать бэкап (JSON)</button>
       <button id="loginBtn">Вход для автора</button>
     </div>
   </div>
 
-  <div class="global-stats" id="globalStats">
+  <div class="global-stats">
     <div class="stats-top">
-      <span id="statsText">Общий прогресс: 0 из 0 игр</span>
-      <span id="statsPercent">0%</span>
+      <span id="globalStatsText">Общий прогресс: 0 из 0 игр</span>
+      <span id="globalStatsPercent">0%</span>
     </div>
-    <div class="progress-bar-bg">
-      <div class="progress-bar-fill" id="statsFill"></div>
+    <div class="progress-track">
+      <div id="globalProgressFill" class="progress-fill"></div>
     </div>
   </div>
 
   <div id="adminPanel" class="admin-panel">
     <div class="admin-row">
-      <span class="admin-row-label">Новый список:</span>
-      <input type="text" id="tabTitle" placeholder="Название списка (например: Серия NFS или Sega Mega Drive)">
+      <span class="admin-label">Новый список:</span>
+      <input type="text" id="tabTitle" placeholder="Название списка (например: Серия NFS или Sega)">
       <input type="file" id="txtFile" accept=".txt">
-      <button id="uploadBtn" class="primary">Загрузить из TXT</button>
+      <button type="button" id="uploadBtn" class="primary">Загрузить из TXT</button>
     </div>
-    <div class="admin-row" id="addSingleRow">
-      <span class="admin-row-label">В текущий список:</span>
-      <input type="text" id="singleGameName" placeholder="Название игры (напр. Need for Speed: Carbon)">
+    <div class="admin-row">
+      <span class="admin-label">В текущий список:</span>
+      <input type="text" id="singleGameName" placeholder="Название игры (напр. GTA Vice City)">
       <input type="text" id="singleGamePlatform" placeholder="Платформа (необяз.)">
-      <button id="addSingleBtn" class="primary">+ Добавить игру</button>
+      <button type="button" id="addSingleGameBtn" class="primary">+ Добавить игру</button>
     </div>
-    <div id="statusText" style="color: #64b5f6; font-size: 13px;"></div>
+    <div id="statusText" style="color: #7fb3ff; font-size: 13px; min-height: 18px;"></div>
   </div>
 
   <div id="tabs" class="tabs"></div>
 
-  <div class="toolbar" id="toolbar" style="display: none;">
+  <div class="toolbar" id="toolbar">
     <div class="toolbar-group">
       <input type="text" id="searchInput" placeholder="🔍 Поиск игры...">
       <label class="checkbox-label">
@@ -131,11 +127,11 @@
       </select>
     </div>
 
-    <div class="toolbar-group" id="tabAdminActions" style="display: none;">
-      <button id="moveLeftBtn" title="Сдвинуть вкладку влево">◀ Влево</button>
-      <button id="moveRightBtn" title="Сдвинуть вкладку вправо">Вправо ▶</button>
-      <button id="renameTabBtn">✏️ Переименовать список</button>
-      <button id="deleteTabBtn" class="danger">🗑️ Удалить список</button>
+    <div class="toolbar-group" id="adminTabControls" style="display: none;">
+      <button type="button" id="moveLeftBtn" title="Сдвинуть вкладку влево">◀ Влево</button>
+      <button type="button" id="moveRightBtn" title="Сдвинуть вкладку вправо">Вправо ▶</button>
+      <button type="button" id="renameTabBtn">✏ Переименовать список</button>
+      <button type="button" id="deleteTabBtn" class="danger">🗑 Удалить список</button>
     </div>
   </div>
 
