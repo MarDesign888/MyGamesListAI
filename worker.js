@@ -21,21 +21,19 @@ export default {
 
       const { gameName } = await request.json();
       const headers = {
-        'Authorization': `Bearer ${apiKey}`,
+        'Authorization': 'Bearer ' + apiKey,
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) GameTracker/1.0'
       };
 
       const cleanName = gameName.replace(/\s*\(.*?\)\s*/g, '').trim();
+      const searchUrl = 'https://steamgriddb.com' + encodeURIComponent(cleanName);
 
-      const searchRes = await fetch(
-        `https://steamgriddb.com{encodeURIComponent(cleanName)}`,
-        { headers }
-      );
+      const searchRes = await fetch(searchUrl, { headers });
 
       if (!searchRes.ok) {
         return new Response(JSON.stringify({
-          name: `${gameName} (Код: ${searchRes.status})`,
-          cover: `https://placehold.co{searchRes.status}`
+          name: gameName + ' (Код: ' + searchRes.status + ')',
+          cover: 'https://placehold.co+' + searchRes.status
         }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
       }
 
@@ -49,11 +47,9 @@ export default {
       }
 
       const game = searchData.data[0];
+      const gridsUrl = 'https://steamgriddb.com' + game.id + '?dimensions=600x900';
 
-      const gridsRes = await fetch(
-        `https://steamgriddb.com{game.id}?dimensions=600x900`,
-        { headers }
-      );
+      const gridsRes = await fetch(gridsUrl, { headers });
       const gridsData = await gridsRes.json();
 
       let coverUrl = 'https://placehold.co';
@@ -67,7 +63,7 @@ export default {
 
     } catch (err) {
       return new Response(JSON.stringify({
-        name: `Ошибка: ${err.message}`,
+        name: 'Ошибка: ' + err.message,
         cover: 'https://placehold.co'
       }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
     }
