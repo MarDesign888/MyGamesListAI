@@ -3774,7 +3774,8 @@
           "completed": false
         }
       ],
-      "name": "Семейная группа"
+      "name": "Семейная группа",
+      "heroBg": "https://cdn2.steamgriddb.com/hero_thumb/effbb64ff6c9b38c6fcb05185cd22fc3.jpg"
     }
   ],
   "navLinks": [
