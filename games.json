@@ -734,7 +734,8 @@
           "completed": false
         }
       ],
-      "name": "SEGA"
+      "name": "SEGA",
+      "heroBg": "https://cdn2.steamgriddb.com/hero_thumb/f3067d687ee39c3cbfa75573457e479d.jpg"
     },
     {
       "id": "tab_1796546083033",
