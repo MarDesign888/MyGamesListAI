@@ -285,6 +285,14 @@
           "name": "Zombies Ate My Neighbors",
           "cover": "https://cdn2.steamgriddb.com/grid/f04fadf15f1bc7fac1043656f4d06394.png",
           "completed": false
+        },
+        {
+          "name": "Grand Theft Auto V",
+          "cover": "https://cdn2.steamgriddb.com/grid/af0a25e27510f77d97634a6bbe653b13.jpg",
+          "year": "2013",
+          "platform": "Sega",
+          "comment": "",
+          "completed": false
         }
       ]
     }
