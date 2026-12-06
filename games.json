@@ -2335,6 +2335,228 @@
           "completed": true
         }
       ]
+    },
+    {
+      "id": "tab_1796552894226",
+      "title": "Only PS",
+      "games": [
+        {
+          "name": "Bloodborne PS4",
+          "cover": "https://cdn2.steamgriddb.com/grid/f12879641e8d3dec3df52eb422bae14b.jpg",
+          "year": "2022",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Ratchet & Clank (2016) PS4",
+          "cover": "https://cdn2.steamgriddb.com/grid/3572ce83951ecf504ac2261564424f6e.png",
+          "year": "2007",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Until Dawn: Rush of Blood PS4",
+          "cover": "https://cdn2.steamgriddb.com/grid/841347dc0a721cad2601213ce8aa0c92.png",
+          "year": "2016",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Uncharted: The Nathan Drake Collection PS4",
+          "cover": "https://cdn2.steamgriddb.com/grid/6374abaaafb1a4c0832a34ffa29b15b0.png",
+          "year": "2015",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "The Order: 1886 PS4",
+          "cover": "https://cdn2.steamgriddb.com/grid/df7e3fff64f18730ca0423f5faa15cb1.png",
+          "year": "",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "The Last Guardian PS4",
+          "cover": "https://cdn2.steamgriddb.com/grid/2598ebf843522d6f0fe8bfd756266a9f.png",
+          "year": "",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "The Last of Us Remastered PS4",
+          "cover": "https://cdn2.steamgriddb.com/grid/8328a70fd14eddbcc8464712aaf52252.png",
+          "year": "2024",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Ratchet & Clank: A Crack in Time PS3",
+          "cover": "https://cdn2.steamgriddb.com/grid/ddb7775a4804e74eb1c80b5a36f3ffcb.png",
+          "year": "2009",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Ratchet & Clank: All 4 One PS3",
+          "cover": "https://cdn2.steamgriddb.com/grid/240a51f4b921c7f7f6be204a89e0f876.png",
+          "year": "2011",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Ratchet & Clank: Nexus PS3",
+          "cover": "https://cdn2.steamgriddb.com/grid/84793143cb08280d709ba235b51a594b.png",
+          "year": "2013",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Ratchet & Clank: Quest for Booty PS3",
+          "cover": "https://cdn2.steamgriddb.com/grid/ada012db4884546fde5a0efea090d690.png",
+          "year": "2008",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Ratchet & Clank: Tools of Destruction PS3",
+          "cover": "https://cdn2.steamgriddb.com/grid/3572ce83951ecf504ac2261564424f6e.png",
+          "year": "2007",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Ratchet & Clank (2002) PS2",
+          "cover": "https://cdn2.steamgriddb.com/grid/3572ce83951ecf504ac2261564424f6e.png",
+          "year": "2007",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Ratchet & Clank: Going Commando PS2",
+          "cover": "https://cdn2.steamgriddb.com/grid/283be75416bebcd216da59ea11fad1d5.png",
+          "year": "2003",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Ratchet & Clank: Up Your Arsenal PS2",
+          "cover": "https://cdn2.steamgriddb.com/grid/4e2b3264ead437e99dd16b434ca7dbaf.png",
+          "year": "2004",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Kingdom Hearts II PS2",
+          "cover": "https://cdn2.steamgriddb.com/grid/bab223d4fb222c2dab24353aec87ba91.png",
+          "year": "2005",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Klonoa 2: Lunatea’s Veil PS2",
+          "cover": "https://cdn2.steamgriddb.com/grid/714df274e0bd020261a047f37a399623.png",
+          "year": "2001",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Jackie Chan Adventures PS2",
+          "cover": "https://cdn2.steamgriddb.com/grid/31c825bdc55d43a4ee31abb6438ad25d.png",
+          "year": "2004",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Half-Life: Decay PS2",
+          "cover": "https://cdn2.steamgriddb.com/grid/3f51d59d9b66cc846d00aedac50cd2c2.png",
+          "year": "2001",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Batman & Robin PS1",
+          "cover": "https://cdn2.steamgriddb.com/grid/e05fd170152a7e56941da7dbedbc8bae.png",
+          "year": "1998",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Batman: Gotham City Racer",
+          "cover": "https://cdn2.steamgriddb.com/grid/15ea59726325b343874086194d304bf4.png",
+          "year": "",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Beyond the Beyond",
+          "cover": "https://cdn2.steamgriddb.com/grid/b8e9ca3a304e09bcea38900fefd4c10e.png",
+          "year": "",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Bubsy 3D",
+          "cover": "https://cdn2.steamgriddb.com/grid/e91cf90e99333964197170ba435de070.png",
+          "year": "1996",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "MediEvil",
+          "cover": "https://cdn2.steamgriddb.com/grid/b8b0e9685190772ecdb089f0b4a0369f.png",
+          "year": "1998",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "MediEvil 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/9c953d23c6ae4d05c88728e328ddb386.png",
+          "year": "2000",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Twisted Metal III",
+          "cover": "https://cdn2.steamgriddb.com/grid/1f48c27467d5c50ffb87f32032c7d4c0.jpg",
+          "year": "1998",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Skullmonkeys",
+          "cover": "https://cdn2.steamgriddb.com/grid/b69158d2bf237ef350a35e10b649322b.png",
+          "year": "1998",
+          "platform": "Only PS",
+          "comment": "",
+          "completed": false
+        }
+      ]
     }
   ]
 }
