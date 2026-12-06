@@ -2555,14 +2555,6 @@
       "title": "Желаемое стим",
       "games": [
         {
-          "name": "Список игр на прохождение стим",
-          "cover": "https://placehold.co/600x900/1e1e1e/aaaaaa?text=Not+Found",
-          "year": "",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false
-        },
-        {
           "name": "Destroyed Aperture",
           "cover": "https://media.moddb.com/images/mods/1/28/27298/ModDB2020.png",
           "year": "",
