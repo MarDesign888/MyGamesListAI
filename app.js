@@ -2,7 +2,9 @@ const CONFIG = {
   GITHUB_USER: 'mardesign888',
   GITHUB_REPO: 'MyGamesListAI',
   FILE_PATH: 'games.json',
-  SGDB_PROXY_URL: 'https://mario888.workers.dev'
+  SGDB_PROXY_URL: 'mygameslistai.mario888.workers.dev
+
+'
 };
 
 let appData = { tabs: [] };
