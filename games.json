@@ -439,6 +439,302 @@
       ]
     },
     {
+      "id": "tab_1796541285557",
+      "title": "Sega",
+      "games": [
+        {
+          "name": "Contra: Hard Corps",
+          "cover": "https://cdn2.steamgriddb.com/grid/21a0cf0088e7e13ca2a8ee316ed1ed2e.png",
+          "completed": false
+        },
+        {
+          "name": "Sonic The Hedgehog 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/4a421463135a0f5e506740db32d16b97.png",
+          "completed": false
+        },
+        {
+          "name": "Dune: The Battle for Arrakis",
+          "cover": "https://cdn2.steamgriddb.com/grid/4774165006b1b56612265a02b527a12d.png",
+          "completed": false,
+          "comment": "2 фракции оставались, синие вроде прошел"
+        },
+        {
+          "name": "Road Rash 3",
+          "cover": "https://cdn2.steamgriddb.com/grid/fc68b9bbb04266b947e74e9305987e56.png",
+          "completed": false
+        },
+        {
+          "name": "Streets of Rage 2-3",
+          "cover": "https://cdn2.steamgriddb.com/grid/be4fc8968b453e72b5e246cfddf8d968.png",
+          "completed": false
+        },
+        {
+          "name": "Sonic & Knuckles",
+          "cover": "https://cdn2.steamgriddb.com/grid/b0c1e089efc6e1ea96b709748b7b9596.png",
+          "completed": false
+        },
+        {
+          "name": "RoboCop Versus The Terminator",
+          "cover": "https://cdn2.steamgriddb.com/grid/9c9f7290cce668ad1cb399e8c2124115.png",
+          "completed": false
+        },
+        {
+          "name": "Golden Axe III",
+          "cover": "https://cdn2.steamgriddb.com/grid/18b52216a73590bbbbf9fc5d1342cee5.png",
+          "completed": false
+        },
+        {
+          "name": "Sunset Riders",
+          "cover": "https://cdn2.steamgriddb.com/grid/8123fb007df403b1dfb263b3a5496d53.png",
+          "completed": false
+        },
+        {
+          "name": "Doom Troopers: The Mutant Chronicles",
+          "cover": "https://cdn2.steamgriddb.com/grid/9703d853ba26fbf3963e52af6a51681f.jpg",
+          "completed": false
+        },
+        {
+          "name": "Desert Strike: Return to the Gulf (3 части вроде)",
+          "cover": "https://cdn2.steamgriddb.com/grid/f03923abada8ac4917edee2c9d817a71.png",
+          "completed": false
+        },
+        {
+          "name": "Urban Strike",
+          "cover": "https://cdn2.steamgriddb.com/grid/6ac8e08e6bccd54722a88a3fa3b17f9e.png",
+          "completed": false
+        },
+        {
+          "name": "Jungle Strike",
+          "cover": "https://cdn2.steamgriddb.com/grid/10f39dba81ce772b450e776e718ccff3.png",
+          "completed": false
+        },
+        {
+          "name": "Castlevania: Bloodlines",
+          "cover": "https://cdn2.steamgriddb.com/grid/6dcb35fd55d25d92c4a08f67ec636059.png",
+          "completed": false
+        },
+        {
+          "name": "Adventures of Batman and Robin, The",
+          "cover": "https://cdn2.steamgriddb.com/grid/4c8c0d20fc1915bcb9492c837f98d1ef.png",
+          "completed": false,
+          "comment": "все бетманы"
+        },
+        {
+          "name": "Batman Forever",
+          "cover": "https://cdn2.steamgriddb.com/grid/5b6ede1e3399ffda9699a70ecf9dfc3d.png",
+          "completed": false
+        },
+        {
+          "name": "Batman",
+          "cover": "https://cdn2.steamgriddb.com/grid/49844124150374928a9184dbcc419302.png",
+          "completed": false
+        },
+        {
+          "name": "Batman: Revenge of the Joker",
+          "cover": "https://cdn2.steamgriddb.com/grid/05b2162564acf208af8e1d88aa653a49.png",
+          "completed": false
+        },
+        {
+          "name": "Demolition Man",
+          "cover": "https://cdn2.steamgriddb.com/grid/3eb40f9f2618ae1d75dfef20df35002e.jpg",
+          "completed": false
+        },
+        {
+          "name": "Beyond Oasis",
+          "cover": "https://cdn2.steamgriddb.com/grid/5312cacba8c7e2867a6e95fa21f42c1b.png",
+          "completed": false
+        },
+        {
+          "name": "BattleTech: A Game of Armored Combat",
+          "cover": "https://cdn2.steamgriddb.com/grid/8723cab321d765a712e8aafb463336d8.jpg",
+          "completed": false
+        },
+        {
+          "name": "Vectorman 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/cc73444ec9f0dd62d140fd540bf641c8.png",
+          "completed": false
+        },
+        {
+          "name": "Shinobi III: Return of the Ninja Master",
+          "cover": "https://cdn2.steamgriddb.com/grid/c5e84de96767b5d217316c52c0d20071.png",
+          "completed": false
+        },
+        {
+          "name": "Michael Jackson's Moonwalker",
+          "cover": "https://cdn2.steamgriddb.com/grid/1a8a4f0b39988611cf778fa290ee3f88.png",
+          "completed": false
+        },
+        {
+          "name": "QuackShot Starring Donald Duck",
+          "cover": "https://cdn2.steamgriddb.com/grid/cb4247f0aeaad7529c8956f9b070f399.png",
+          "completed": false
+        },
+        {
+          "name": "Ecco: The Tides of Time",
+          "cover": "https://cdn2.steamgriddb.com/grid/bbbe0af373b4e15ef675e44180b3a321.png",
+          "completed": false
+        },
+        {
+          "name": "Pitfall: The Mayan Adventure",
+          "cover": "https://cdn2.steamgriddb.com/grid/527933522b497476e57d39d7c6c47ba4.png",
+          "completed": false
+        },
+        {
+          "name": "Command & Conquer",
+          "cover": "https://cdn2.steamgriddb.com/grid/db1dbea0fa65bdfe370033148e76cc3b.png",
+          "completed": false
+        },
+        {
+          "name": "Astérix and the Power of The Gods",
+          "cover": "https://cdn2.steamgriddb.com/grid/986f21e4092f6ebf904bdfddd663a7fe.png",
+          "completed": false
+        },
+        {
+          "name": "Stargate",
+          "cover": "https://cdn2.steamgriddb.com/grid/d8dc77adb1868e576d5bea6a23798e9c.jpg",
+          "completed": false
+        },
+        {
+          "name": "Snake Rattle 'n' Roll",
+          "cover": "https://cdn2.steamgriddb.com/grid/9bace0d0cd7a5ec559aca8ac8bf67700.png",
+          "completed": false
+        },
+        {
+          "name": "Chase H.Q. II",
+          "cover": "https://cdn2.steamgriddb.com/grid/dc8c20d56af0dbb6d372253ebf03aa22.jpg",
+          "completed": false
+        },
+        {
+          "name": "Revenge of Shinobi, The",
+          "cover": "https://cdn2.steamgriddb.com/grid/7dc9600dd3d594ab6a4017596a7b8f0f.png",
+          "completed": false
+        },
+        {
+          "name": "Landstalker",
+          "cover": "https://cdn2.steamgriddb.com/grid/aadda33446a0633e97539c0c7f0b177b.png",
+          "completed": false
+        },
+        {
+          "name": "Donald in Maui Mallard",
+          "cover": "https://cdn2.steamgriddb.com/grid/3aced2fdd639b3e6c4cda8d32c218edc.png",
+          "completed": false
+        },
+        {
+          "name": "Animaniacs",
+          "cover": "https://cdn2.steamgriddb.com/grid/3860fd984bfb595af0b498af6ba01e1f.png",
+          "completed": false
+        },
+        {
+          "name": "Judge Dredd",
+          "cover": "https://cdn2.steamgriddb.com/grid/4ce68bf7cf52fa592892944e3b7bdb00.png",
+          "completed": false
+        },
+        {
+          "name": "Taz in Escape from Mars",
+          "cover": "https://cdn2.steamgriddb.com/grid/07d87a49fed03cc7d85a6f919f781c24.png",
+          "completed": false
+        },
+        {
+          "name": "Daffy Duck in Hollywood",
+          "cover": "https://cdn2.steamgriddb.com/grid/b253fc96ffb1591e2e428648851ad8c0.png",
+          "completed": false
+        },
+        {
+          "name": "Syndicate",
+          "cover": "https://cdn2.steamgriddb.com/grid/a6ac6cce1f378cace454ced797f61497.png",
+          "completed": false
+        },
+        {
+          "name": "Joe & Mac",
+          "cover": "https://cdn2.steamgriddb.com/grid/53209bbef5f87b24ef824a56aa76335d.png",
+          "completed": false
+        },
+        {
+          "name": "Fantastic Dizzy",
+          "cover": "https://cdn2.steamgriddb.com/grid/a42a071f4e0659e59ab823a070ad12df.png",
+          "completed": false
+        },
+        {
+          "name": "Fantasia",
+          "cover": "https://cdn2.steamgriddb.com/grid/567ec7983360eaf99bdb57a08c47227c.jpg",
+          "completed": false
+        },
+        {
+          "name": "Spot Goes to Hollywood",
+          "cover": "https://cdn2.steamgriddb.com/grid/c250d1390ea200324964249d53c78993.jpg",
+          "completed": false
+        },
+        {
+          "name": "Dragon: The Bruce Lee Story",
+          "cover": "https://cdn2.steamgriddb.com/grid/c9acaef6b57fa517210b9e457c013c2f.png",
+          "completed": false
+        },
+        {
+          "name": "Mega Bomberman",
+          "cover": "https://cdn2.steamgriddb.com/grid/1231d757a6a4e0b91af141a4f0d4dc32.png",
+          "completed": false
+        },
+        {
+          "name": "B.O.B.",
+          "cover": "https://cdn2.steamgriddb.com/grid/47f4c6ba64b6fb01fddbb239bb0dca1a.png",
+          "completed": false
+        },
+        {
+          "name": "Great Circus Mystery, The: Starring Mickey & Minnie",
+          "cover": "https://cdn2.steamgriddb.com/grid/9fafa622a1f0dbc2bee82d3ac129ea6f.png",
+          "completed": false
+        },
+        {
+          "name": "ToeJam & Earl in Panic on Funkotron",
+          "cover": "https://cdn2.steamgriddb.com/grid/2fb01764f42b78f6cfd98ca9dc908713.jpg",
+          "completed": false
+        },
+        {
+          "name": "Rocket Knight Adventures",
+          "cover": "https://cdn2.steamgriddb.com/grid/4db6dbc80c929345c3d853745508c6a7.png",
+          "completed": false
+        },
+        {
+          "name": "Monster World IV",
+          "cover": "https://cdn2.steamgriddb.com/grid/4544d3e864609d7d2b4630b77dc496eb.png",
+          "completed": false
+        },
+        {
+          "name": "Bonkers",
+          "cover": "https://cdn2.steamgriddb.com/grid/a51dc9e6634d9de6331435d90614a160.png",
+          "completed": false
+        },
+        {
+          "name": "Wonder Boy in Monster World",
+          "cover": "https://cdn2.steamgriddb.com/grid/8a47ec8e6af58688bc58c5a8c2872fde.png",
+          "completed": false
+        },
+        {
+          "name": "Addams Family Values",
+          "cover": "https://cdn2.steamgriddb.com/grid/6ee1efffcd9b3749777779dd2c571609.png",
+          "completed": false
+        },
+        {
+          "name": "OutRun (легкая, на все концовки)",
+          "cover": "https://cdn2.steamgriddb.com/grid/d01309496ec309c4d609a2d6fdefb834.png",
+          "completed": false
+        },
+        {
+          "name": "Zombies Ate My Neighbors",
+          "cover": "https://cdn2.steamgriddb.com/grid/f04fadf15f1bc7fac1043656f4d06394.png",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto V",
+          "cover": "https://cdn2.steamgriddb.com/grid/af0a25e27510f77d97634a6bbe653b13.jpg",
+          "year": "2013",
+          "platform": "Sega",
+          "comment": "",
+          "completed": false
+        }
+      ]
+    },
+    {
       "id": "tab_1796546083033",
       "title": "Пк порты на андроид",
       "games": [
@@ -1045,296 +1341,662 @@
       ]
     },
     {
-      "id": "tab_1796541285557",
-      "title": "Sega",
+      "id": "tab_1796546893034",
+      "title": "Список M0lodec",
       "games": [
         {
-          "name": "Contra: Hard Corps",
-          "cover": "https://cdn2.steamgriddb.com/grid/21a0cf0088e7e13ca2a8ee316ed1ed2e.png",
+          "name": "Alan Wake",
+          "cover": "https://cdn2.steamgriddb.com/grid/ef95b846b1e8469e32e7831643ca00ef.png",
+          "year": "2010",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Sonic The Hedgehog 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/4a421463135a0f5e506740db32d16b97.png",
+          "name": "Alien: Isolation",
+          "cover": "https://cdn2.steamgriddb.com/grid/f6e41e22343d0c35855db09b72beb515.png",
+          "year": "2014",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Dune: The Battle for Arrakis",
-          "cover": "https://cdn2.steamgriddb.com/grid/4774165006b1b56612265a02b527a12d.png",
-          "completed": false,
-          "comment": "2 фракции оставались, синие вроде прошел"
-        },
-        {
-          "name": "Road Rash 3",
-          "cover": "https://cdn2.steamgriddb.com/grid/fc68b9bbb04266b947e74e9305987e56.png",
+          "name": "Alone in the Dark (2008)",
+          "cover": "https://cdn2.steamgriddb.com/grid/08dcbc02933024170c61476fafc195a7.png",
+          "year": "2008",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Streets of Rage 2-3",
-          "cover": "https://cdn2.steamgriddb.com/grid/be4fc8968b453e72b5e246cfddf8d968.png",
+          "name": "Atomic Heart",
+          "cover": "https://cdn2.steamgriddb.com/grid/d667282afbb5f942498fdfc512b93d1f.png",
+          "year": "2023",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Sonic & Knuckles",
-          "cover": "https://cdn2.steamgriddb.com/grid/b0c1e089efc6e1ea96b709748b7b9596.png",
+          "name": "Bayonetta",
+          "cover": "https://cdn2.steamgriddb.com/grid/8cbebba5ae8eb3cb276021b630e21fbb.jpg",
+          "year": "2009",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "RoboCop Versus The Terminator",
-          "cover": "https://cdn2.steamgriddb.com/grid/9c9f7290cce668ad1cb399e8c2124115.png",
+          "name": "Bayonetta 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/db76ba9f1aadf1434c1d08a590f41fde.png",
+          "year": "2014",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Golden Axe III",
-          "cover": "https://cdn2.steamgriddb.com/grid/18b52216a73590bbbbf9fc5d1342cee5.png",
+          "name": "Bayonetta 3",
+          "cover": "https://cdn2.steamgriddb.com/grid/886995438c8f55ae8934ba6b86d8ca5d.jpg",
+          "year": "2022",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Sunset Riders",
-          "cover": "https://cdn2.steamgriddb.com/grid/8123fb007df403b1dfb263b3a5496d53.png",
+          "name": "BioShock 2 Remastered",
+          "cover": "https://cdn2.steamgriddb.com/grid/6944d6e4078d4103781501c552ed8971.png",
+          "year": "2016",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Doom Troopers: The Mutant Chronicles",
-          "cover": "https://cdn2.steamgriddb.com/grid/9703d853ba26fbf3963e52af6a51681f.jpg",
+          "name": "BioShock Infinite",
+          "cover": "https://cdn2.steamgriddb.com/grid/b937a56ac2082006f7b0a40ab60fe958.png",
+          "year": "2013",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Desert Strike: Return to the Gulf (3 части вроде)",
-          "cover": "https://cdn2.steamgriddb.com/grid/f03923abada8ac4917edee2c9d817a71.png",
+          "name": "BioShock Remastered",
+          "cover": "https://cdn2.steamgriddb.com/grid/a131d2c50f69d09b10a8bd38b387f8af.png",
+          "year": "2016",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Urban Strike",
-          "cover": "https://cdn2.steamgriddb.com/grid/6ac8e08e6bccd54722a88a3fa3b17f9e.png",
+          "name": "Call of Duty: Advanced Warfare",
+          "cover": "https://cdn2.steamgriddb.com/grid/ff365cf2694d71ef4672f36c57ea8530.jpg",
+          "year": "2014",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Jungle Strike",
-          "cover": "https://cdn2.steamgriddb.com/grid/10f39dba81ce772b450e776e718ccff3.png",
+          "name": "Control: Ultimate Edition",
+          "cover": "https://cdn2.steamgriddb.com/grid/2afc4cb06d0995aded2820397864a475.png",
+          "year": "2020",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Castlevania: Bloodlines",
-          "cover": "https://cdn2.steamgriddb.com/grid/6dcb35fd55d25d92c4a08f67ec636059.png",
+          "name": "Crash Bandicoot™ N. Sane Trilogy",
+          "cover": "https://cdn2.steamgriddb.com/grid/833a23c4071baf5389549ef117331bf3.png",
+          "year": "2018",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Adventures of Batman and Robin, The",
-          "cover": "https://cdn2.steamgriddb.com/grid/4c8c0d20fc1915bcb9492c837f98d1ef.png",
-          "completed": false,
-          "comment": "все бетманы"
-        },
-        {
-          "name": "Batman Forever",
-          "cover": "https://cdn2.steamgriddb.com/grid/5b6ede1e3399ffda9699a70ecf9dfc3d.png",
+          "name": "Cuphead + The Delicious Last Course",
+          "cover": "https://cdn2.steamgriddb.com/grid/ba631584f59176d98b1c50ee297f42d2.png",
+          "year": "2022",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Batman",
-          "cover": "https://cdn2.steamgriddb.com/grid/49844124150374928a9184dbcc419302.png",
+          "name": "Days Gone",
+          "cover": "https://cdn2.steamgriddb.com/grid/d60a556b10d7313b7e4026b4b9a19f32.png",
+          "year": "2019",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Batman: Revenge of the Joker",
-          "cover": "https://cdn2.steamgriddb.com/grid/05b2162564acf208af8e1d88aa653a49.png",
+          "name": "DARK SOULS: REMASTERED",
+          "cover": "https://cdn2.steamgriddb.com/grid/fa09649961c5c38096ee815c1084b2f0.png",
+          "year": "2018",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Demolition Man",
-          "cover": "https://cdn2.steamgriddb.com/grid/3eb40f9f2618ae1d75dfef20df35002e.jpg",
+          "name": "DARK SOULS II: Scholar of the First Sin",
+          "cover": "https://cdn2.steamgriddb.com/grid/221fec1d54a07a65c1ff500bcf1bc062.png",
+          "year": "2015",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Beyond Oasis",
-          "cover": "https://cdn2.steamgriddb.com/grid/5312cacba8c7e2867a6e95fa21f42c1b.png",
+          "name": "DARK SOULS III",
+          "cover": "https://cdn2.steamgriddb.com/grid/9085f5ef67f2f7f0f38e869ffb5016a1.png",
+          "year": "2016",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "BattleTech: A Game of Armored Combat",
-          "cover": "https://cdn2.steamgriddb.com/grid/8723cab321d765a712e8aafb463336d8.jpg",
+          "name": "DOOM (2016)",
+          "cover": "https://cdn2.steamgriddb.com/grid/ef58f7ffe086514aa0164c7fc4f6cea8.png",
+          "year": "1993",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Vectorman 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/cc73444ec9f0dd62d140fd540bf641c8.png",
+          "name": "Dead Space Dead Space 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/f5d589ab486178e83c95283826899b5f.png",
+          "year": "2011",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Shinobi III: Return of the Ninja Master",
-          "cover": "https://cdn2.steamgriddb.com/grid/c5e84de96767b5d217316c52c0d20071.png",
+          "name": "Dead Space 3",
+          "cover": "https://cdn2.steamgriddb.com/grid/932d27a31541a871b167f05e3f411366.png",
+          "year": "2013",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Michael Jackson's Moonwalker",
-          "cover": "https://cdn2.steamgriddb.com/grid/1a8a4f0b39988611cf778fa290ee3f88.png",
+          "name": "Devil May Cry 4 Special Edition",
+          "cover": "https://cdn2.steamgriddb.com/grid/de4f29f26066e58bcb22da33eadd69bb.jpg",
+          "year": "2015",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "QuackShot Starring Donald Duck",
-          "cover": "https://cdn2.steamgriddb.com/grid/cb4247f0aeaad7529c8956f9b070f399.png",
+          "name": "Devil May Cry HD Collection",
+          "cover": "https://cdn2.steamgriddb.com/grid/ed42309c46d35a08997ff7aec56f7972.png",
+          "year": "2018",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Ecco: The Tides of Time",
-          "cover": "https://cdn2.steamgriddb.com/grid/bbbe0af373b4e15ef675e44180b3a321.png",
+          "name": "DmC Devil May Cry",
+          "cover": "https://cdn2.steamgriddb.com/grid/8f9b3e314e064139921b5c1789d73f50.jpg",
+          "year": "2013",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Pitfall: The Mayan Adventure",
-          "cover": "https://cdn2.steamgriddb.com/grid/527933522b497476e57d39d7c6c47ba4.png",
+          "name": "DmC Devil May Cry 5",
+          "cover": "https://cdn2.steamgriddb.com/grid/8f9b3e314e064139921b5c1789d73f50.jpg",
+          "year": "2013",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Command & Conquer",
-          "cover": "https://cdn2.steamgriddb.com/grid/db1dbea0fa65bdfe370033148e76cc3b.png",
+          "name": "Far Cry 3",
+          "cover": "https://cdn2.steamgriddb.com/grid/00c9157a614a13927382c42cc26dbfd4.png",
+          "year": "2012",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Astérix and the Power of The Gods",
-          "cover": "https://cdn2.steamgriddb.com/grid/986f21e4092f6ebf904bdfddd663a7fe.png",
+          "name": "Far Cry 3: Blood Dragon",
+          "cover": "https://cdn2.steamgriddb.com/grid/84aaa84129e365590aeb86b57697edb9.png",
+          "year": "2013",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Stargate",
-          "cover": "https://cdn2.steamgriddb.com/grid/d8dc77adb1868e576d5bea6a23798e9c.jpg",
+          "name": "Far Cry 5",
+          "cover": "https://cdn2.steamgriddb.com/grid/c60b6031ae9ebbef03aa963a21ab7ef9.png",
+          "year": "2018",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Snake Rattle 'n' Roll",
-          "cover": "https://cdn2.steamgriddb.com/grid/9bace0d0cd7a5ec559aca8ac8bf67700.png",
+          "name": "Far Cry New Dawn",
+          "cover": "https://cdn2.steamgriddb.com/grid/4608cc95c91a636d1ad8eff5b0f93666.jpg",
+          "year": "2019",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
-          "name": "Chase H.Q. II",
-          "cover": "https://cdn2.steamgriddb.com/grid/dc8c20d56af0dbb6d372253ebf03aa22.jpg",
-          "completed": false
-        },
-        {
-          "name": "Revenge of Shinobi, The",
-          "cover": "https://cdn2.steamgriddb.com/grid/7dc9600dd3d594ab6a4017596a7b8f0f.png",
-          "completed": false
-        },
-        {
-          "name": "Landstalker",
-          "cover": "https://cdn2.steamgriddb.com/grid/aadda33446a0633e97539c0c7f0b177b.png",
-          "completed": false
-        },
-        {
-          "name": "Donald in Maui Mallard",
-          "cover": "https://cdn2.steamgriddb.com/grid/3aced2fdd639b3e6c4cda8d32c218edc.png",
-          "completed": false
-        },
-        {
-          "name": "Animaniacs",
-          "cover": "https://cdn2.steamgriddb.com/grid/3860fd984bfb595af0b498af6ba01e1f.png",
-          "completed": false
-        },
-        {
-          "name": "Judge Dredd",
-          "cover": "https://cdn2.steamgriddb.com/grid/4ce68bf7cf52fa592892944e3b7bdb00.png",
-          "completed": false
-        },
-        {
-          "name": "Taz in Escape from Mars",
-          "cover": "https://cdn2.steamgriddb.com/grid/07d87a49fed03cc7d85a6f919f781c24.png",
-          "completed": false
-        },
-        {
-          "name": "Daffy Duck in Hollywood",
-          "cover": "https://cdn2.steamgriddb.com/grid/b253fc96ffb1591e2e428648851ad8c0.png",
-          "completed": false
-        },
-        {
-          "name": "Syndicate",
-          "cover": "https://cdn2.steamgriddb.com/grid/a6ac6cce1f378cace454ced797f61497.png",
-          "completed": false
-        },
-        {
-          "name": "Joe & Mac",
-          "cover": "https://cdn2.steamgriddb.com/grid/53209bbef5f87b24ef824a56aa76335d.png",
-          "completed": false
-        },
-        {
-          "name": "Fantastic Dizzy",
-          "cover": "https://cdn2.steamgriddb.com/grid/a42a071f4e0659e59ab823a070ad12df.png",
-          "completed": false
-        },
-        {
-          "name": "Fantasia",
-          "cover": "https://cdn2.steamgriddb.com/grid/567ec7983360eaf99bdb57a08c47227c.jpg",
-          "completed": false
-        },
-        {
-          "name": "Spot Goes to Hollywood",
-          "cover": "https://cdn2.steamgriddb.com/grid/c250d1390ea200324964249d53c78993.jpg",
-          "completed": false
-        },
-        {
-          "name": "Dragon: The Bruce Lee Story",
-          "cover": "https://cdn2.steamgriddb.com/grid/c9acaef6b57fa517210b9e457c013c2f.png",
-          "completed": false
-        },
-        {
-          "name": "Mega Bomberman",
-          "cover": "https://cdn2.steamgriddb.com/grid/1231d757a6a4e0b91af141a4f0d4dc32.png",
-          "completed": false
-        },
-        {
-          "name": "B.O.B.",
-          "cover": "https://cdn2.steamgriddb.com/grid/47f4c6ba64b6fb01fddbb239bb0dca1a.png",
-          "completed": false
-        },
-        {
-          "name": "Great Circus Mystery, The: Starring Mickey & Minnie",
-          "cover": "https://cdn2.steamgriddb.com/grid/9fafa622a1f0dbc2bee82d3ac129ea6f.png",
-          "completed": false
-        },
-        {
-          "name": "ToeJam & Earl in Panic on Funkotron",
-          "cover": "https://cdn2.steamgriddb.com/grid/2fb01764f42b78f6cfd98ca9dc908713.jpg",
-          "completed": false
-        },
-        {
-          "name": "Rocket Knight Adventures",
-          "cover": "https://cdn2.steamgriddb.com/grid/4db6dbc80c929345c3d853745508c6a7.png",
-          "completed": false
-        },
-        {
-          "name": "Monster World IV",
-          "cover": "https://cdn2.steamgriddb.com/grid/4544d3e864609d7d2b4630b77dc496eb.png",
-          "completed": false
-        },
-        {
-          "name": "Bonkers",
-          "cover": "https://cdn2.steamgriddb.com/grid/a51dc9e6634d9de6331435d90614a160.png",
-          "completed": false
-        },
-        {
-          "name": "Wonder Boy in Monster World",
-          "cover": "https://cdn2.steamgriddb.com/grid/8a47ec8e6af58688bc58c5a8c2872fde.png",
-          "completed": false
-        },
-        {
-          "name": "Addams Family Values",
-          "cover": "https://cdn2.steamgriddb.com/grid/6ee1efffcd9b3749777779dd2c571609.png",
-          "completed": false
-        },
-        {
-          "name": "OutRun (легкая, на все концовки)",
-          "cover": "https://cdn2.steamgriddb.com/grid/d01309496ec309c4d609a2d6fdefb834.png",
-          "completed": false
-        },
-        {
-          "name": "Zombies Ate My Neighbors",
-          "cover": "https://cdn2.steamgriddb.com/grid/f04fadf15f1bc7fac1043656f4d06394.png",
+          "name": "Fallout 4",
+          "cover": "https://cdn2.steamgriddb.com/grid/2d92b989deeb771206e2f924073f81cd.png",
+          "year": "2015",
+          "platform": "Список M0lodec",
+          "comment": "",
           "completed": false
         },
         {
           "name": "Grand Theft Auto V",
           "cover": "https://cdn2.steamgriddb.com/grid/af0a25e27510f77d97634a6bbe653b13.jpg",
           "year": "2013",
-          "platform": "Sega",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Hellblade: Senua’s Sacrifice",
+          "cover": "https://cdn2.steamgriddb.com/grid/e26c3e20ad7c46dbb43e2b08fdeb48bd.png",
+          "year": "2017",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Horizon Zero Dawn: Complete Edition",
+          "cover": "https://cdn2.steamgriddb.com/grid/eb607421d94ea054d3cf191ae493867a.png",
+          "year": "2017",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Kingdom Come: Deliverance",
+          "cover": "https://cdn2.steamgriddb.com/grid/107e5674373e2e3e4b1a0fc42b7bb190.png",
+          "year": "2018",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Little Nemo: The Dream Master",
+          "cover": "https://cdn2.steamgriddb.com/grid/310cd2902ab455ac4b91125e051481b6.png",
+          "year": "1990",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Mafia III: Definitive Edition",
+          "cover": "https://cdn2.steamgriddb.com/grid/44a7012302d104133c5c28386e21b3bf.png",
+          "year": "2016",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Mirror's Edge Catalyst",
+          "cover": "https://cdn2.steamgriddb.com/grid/de7253fe8c9508d52b2d38a1ddb4b5f3.png",
+          "year": "2016",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Prey (2017)",
+          "cover": "https://cdn2.steamgriddb.com/grid/d166d6ef19f213edeece16fd1f0db8be.png",
+          "year": "2006",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Psychonauts",
+          "cover": "https://cdn2.steamgriddb.com/grid/3ef66143a4e5311332f23b364425643e.png",
+          "year": "2005",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Psychonauts 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/68e065a0cb554618661c6272c0344eed.png",
+          "year": "2021",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Rise of the Tomb Raider",
+          "cover": "https://cdn2.steamgriddb.com/grid/1980515e2a40690448065e854fe5f6d6.png",
+          "year": "2016",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "S.T.A.L.K.E.R.: Зов Припяти",
+          "cover": "https://cdn2.steamgriddb.com/grid/e7c7f26e208f2cd121779b810d9e9096.jpg",
+          "year": "2008",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "S.T.A.L.K.E.R.: Тень Чернобыля",
+          "cover": "https://cdn2.steamgriddb.com/grid/e7c7f26e208f2cd121779b810d9e9096.jpg",
+          "year": "2008",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "S.T.A.L.K.E.R.: Чистое небо",
+          "cover": "https://cdn2.steamgriddb.com/grid/e7c7f26e208f2cd121779b810d9e9096.jpg",
+          "year": "2008",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Sekiro: Shadows Die Twice",
+          "cover": "https://cdn2.steamgriddb.com/grid/97771715c7dd7daf009feeb60c49915a.png",
+          "year": "2019",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Shadow of the Tomb Raider",
+          "cover": "https://cdn2.steamgriddb.com/grid/97b0724d4dc613ce5bde0fcbe9267b71.png",
+          "year": "2018",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Sifu",
+          "cover": "https://cdn2.steamgriddb.com/grid/e24ff8d0d57d1bf2b1315673b2b896c1.jpg",
+          "year": "2022",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Star Wars Jedi: Fallen Order",
+          "cover": "https://cdn2.steamgriddb.com/grid/669aee218851553304392c2497857c4d.png",
+          "year": "2019",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Stray",
+          "cover": "https://cdn2.steamgriddb.com/grid/5792570eae5e9fd09de1927180ff513c.png",
+          "year": "2022",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Super Mario Odyssey",
+          "cover": "https://cdn2.steamgriddb.com/grid/505870c8848f2d550944bf64008c9472.png",
+          "year": "2017",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Spyro Reignited Trilogy",
+          "cover": "https://cdn2.steamgriddb.com/grid/2ec787605253160259e75efc0000e727.png",
+          "year": "2019",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "The Elder Scrolls V: Skyrim Special Edition",
+          "cover": "https://cdn2.steamgriddb.com/grid/17703b87394a1de22d7f2e8309443960.png",
+          "year": "2016",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "The Legend of Zelda: Link's Awakening",
+          "cover": "https://cdn2.steamgriddb.com/grid/0ec360c243d4a23244accb3d04851604.png",
+          "year": "1993",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "The Legend of Zelda: Skyward Sword HD",
+          "cover": "https://cdn2.steamgriddb.com/grid/3c2033624959422ce2b7306217be6f84.png",
+          "year": "2021",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "The Witcher",
+          "cover": "https://cdn2.steamgriddb.com/grid/063d72de79b4062205365e338f753b47.png",
+          "year": "2007",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "The Witcher 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/df5042d2f18eae9df7a0d41857d87627.png",
+          "year": "2011",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "The Witcher 3: Wild Hunt",
+          "cover": "https://cdn2.steamgriddb.com/grid/4904f82c12cecf6ec070fe77d7e913ce.png",
+          "year": "2015",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Wolfenstein II: The New Colossus",
+          "cover": "https://cdn2.steamgriddb.com/grid/fab68d941875c19041a374166a67a8eb.jpg",
+          "year": "2017",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Wolfenstein: The New Order",
+          "cover": "https://cdn2.steamgriddb.com/grid/1c183ec2bf2e0b7cb725c5d2127d250b.png",
+          "year": "2014",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Outlast",
+          "cover": "https://cdn2.steamgriddb.com/grid/25644b95de790aea9e0cb3d19b17a945.png",
+          "year": "2013",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Mad Max",
+          "cover": "https://cdn2.steamgriddb.com/grid/11146d62a6c31fb9fac8ac8ac991e08d.png",
+          "year": "2015",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Серия F.E.A.R.",
+          "cover": "https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Grid",
+          "year": "2022",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Серия Batman Arkham",
+          "cover": "https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Grid",
+          "year": "2022",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Серия Resident Evil",
+          "cover": "https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Grid",
+          "year": "2022",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Серия Metal Gear",
+          "cover": "https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Grid",
+          "year": "2022",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Серия Tom Clancy’s Splinter Cell",
+          "cover": "https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Grid",
+          "year": "2022",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Серия Watch Dogs",
+          "cover": "https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Grid",
+          "year": "2022",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "The Long Dark",
+          "cover": "https://cdn2.steamgriddb.com/grid/edb0cd7f8358be6e2273b25a97ee95e4.png",
+          "year": "2017",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Thronebreaker: The Witcher Tales",
+          "cover": "https://cdn2.steamgriddb.com/grid/def6041160f19b89fa04d897b71aac98.png",
+          "year": "2018",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Серия Metro",
+          "cover": "https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Grid",
+          "year": "2022",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "RAGE",
+          "cover": "https://cdn2.steamgriddb.com/grid/748a516769a5b4377bd4d2febd8b452e.jpg",
+          "year": "2011",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need for Speed: The Run",
+          "cover": "https://cdn2.steamgriddb.com/grid/635d6ac5890c766cfddd67b3e0bafab2.png",
+          "year": "2011",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Lollipop Chainsaw",
+          "cover": "https://cdn2.steamgriddb.com/grid/87ea68f0c4ace817f2c415c79b397131.png",
+          "year": "2012",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Beyond: Two Souls",
+          "cover": "https://cdn2.steamgriddb.com/grid/871a84d1202eb7690577cdadfee758d7.png",
+          "year": "2013",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Detroit: Become Human",
+          "cover": "https://cdn2.steamgriddb.com/grid/2078750ea356ba9fd472655dec36c068.png",
+          "year": "2020",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Heavy Rain",
+          "cover": "https://cdn2.steamgriddb.com/grid/931d35c12aaf15a8091baaae8ccb3e18.png",
+          "year": "2010",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Lego City Undercover",
+          "cover": "https://cdn2.steamgriddb.com/grid/efe0ef8a495f5639a1d2ccc80684f5d8.jpg",
+          "year": "2017",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Immortals Fenyx Rising",
+          "cover": "https://cdn2.steamgriddb.com/grid/8179d43b4a16df23d2e5435d85f3a5bc.png",
+          "year": "2020",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Death Stranding",
+          "cover": "https://cdn2.steamgriddb.com/grid/b4bd0050a889379bcec828d6f03ad227.png",
+          "year": "2019",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Firewatch",
+          "cover": "https://cdn2.steamgriddb.com/grid/aa9264d85b7225106a396c7816efc645.png",
+          "year": "2016",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Max Payne 3",
+          "cover": "https://cdn2.steamgriddb.com/grid/c91d989c82b339a78ce0c05964eb2aaf.png",
+          "year": "2012",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Bully: Scholarship Edition",
+          "cover": "https://cdn2.steamgriddb.com/grid/4b6291c280039eefb1bb0bb9c443e0bb.jpg",
+          "year": "2008",
+          "platform": "Список M0lodec",
           "comment": "",
           "completed": false
         }
