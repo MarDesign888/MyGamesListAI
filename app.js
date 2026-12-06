@@ -1,5 +1,5 @@
 const CONFIG = {
-  GITHUB_USER: 'MarDesign888',
+  GITHUB_USER: 'mardesign888',
   GITHUB_REPO: 'MyGamesListAI',
   FILE_PATH: 'games.json',
   SGDB_PROXY_URL: 'https://mario888.workers.dev'
