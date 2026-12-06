@@ -11,19 +11,19 @@ let fileSha = '';
 let ghToken = localStorage.getItem('gh_tracker_token') || '';
 let gameplayPreviewSet = new Set();
 
-function isAdmin() {
-  return Boolean(ghToken);
-}
+const isAdmin = () => Boolean(ghToken);
 
 function escapeHtml(str) {
   if (!str) return '';
   return String(str)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#039;');
 }
 
+// 1. Загрузка данных
 async function loadData() {
   const url = 'https://api.github.com/repos/' + CONFIG.GITHUB_USER + '/' + CONFIG.GITHUB_REPO + '/contents/' + CONFIG.FILE_PATH;
   const res = await fetch(url, { cache: 'no-store' });
@@ -31,12 +31,14 @@ async function loadData() {
 
   fileSha = json.sha;
   const content = decodeURIComponent(escape(atob(json.content)));
-  const parsed = JSON.parse(content);
+  appData = JSON.parse(content);
 
-  appData = {
-    navLinks: Array.isArray(parsed.navLinks) ? parsed.navLinks : [],
-    tabs: Array.isArray(parsed.tabs) ? parsed.tabs : []
-  };
+  if (!Array.isArray(appData.tabs)) appData.tabs = [];
+  if (!Array.isArray(appData.navLinks)) {
+    appData.navLinks = [
+      { title: '🎮 Игры', url: 'https://mardesign888.github.io/MyGamesListAI/', active: true }
+    ];
+  }
 
   if (appData.tabs.length > 0 && !activeTabId) {
     activeTabId = appData.tabs[0].id;
@@ -44,9 +46,10 @@ async function loadData() {
   render();
 }
 
-async function saveData(statusMsg) {
+// 2. Сохранение в GitHub
+async function saveData(statusMsg = 'Сохранение...') {
   const statusEl = document.getElementById('statusText');
-  if (statusEl) statusEl.textContent = statusMsg || 'Сохранение...';
+  if (statusEl) statusEl.textContent = statusMsg;
 
   const contentBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(appData, null, 2))));
   const url = 'https://api.github.com/repos/' + CONFIG.GITHUB_USER + '/' + CONFIG.GITHUB_REPO + '/contents/' + CONFIG.FILE_PATH;
@@ -69,336 +72,367 @@ async function saveData(statusMsg) {
     fileSha = result.content.sha;
     if (statusEl) {
       statusEl.textContent = 'Сохранено!';
-      setTimeout(function() { statusEl.textContent = ''; }, 3000);
+      setTimeout(() => { statusEl.textContent = ''; }, 3000);
     }
   } else {
+    if (statusEl) statusEl.textContent = '';
     alert('Ошибка сохранения! Проверь права GitHub токена.');
   }
 }
 
+// 3. Отрисовка верхнего меню навигации
 function renderNav() {
-  const navContainer = document.getElementById('navLinks');
-  const addNavBtn = document.getElementById('addNavBtn');
-  addNavBtn.style.display = isAdmin() ? 'inline-block' : 'none';
+  const navEl = document.getElementById('topNav');
+  navEl.innerHTML = '';
 
-  navContainer.innerHTML = '<div class="nav-item"><a href="#" class="nav-link current">🎮 Игры</a></div>';
-
-  appData.navLinks.forEach(function(link, idx) {
-    const item = document.createElement('div');
-    item.className = 'nav-item';
+  appData.navLinks.forEach((link, idx) => {
+    const wrap = document.createElement('div');
+    wrap.className = 'nav-item-wrap';
 
     const a = document.createElement('a');
-    a.className = 'nav-link';
+    a.className = 'nav-link' + (link.active ? ' active' : '');
     a.href = link.url;
-    a.target = '_blank';
-    a.rel = 'noopener noreferrer';
     a.textContent = link.title;
-    item.appendChild(a);
+    if (!link.active) {
+      a.target = '_blank';
+      a.rel = 'noopener';
+    }
+    wrap.appendChild(a);
 
     if (isAdmin()) {
+      const editBtn = document.createElement('button');
+      editBtn.type = 'button';
+      editBtn.className = 'nav-admin-btn';
+      editBtn.title = 'Редактировать пункт меню';
+      editBtn.textContent = '✏️';
+      editBtn.onclick = () => editNavLink(idx);
+      wrap.appendChild(editBtn);
+
       const delBtn = document.createElement('button');
       delBtn.type = 'button';
-      delBtn.className = 'nav-del-btn';
-      delBtn.title = 'Удалить ссылку';
-      delBtn.textContent = '✕';
-      delBtn.onclick = async function() {
-        if (!confirm('Удалить ссылку «' + link.title + '» из меню?')) return;
-        appData.navLinks.splice(idx, 1);
-        renderNav();
-        await saveData('Меню обновлено...');
-      };
-      item.appendChild(delBtn);
+      delBtn.className = 'nav-admin-btn';
+      delBtn.title = 'Удалить пункт меню';
+      delBtn.textContent = '×';
+      delBtn.onclick = () => deleteNavLink(idx);
+      wrap.appendChild(delBtn);
     }
 
-    navContainer.appendChild(item);
+    navEl.appendChild(wrap);
   });
+
+  if (isAdmin()) {
+    const addBtn = document.createElement('button');
+    addBtn.type = 'button';
+    addBtn.className = 'add-nav-btn';
+    addBtn.textContent = '+ Добавить ссылку';
+    addBtn.onclick = addNavLink;
+    navEl.appendChild(addBtn);
+  }
 }
 
-function renderGlobalStats() {
+async function addNavLink() {
+  const title = prompt('Название пункта меню (например, 📚 Книги или 🎬 Фильмы):');
+  if (!title || !title.trim()) return;
+  const url = prompt('Вставь ссылку (URL) на трекер:');
+  if (!url || !url.trim()) return;
+
+  appData.navLinks.push({ title: title.trim(), url: url.trim(), active: false });
+  render();
+  await saveData('Меню обновлено...');
+}
+
+async function editNavLink(idx) {
+  const item = appData.navLinks[idx];
+  const newTitle = prompt('Новое название пункта меню:', item.title);
+  if (newTitle === null || !newTitle.trim()) return;
+  const newUrl = prompt('Новая ссылка (URL):', item.url);
+  if (newUrl === null || !newUrl.trim()) return;
+
+  item.title = newTitle.trim();
+  item.url = newUrl.trim();
+  render();
+  await saveData('Пункт меню обновлён...');
+}
+
+async function deleteNavLink(idx) {
+  if (!confirm('Удалить пункт «' + appData.navLinks[idx].title + '» из меню?')) return;
+  appData.navLinks.splice(idx, 1);
+  render();
+  await saveData('Пункт меню удалён...');
+}
+
+// 4. Общий прогресс
+function renderOverallProgress() {
   let total = 0;
   let done = 0;
-  appData.tabs.forEach(function(tab) {
-    total += tab.games.length;
-    done += tab.games.filter(function(g) { return g.completed; }).length;
+  appData.tabs.forEach(t => {
+    total += t.games.length;
+    done += t.games.filter(g => g.completed).length;
   });
-  const pct = total > 0 ? Math.round((done / total) * 100) : 0;
-  document.getElementById('globalStatsText').textContent = 'Общий прогресс: ' + done + ' из ' + total + ' игр';
-  document.getElementById('globalStatsPercent').textContent = pct + '%';
-  document.getElementById('globalProgressFill').style.width = pct + '%';
+  const percent = total > 0 ? Math.round((done / total) * 100) : 0;
+  document.getElementById('overallText').textContent = 'Общий прогресс: ' + done + ' из ' + total + ' игр';
+  document.getElementById('overallPercent').textContent = percent + '%';
+  document.getElementById('overallBar').style.width = percent + '%';
 }
 
+// 5. Основная отрисовка
 function render() {
-  renderNav();
-  renderGlobalStats();
-
   document.getElementById('adminPanel').classList.toggle('visible', isAdmin());
   document.getElementById('loginBtn').textContent = isAdmin() ? 'Выйти' : 'Вход для автора';
+
+  renderNav();
+  renderOverallProgress();
 
   const tabsEl = document.getElementById('tabs');
   tabsEl.innerHTML = '';
 
-  appData.tabs.forEach(function(tab) {
+  appData.tabs.forEach(tab => {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'tab' + (tab.id === activeTabId ? ' active' : '');
-    const doneCount = tab.games.filter(function(g) { return g.completed; }).length;
+    const doneCount = tab.games.filter(g => g.completed).length;
     btn.textContent = tab.title + ' (' + doneCount + '/' + tab.games.length + ')';
-    btn.onclick = function() {
-      activeTabId = tab.id;
-      render();
-    };
+    btn.onclick = () => { activeTabId = tab.id; render(); };
     tabsEl.appendChild(btn);
   });
 
   const toolbar = document.getElementById('toolbar');
-  const adminTabControls = document.getElementById('adminTabControls');
   const gridEl = document.getElementById('gamesGrid');
   gridEl.innerHTML = '';
 
-  const globalSearch = document.getElementById('globalSearchCheck').checked;
-  const currentTab = appData.tabs.find(function(t) { return t.id === activeTabId; });
-
-  if (!currentTab && !globalSearch) {
+  if (appData.tabs.length === 0) {
     toolbar.style.display = 'none';
     return;
   }
 
   toolbar.style.display = 'flex';
-  adminTabControls.style.display = (isAdmin() && currentTab && !globalSearch) ? 'flex' : 'none';
+  document.getElementById('tabAdminActions').style.display = isAdmin() ? 'flex' : 'none';
 
-  const query = document.getElementById('searchInput').value.trim().toLowerCase();
+  const searchQuery = document.getElementById('searchInput').value.trim().toLowerCase();
+  const isGlobal = document.getElementById('globalSearchCheck').checked;
   const filter = document.getElementById('filterSelect').value;
-  const sort = document.getElementById('sortSelect').value;
+  const sortMode = document.getElementById('sortSelect').value;
 
   let items = [];
-  if (globalSearch) {
-    appData.tabs.forEach(function(tab) {
-      tab.games.forEach(function(game, index) {
-        items.push({ game: game, index: index, tabId: tab.id, tabTitle: tab.title });
+  if (isGlobal && searchQuery) {
+    appData.tabs.forEach(tab => {
+      tab.games.forEach((game, idx) => {
+        items.push({ game, tabId: tab.id, tabTitle: tab.title, gameIndex: idx });
       });
     });
-  } else if (currentTab) {
-    currentTab.games.forEach(function(game, index) {
-      items.push({ game: game, index: index, tabId: currentTab.id, tabTitle: currentTab.title });
+  } else {
+    const currentTab = appData.tabs.find(t => t.id === activeTabId) || appData.tabs[0];
+    if (!currentTab) return;
+    currentTab.games.forEach((game, idx) => {
+      items.push({ game, tabId: currentTab.id, tabTitle: currentTab.title, gameIndex: idx });
     });
   }
 
-  items = items.filter(function(item) {
-    const g = item.game;
-    if (filter === 'todo' && g.completed) return false;
-    if (filter === 'done' && !g.completed) return false;
-    if (query) {
-      const hay = (g.name + ' ' + (g.comment || '') + ' ' + (g.platform || '') + ' ' + (g.year || '')).toLowerCase();
-      if (hay.indexOf(query) === -1) return false;
+  // Фильтрация
+  items = items.filter(({ game }) => {
+    if (filter === 'todo' && game.completed) return false;
+    if (filter === 'done' && !game.completed) return false;
+    if (searchQuery) {
+      const hay = [game.name, game.comment, game.platform, game.year].filter(Boolean).join(' ').toLowerCase();
+      if (!hay.includes(searchQuery)) return false;
     }
     return true;
   });
 
-  if (sort === 'name_asc') {
-    items.sort(function(a, b) { return a.game.name.localeCompare(b.game.name); });
-  } else if (sort === 'name_desc') {
-    items.sort(function(a, b) { return b.game.name.localeCompare(a.game.name); });
-  } else if (sort === 'year_desc') {
-    items.sort(function(a, b) { return (parseInt(b.game.year) || 0) - (parseInt(a.game.year) || 0); });
-  } else if (sort === 'year_asc') {
-    items.sort(function(a, b) { return (parseInt(a.game.year) || 9999) - (parseInt(b.game.year) || 9999); });
+  // Сортировка
+  if (sortMode === 'name_asc') {
+    items.sort((a, b) => a.game.name.localeCompare(b.game.name));
+  } else if (sortMode === 'name_desc') {
+    items.sort((a, b) => b.game.name.localeCompare(a.game.name));
+  } else if (sortMode === 'year_desc') {
+    items.sort((a, b) => (parseInt(b.game.year) || 0) - (parseInt(a.game.year) || 0));
+  } else if (sortMode === 'year_asc') {
+    items.sort((a, b) => (parseInt(a.game.year) || 9999) - (parseInt(b.game.year) || 9999));
   }
 
-  items.forEach(function(item) {
-    const game = item.game;
-    const gameKey = item.tabId + '_' + item.index;
-    const canToggleGameplay = !game.completed && Boolean(game.gameplay);
-    const showingGameplay = canToggleGameplay && gameplayPreviewSet.has(gameKey);
-    const displayImg = showingGameplay ? game.gameplay : game.cover;
+  items.forEach(({ game, tabId, tabTitle, gameIndex }) => {
+    const cardKey = tabId + '_' + gameIndex;
+    const hasGameplay = Boolean(game.gameplay && game.gameplay.trim());
+    const showGameplay = !game.completed && hasGameplay && gameplayPreviewSet.has(cardKey);
+    const displayImg = showGameplay ? game.gameplay : game.cover;
+    const canToggleImg = !game.completed && hasGameplay;
 
     const card = document.createElement('div');
     card.className = 'card' + (game.completed ? ' completed' : '');
 
     let metaHtml = '';
-    if (globalSearch) {
-      metaHtml += '<span class="tab-badge">' + escapeHtml(item.tabTitle) + '</span>';
-    }
-    if (game.platform) {
-      metaHtml += '<span class="meta-badge">' + escapeHtml(game.platform) + '</span>';
-    }
-    if (game.year) {
-      metaHtml += '<span class="meta-badge">' + escapeHtml(game.year) + '</span>';
+    if (game.platform || game.year) {
+      metaHtml += '<div class="game-meta">';
+      if (game.platform) metaHtml += '<span class="meta-tag">' + escapeHtml(game.platform) + '</span>';
+      if (game.year) metaHtml += '<span class="meta-tag">' + escapeHtml(game.year) + '</span>';
+      metaHtml += '</div>';
     }
 
-    let linkHtml = '';
-    if (game.link) {
-      linkHtml = '<a class="game-link" href="' + escapeHtml(game.link) + '" target="_blank" rel="noopener noreferrer">🔗 ' + escapeHtml(game.link) + '</a>';
-    }
+    const noteHtml = game.comment ? '<div class="note-indicator">💬 Заметка</div>' : '';
+    const linkHtml = game.link
+      ? '<a class="game-link" href="' + escapeHtml(game.link) + '" target="_blank" rel="noopener">🔗 ' + escapeHtml(game.link) + '</a>'
+      : '';
 
-    let adminButtonsHtml = '';
-    if (isAdmin()) {
-      adminButtonsHtml =
-        '<div class="card-actions">' +
-          '<button type="button" class="icon-btn check-btn" title="Отметить пройденной" onclick="toggleGame('' + item.tabId + '',' + item.index + ')">✓</button>' +
-          '<button type="button" class="icon-btn" title="Редактировать название" onclick="editName('' + item.tabId + '',' + item.index + ')">✏️</button>' +
-          '<button type="button" class="icon-btn" title="Заменить обложку" onclick="editCover('' + item.tabId + '',' + item.index + ')">🖼️</button>' +
-          '<button type="button" class="icon-btn" title="Скриншот геймплея" onclick="editGameplay('' + item.tabId + '',' + item.index + ')">🎮</button>' +
-          '<button type="button" class="icon-btn" title="Комментарий" onclick="editComment('' + item.tabId + '',' + item.index + ')">💬</button>' +
-          '<button type="button" class="icon-btn" title="Ссылка" onclick="editLink('' + item.tabId + '',' + item.index + ')">🔗</button>' +
-          '<button type="button" class="icon-btn" title="Платформа и год" onclick="editMeta('' + item.tabId + '',' + item.index + ')">📅</button>' +
-          '<button type="button" class="icon-btn" title="Удалить игру" onclick="deleteGame('' + item.tabId + '',' + item.index + ')">🗑️</button>' +
-        '</div>';
-    }
+    const adminBtns = isAdmin() ? (
+      '<div class="card-actions">' +
+        '<button type="button" class="icon-btn check-btn" title="Отметить пройденной" onclick="toggleGame(\'' + tabId + '\', ' + gameIndex + ')">✓</button>' +
+        '<button type="button" class="icon-btn" title="Редактировать название" onclick="editTitle(\'' + tabId + '\', ' + gameIndex + ')">✏️</button>' +
+        '<button type="button" class="icon-btn" title="Заменить обложку" onclick="editCover(\'' + tabId + '\', ' + gameIndex + ')">🖼️</button>' +
+        '<button type="button" class="icon-btn" title="Скриншот геймплея" onclick="editGameplay(\'' + tabId + '\', ' + gameIndex + ')">🎮</button>' +
+        '<button type="button" class="icon-btn" title="Заметка при наведении" onclick="editComment(\'' + tabId + '\', ' + gameIndex + ')">💬</button>' +
+        '<button type="button" class="icon-btn" title="Добавить ссылку" onclick="editLink(\'' + tabId + '\', ' + gameIndex + ')">🔗</button>' +
+        '<button type="button" class="icon-btn" title="Платформа и год" onclick="editMeta(\'' + tabId + '\', ' + gameIndex + ')">📅</button>' +
+        '<button type="button" class="icon-btn del-btn" title="Удалить игру" onclick="deleteGame(\'' + tabId + '\', ' + gameIndex + ')">🗑️</button>' +
+      '</div>'
+    ) : '';
 
     card.innerHTML =
-      '<div class="cover-wrap' + (canToggleGameplay ? ' has-gameplay' : '') + '" onclick="toggleGameplayPreview('' + item.tabId + '',' + item.index + ')">' +
-        (game.completed ? '<div class="done-badge">✓ ПРОЙДЕНО</div>' : '') +
-        (showingGameplay ? '<div class="gameplay-badge">🎮 ГЕЙМПЛЕЙ</div>' : '') +
-        '<img src="' + escapeHtml(displayImg) + '" alt="' + escapeHtml(game.name) + '" loading="lazy">' +
+      '<div class="cover-wrap' + (canToggleImg ? ' clickable' : '') + '"' +
+        (canToggleImg ? ' onclick="toggleGameplayPreview(\'' + cardKey + '\')" title="Нажми, чтобы переключить обложку / геймплей"' : '') + '>' +
+        (game.completed ? '<div class="badge-completed">✓ ПРОЙДЕНО</div>' : '') +
+        (showGameplay ? '<div class="badge-gameplay">🎮 ГЕЙМПЛЕЙ</div>' : '') +
+        (isGlobal && searchQuery ? '<div class="badge-tab">' + escapeHtml(tabTitle) + '</div>' : '') +
         (game.comment ? '<div class="comment-overlay">' + escapeHtml(game.comment) + '</div>' : '') +
+        '<img src="' + escapeHtml(displayImg) + '" alt="' + escapeHtml(game.name) + '" loading="lazy">' +
       '</div>' +
       '<div class="card-body">' +
-        '<div class="game-title">' + escapeHtml(game.name) + '</div>' +
-        (metaHtml ? '<div class="meta-row">' + metaHtml + '</div>' : '') +
-        (game.comment ? '<div class="note-indicator">💬 Заметка</div>' : '') +
-        linkHtml +
-        adminButtonsHtml +
+        '<div>' +
+          '<div class="game-title">' + escapeHtml(game.name) + '</div>' +
+          metaHtml +
+          noteHtml +
+          linkHtml +
+        '</div>' +
+        adminBtns +
       '</div>';
 
     gridEl.appendChild(card);
   });
 }
 
-function getGame(tabId, index) {
-  const tab = appData.tabs.find(function(t) { return t.id === tabId; });
-  return tab ? tab.games[index] : null;
-}
-
-window.toggleGameplayPreview = function(tabId, index) {
-  const game = getGame(tabId, index);
-  if (!game || game.completed || !game.gameplay) return;
-  const key = tabId + '_' + index;
-  if (gameplayPreviewSet.has(key)) {
-    gameplayPreviewSet.delete(key);
+// 6. Действия с карточками
+window.toggleGameplayPreview = (cardKey) => {
+  if (gameplayPreviewSet.has(cardKey)) {
+    gameplayPreviewSet.delete(cardKey);
   } else {
-    gameplayPreviewSet.add(key);
+    gameplayPreviewSet.add(cardKey);
   }
   render();
 };
 
-window.toggleGame = async function(tabId, index) {
-  const game = getGame(tabId, index);
-  if (!game) return;
-  game.completed = !game.completed;
-  gameplayPreviewSet.delete(tabId + '_' + index);
+window.toggleGame = async (tabId, gameIndex) => {
+  const tab = appData.tabs.find(t => t.id === tabId);
+  if (!tab) return;
+  tab.games[gameIndex].completed = !tab.games[gameIndex].completed;
   render();
-  await saveData('Обновляем статус...');
+  await saveData('Статус обновлён...');
 };
 
-window.editName = async function(tabId, index) {
-  const game = getGame(tabId, index);
-  if (!game) return;
-  const val = prompt('Новое название игры:', game.name);
-  if (val && val.trim()) {
-    game.name = val.trim();
+window.editTitle = async (tabId, gameIndex) => {
+  const tab = appData.tabs.find(t => t.id === tabId);
+  if (!tab) return;
+  const newName = prompt('Новое название игры:', tab.games[gameIndex].name);
+  if (newName !== null && newName.trim()) {
+    tab.games[gameIndex].name = newName.trim();
     render();
     await saveData('Название обновлено...');
   }
 };
 
-window.editCover = async function(tabId, index) {
-  const game = getGame(tabId, index);
-  if (!game) return;
-  const val = prompt('Прямая ссылка на обложку:', game.cover);
-  if (val && val.trim()) {
-    game.cover = val.trim();
+window.editCover = async (tabId, gameIndex) => {
+  const tab = appData.tabs.find(t => t.id === tabId);
+  if (!tab) return;
+  const newUrl = prompt('Вставь прямую ссылку на обложку:', tab.games[gameIndex].cover);
+  if (newUrl !== null && newUrl.trim()) {
+    tab.games[gameIndex].cover = newUrl.trim();
     render();
     await saveData('Обложка обновлена...');
   }
 };
 
-window.editGameplay = async function(tabId, index) {
-  const game = getGame(tabId, index);
-  if (!game) return;
-  const val = prompt('Прямая ссылка на скриншот геймплея (оставь пустым, чтобы убрать):', game.gameplay || '');
-  if (val !== null) {
-    game.gameplay = val.trim();
-    gameplayPreviewSet.delete(tabId + '_' + index);
+window.editGameplay = async (tabId, gameIndex) => {
+  const tab = appData.tabs.find(t => t.id === tabId);
+  if (!tab) return;
+  const current = tab.games[gameIndex].gameplay || '';
+  const newUrl = prompt('Вставь ссылку на скриншот геймплея (оставь пустым, чтобы убрать):', current);
+  if (newUrl !== null) {
+    tab.games[gameIndex].gameplay = newUrl.trim();
     render();
     await saveData('Скриншот геймплея обновлён...');
   }
 };
 
-window.editComment = async function(tabId, index) {
-  const game = getGame(tabId, index);
-  if (!game) return;
-  const val = prompt('Комментарий к игре (появится при наведении на обложку):', game.comment || '');
-  if (val !== null) {
-    game.comment = val.trim();
+window.editComment = async (tabId, gameIndex) => {
+  const tab = appData.tabs.find(t => t.id === tabId);
+  if (!tab) return;
+  const current = tab.games[gameIndex].comment || '';
+  const newComment = prompt('Заметка к игре (появится при наведении на обложку):', current);
+  if (newComment !== null) {
+    tab.games[gameIndex].comment = newComment.trim();
     render();
-    await saveData('Комментарий сохранён...');
+    await saveData('Заметка сохранена...');
   }
 };
 
-window.editLink = async function(tabId, index) {
-  const game = getGame(tabId, index);
-  if (!game) return;
-  const val = prompt('Ссылка (появится под заметкой, оставь пустым для удаления):', game.link || '');
-  if (val !== null) {
-    game.link = val.trim();
+window.editLink = async (tabId, gameIndex) => {
+  const tab = appData.tabs.find(t => t.id === tabId);
+  if (!tab) return;
+  const current = tab.games[gameIndex].link || '';
+  const newLink = prompt('Вставь ссылку для карточки (оставь пустым, чтобы удалить):', current);
+  if (newLink !== null) {
+    tab.games[gameIndex].link = newLink.trim();
     render();
-    await saveData('Ссылка обновлена...');
+    await saveData('Ссылка сохранена...');
   }
 };
 
-window.editMeta = async function(tabId, index) {
-  const game = getGame(tabId, index);
-  if (!game) return;
-  const plat = prompt('Платформа (например: PC, Sega, PS2):', game.platform || '');
-  if (plat === null) return;
-  const yr = prompt('Год выпуска:', game.year || '');
-  if (yr === null) return;
-  game.platform = plat.trim();
-  game.year = yr.trim();
+window.editMeta = async (tabId, gameIndex) => {
+  const tab = appData.tabs.find(t => t.id === tabId);
+  if (!tab) return;
+  const game = tab.games[gameIndex];
+  const newPlatform = prompt('Платформа (например, PC, Sega, PS2):', game.platform || '');
+  if (newPlatform === null) return;
+  const newYear = prompt('Год выпуска:', game.year || '');
+  if (newYear === null) return;
+
+  game.platform = newPlatform.trim();
+  game.year = newYear.trim();
   render();
   await saveData('Данные обновлены...');
 };
 
-window.deleteGame = async function(tabId, index) {
-  const tab = appData.tabs.find(function(t) { return t.id === tabId; });
+window.deleteGame = async (tabId, gameIndex) => {
+  const tab = appData.tabs.find(t => t.id === tabId);
   if (!tab) return;
-  if (!confirm('Удалить игру «' + tab.games[index].name + '»?')) return;
-  tab.games.splice(index, 1);
+  if (!confirm('Удалить игру «' + tab.games[gameIndex].name + '» из списка?')) return;
+  tab.games.splice(gameIndex, 1);
   render();
   await saveData('Игра удалена...');
 };
 
-document.getElementById('addNavBtn').onclick = async function() {
-  const title = prompt('Название пункта меню (например: 📚 Книги или 🎬 Фильмы):');
-  if (!title || !title.trim()) return;
-  const url = prompt('Ссылка (например: https://mardesign888.github.io/MyBooksListAI/):');
-  if (!url || !url.trim()) return;
-  appData.navLinks.push({ title: title.trim(), url: url.trim() });
-  renderNav();
-  await saveData('Ссылка добавлена в меню...');
-};
-
-document.getElementById('renameTabBtn').onclick = async function() {
-  const currentTab = appData.tabs.find(function(t) { return t.id === activeTabId; });
-  if (!currentTab) return;
-  const newTitle = prompt('Новое название списка:', currentTab.title);
-  if (newTitle && newTitle.trim()) {
-    currentTab.title = newTitle.trim();
+// 7. Управление списками (вкладками)
+document.getElementById('renameTabBtn').onclick = async () => {
+  const tab = appData.tabs.find(t => t.id === activeTabId);
+  if (!tab) return;
+  const newTitle = prompt('Новое название списка:', tab.title);
+  if (newTitle !== null && newTitle.trim()) {
+    tab.title = newTitle.trim();
     render();
     await saveData('Список переименован...');
   }
 };
 
-document.getElementById('deleteTabBtn').onclick = async function() {
-  if (!confirm('Точно удалить этот список целиком?')) return;
-  appData.tabs = appData.tabs.filter(function(t) { return t.id !== activeTabId; });
+document.getElementById('deleteTabBtn').onclick = async () => {
+  const tab = appData.tabs.find(t => t.id === activeTabId);
+  if (!tab) return;
+  if (!confirm('Точно удалить список «' + tab.title + '» целиком?')) return;
+  appData.tabs = appData.tabs.filter(t => t.id !== activeTabId);
   activeTabId = appData.tabs[0] ? appData.tabs[0].id : null;
   render();
   await saveData('Список удалён...');
 };
 
-document.getElementById('moveLeftBtn').onclick = async function() {
-  const idx = appData.tabs.findIndex(function(t) { return t.id === activeTabId; });
+document.getElementById('moveTabLeftBtn').onclick = async () => {
+  const idx = appData.tabs.findIndex(t => t.id === activeTabId);
   if (idx > 0) {
     const temp = appData.tabs[idx - 1];
     appData.tabs[idx - 1] = appData.tabs[idx];
@@ -408,8 +442,8 @@ document.getElementById('moveLeftBtn').onclick = async function() {
   }
 };
 
-document.getElementById('moveRightBtn').onclick = async function() {
-  const idx = appData.tabs.findIndex(function(t) { return t.id === activeTabId; });
+document.getElementById('moveTabRightBtn').onclick = async () => {
+  const idx = appData.tabs.findIndex(t => t.id === activeTabId);
   if (idx !== -1 && idx < appData.tabs.length - 1) {
     const temp = appData.tabs[idx + 1];
     appData.tabs[idx + 1] = appData.tabs[idx];
@@ -419,134 +453,124 @@ document.getElementById('moveRightBtn').onclick = async function() {
   }
 };
 
-async function fetchGameInfo(gameName) {
-  const res = await fetch(CONFIG.SGDB_PROXY_URL, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ gameName: gameName })
-  });
-  return await res.json();
+// 8. Поиск информации об игре через воркер
+async function fetchGameInfo(gameName, fallbackPlatform) {
+  try {
+    const res = await fetch(CONFIG.SGDB_PROXY_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ gameName })
+    });
+    const data = await res.json();
+    return {
+      name: data.name || gameName,
+      cover: data.cover || 'https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Cover',
+      gameplay: '',
+      comment: '',
+      link: '',
+      platform: fallbackPlatform || '',
+      year: data.year ? String(data.year) : '',
+      completed: false
+    };
+  } catch {
+    return {
+      name: gameName,
+      cover: 'https://placehold.co/600x900/1e1e1e/ff5555?text=Error',
+      gameplay: '',
+      comment: '',
+      link: '',
+      platform: fallbackPlatform || '',
+      year: '',
+      completed: false
+    };
+  }
 }
 
-document.getElementById('addSingleGameBtn').onclick = async function() {
-  const currentTab = appData.tabs.find(function(t) { return t.id === activeTabId; });
-  if (!currentTab) return alert('Сначала создай или выбери список!');
-
+// 9. Добавление одной игры в активный список
+document.getElementById('addSingleGameBtn').onclick = async () => {
   const nameInput = document.getElementById('singleGameName');
   const platInput = document.getElementById('singleGamePlatform');
   const statusEl = document.getElementById('statusText');
 
-  const rawName = nameInput.value.trim();
-  if (!rawName) return alert('Введи название игры!');
+  const gameName = nameInput.value.trim();
+  if (!gameName) return alert('Введи название игры');
 
-  statusEl.textContent = 'Ищем обложку для ' + rawName + '...';
-  try {
-    const info = await fetchGameInfo(rawName);
-    currentTab.games.push({
-      name: info.name || rawName,
-      cover: info.cover || 'https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Cover',
-      gameplay: '',
-      platform: platInput.value.trim() || currentTab.title,
-      year: info.year || '',
-      comment: '',
-      link: '',
-      completed: false
-    });
-  } catch (e) {
-    currentTab.games.push({
-      name: rawName,
-      cover: 'https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Cover',
-      gameplay: '',
-      platform: platInput.value.trim() || currentTab.title,
-      year: '',
-      comment: '',
-      link: '',
-      completed: false
-    });
+  let currentTab = appData.tabs.find(t => t.id === activeTabId);
+  if (!currentTab) {
+    const newTab = { id: 'tab_' + Date.now(), title: 'Основной список', games: [] };
+    appData.tabs.push(newTab);
+    activeTabId = newTab.id;
+    currentTab = newTab;
   }
 
+  statusEl.textContent = 'Ищем игру «' + gameName + '»...';
+  const platform = platInput.value.trim() || currentTab.title;
+  const gameObj = await fetchGameInfo(gameName, platform);
+
+  currentTab.games.push(gameObj);
   nameInput.value = '';
   platInput.value = '';
   render();
   await saveData('Игра добавлена!');
 };
 
-document.getElementById('uploadBtn').onclick = async function() {
-  const title = document.getElementById('tabTitle').value.trim();
+// 10. Импорт из .txt файла (без регулярных выражений со слэшами)
+document.getElementById('uploadBtn').onclick = async () => {
+  const titleInput = document.getElementById('tabTitle');
   const fileInput = document.getElementById('txtFile');
   const statusEl = document.getElementById('statusText');
 
+  const title = titleInput.value.trim();
   if (!title || !fileInput.files[0]) {
     return alert('Укажи название списка и выбери .txt файл');
   }
 
   const text = await fileInput.files[0].text();
-  const normalized = text.split(String.fromCharCode(13)).join('');
-  const lines = normalized.split(String.fromCharCode(10)).map(function(l) { return l.trim(); }).filter(Boolean);
+  const lines = text.split(String.fromCharCode(10)).map(l => l.trim()).filter(Boolean);
   const games = [];
 
   for (let i = 0; i < lines.length; i++) {
     statusEl.textContent = 'Поиск обложек: ' + (i + 1) + ' из ' + lines.length + ' (' + lines[i] + ')...';
-    try {
-      const info = await fetchGameInfo(lines[i]);
-      games.push({
-        name: info.name || lines[i],
-        cover: info.cover || 'https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Cover',
-        gameplay: '',
-        platform: title,
-        year: info.year || '',
-        comment: '',
-        link: '',
-        completed: false
-      });
-    } catch (e) {
-      games.push({
-        name: lines[i],
-        cover: 'https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Cover',
-        gameplay: '',
-        platform: title,
-        year: '',
-        comment: '',
-        link: '',
-        completed: false
-      });
-    }
+    const gameObj = await fetchGameInfo(lines[i], title);
+    games.push(gameObj);
   }
 
   const newTabId = 'tab_' + Date.now();
-  appData.tabs.push({ id: newTabId, title: title, games: games });
+  appData.tabs.push({ id: newTabId, title, games });
   activeTabId = newTabId;
 
   render();
   await saveData('Список сохранён в GitHub!');
-  document.getElementById('tabTitle').value = '';
+  titleInput.value = '';
   fileInput.value = '';
 };
 
-document.getElementById('backupBtn').onclick = function() {
-  const dataStr = JSON.stringify(appData, null, 2);
-  const blob = new Blob([dataStr], { type: 'application/json' });
+// 11. Скачивание бэкапа
+document.getElementById('backupBtn').onclick = () => {
+  const blob = new Blob([JSON.stringify(appData, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
-  const today = new Date().toISOString().slice(0, 10);
+  const dateStr = new Date().toISOString().slice(0, 10);
   a.href = url;
-  a.download = 'games-backup-' + today + '.json';
+  a.download = 'games-backup-' + dateStr + '.json';
   a.click();
   URL.revokeObjectURL(url);
 };
 
+// 12. Фильтры и поиск
 document.getElementById('searchInput').oninput = render;
 document.getElementById('globalSearchCheck').onchange = render;
 document.getElementById('filterSelect').onchange = render;
 document.getElementById('sortSelect').onchange = render;
 
-document.getElementById('loginBtn').onclick = function() {
+// 13. Авторизация
+document.getElementById('loginBtn').onclick = () => {
   if (isAdmin()) {
     localStorage.removeItem('gh_tracker_token');
     ghToken = '';
     render();
   } else {
-    const token = prompt('Введи GitHub Token:');
+    const token = prompt('Введи GitHub Personal Access Token:');
     if (token && token.trim()) {
       localStorage.setItem('gh_tracker_token', token.trim());
       ghToken = token.trim();
