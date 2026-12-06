@@ -1,4 +1,16 @@
 {
+  "navLinks": [
+    {
+      "title": "🎮 Игры",
+      "url": "https://mardesign888.github.io/MyGamesListAI/",
+      "active": true
+    },
+    {
+      "title": "Книги",
+      "url": "https://mardesign888.github.io/MyGamesListAI/",
+      "active": false
+    }
+  ],
   "tabs": [
     {
       "id": "tab_1796545040474",
@@ -441,7 +453,8 @@
           "comment": "",
           "completed": false
         }
-      ]
+      ],
+      "name": "NES"
     },
     {
       "id": "tab_1796541285557",
@@ -3758,18 +3771,6 @@
           "completed": false
         }
       ]
-    }
-  ],
-  "navLinks": [
-    {
-      "title": "🎮 Игры",
-      "url": "https://mardesign888.github.io/MyGamesListAI/",
-      "active": true
-    },
-    {
-      "title": "Книги",
-      "url": "https://mardesign888.github.io/MyGamesListAI/",
-      "active": false
     }
   ]
 }
