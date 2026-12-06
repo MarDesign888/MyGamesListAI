@@ -2284,7 +2284,7 @@
           "year": "2013",
           "platform": "Серия NFS",
           "comment": "",
-          "completed": false
+          "completed": true
         },
         {
           "name": "Need for Speed: No Limits (2014) Андроид",
@@ -2308,7 +2308,7 @@
           "year": "2017",
           "platform": "Серия NFS",
           "comment": "",
-          "completed": false
+          "completed": true
         },
         {
           "name": "Need for Speed: Edge (2017)",
