@@ -38,7 +38,6 @@
             margin: 0 auto;
         }
 
-        /* Шапка */
         header {
             display: flex;
             flex-wrap: wrap;
@@ -118,12 +117,10 @@
             border-color: var(--danger);
         }
 
-        /* Скрытие элементов для гостей */
         body:not(.admin-mode) .admin-only {
             display: none !important;
         }
 
-        /* Вкладки списков */
         .tabs-bar {
             display: flex;
             flex-wrap: wrap;
@@ -160,7 +157,6 @@
             border-radius: 12px;
         }
 
-        /* Панель статистики и фильтров */
         .stats-panel {
             background: var(--bg-card);
             border: 1px solid var(--border);
@@ -244,7 +240,6 @@
 
         .search-input:focus { border-color: var(--accent); }
 
-        /* Сетка игр */
         .games-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
@@ -271,9 +266,7 @@
             user-select: none;
         }
 
-        body.admin-mode .game-card {
-            cursor: pointer;
-        }
+        body.admin-mode .game-card { cursor: pointer; }
 
         body.admin-mode .game-card:hover {
             transform: translateY(-4px);
@@ -283,7 +276,7 @@
         .cover-wrapper {
             position: relative;
             width: 100%;
-            aspect-ratio: 3 / 4;
+            aspect-ratio: 2 / 3;
             background: #12141a;
             overflow: hidden;
         }
@@ -382,7 +375,6 @@
             color: var(--text-muted);
         }
 
-        /* Модальные окна */
         .modal-backdrop {
             position: fixed;
             inset: 0;
@@ -465,6 +457,7 @@
     </style>
 </head>
 <body>
+
 <div class="container">
     <header>
         <div class="title-block">
@@ -480,12 +473,12 @@
         </div>
     </header>
 
-    <div class="tabs-bar" id="tabsBar"></div>
-
     <div class="loading-bar" id="loadingBar">
-        <span id="loadingText">Загрузка обложек: 0 / 0...</span>
+        <span id="loadingText">Поиск обложек: 0 / 0...</span>
         <button onclick="cancelFetch = true">Остановить</button>
     </div>
+
+    <div class="tabs-bar" id="tabsBar"></div>
 
     <div id="listContent" style="display:none;">
         <div class="stats-panel">
@@ -522,7 +515,6 @@
     </div>
 </div>
 
-<!-- Модалка входа GitHub -->
 <div class="modal-backdrop" id="authModal">
     <div class="modal">
         <h2>Вход для владельца (GitHub)</h2>
@@ -538,7 +530,7 @@
             <input type="text" id="ghRepoInput" placeholder="например: games">
         </div>
         <div class="form-group">
-            <label>GitHub Personal Access Token (права Contents: Read & Write):</label>
+            <label>GitHub Personal Access Token:</label>
             <input type="password" id="ghTokenInput" placeholder="github_pat_...">
         </div>
         <div class="modal-actions" style="justify-content: space-between;">
@@ -551,16 +543,15 @@
     </div>
 </div>
 
-<!-- Модалка настроек RAWG -->
 <div class="modal-backdrop" id="settingsModal">
     <div class="modal">
-        <h2>Настройки RAWG API</h2>
+        <h2>Настройки поиска обложек</h2>
         <p style="font-size:0.84rem; color:var(--text-muted); line-height:1.4;">
-            Бесплатный ключ с <a href="https://rawg.io/apidocs" target="_blank" style="color:var(--accent);">rawg.io/apidocs</a> для автозагрузки обложек и дат. Сохранится в облаке вместе со списками.
+            По умолчанию обложки и даты автоматически загружаются из <b>базы Steam</b> (ключ не требуется). Дополнительно можно указать ключ RAWG API как запасной источник.
         </p>
         <div class="form-group">
-            <label>API ключ RAWG:</label>
-            <input type="text" id="apiKeyInput" placeholder="Вставьте ключ...">
+            <label>Запасной API ключ RAWG (необязательно):</label>
+            <input type="text" id="apiKeyInput" placeholder="Оставьте пустым для поиска только в Steam">
         </div>
         <div class="modal-actions">
             <button onclick="closeModal('settingsModal')">Отмена</button>
@@ -569,7 +560,6 @@
     </div>
 </div>
 
-<!-- Модалка нового списка -->
 <div class="modal-backdrop" id="newListModal">
     <div class="modal">
         <h2>Новый список прохождения</h2>
@@ -587,12 +577,11 @@
         </div>
         <div class="modal-actions">
             <button onclick="closeModal('newListModal')">Отмена</button>
-            <button class="primary" onclick="createNewList()">Создать</button>
+            <button class="primary" onclick="createNewList()">Создать и найти обложки</button>
         </div>
     </div>
 </div>
 
-<!-- Модалка редактирования игры -->
 <div class="modal-backdrop" id="editGameModal">
     <div class="modal">
         <h2>Редактировать игру</h2>
@@ -616,7 +605,6 @@
     </div>
 </div>
 
-<!-- Модалка добавления 1 игры -->
 <div class="modal-backdrop" id="addSingleModal">
     <div class="modal">
         <h2>Добавить игру в список</h2>
@@ -650,7 +638,7 @@
     let fileSha = null;
     let saveTimeout = null;
 
-    const FALLBACK_COVER = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='400' viewBox='0 0 300 400'><rect width='300' height='400' fill='%231e222b'/><text x='50%' y='50%' fill='%236b7280' font-family='sans-serif' font-size='18' text-anchor='middle'>Нет обложки</text></svg>";
+    const FALLBACK_COVER = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%231e222b'/><text x='50%' y='50%' fill='%236b7280' font-family='sans-serif' font-size='18' text-anchor='middle'>Нет обложки</text></svg>";
 
     function detectGitHubRepo() {
         const host = window.location.hostname;
@@ -713,7 +701,7 @@
                     appData = JSON.parse(decoded);
                     setSyncStatus('☁ Синхронизировано', 'saved');
                 } else if (res.status === 404) {
-                    setSyncStatus('Новый репозиторий (создайте список)', '');
+                    setSyncStatus('Готов к работе (создайте список)', '');
                 } else {
                     throw new Error('Ошибка доступа GitHub: ' + res.status);
                 }
@@ -784,8 +772,6 @@
                 fileSha = result.content.sha;
                 setSyncStatus('☁ Сохранено', 'saved');
             } else {
-                const errData = await putRes.json();
-                console.error('GitHub PUT error:', errData);
                 if (putRes.status === 409) {
                     fileSha = null;
                     setTimeout(saveDataToGitHub, 500);
@@ -804,7 +790,8 @@
     }
 
     function decodeBase64Unicode(str) {
-        return decodeURIComponent(escape(atob(str.replace(/\n/g, ''))));
+        return decodeURIComponent(escape(atob(str.replace(/
+/g, ''))));
     }
 
     function openModal(id) { document.getElementById(id).classList.add('open'); }
@@ -870,10 +857,12 @@
             const file = fileInput.files[0];
             if (!name) name = file.name.replace(/\.txt$/i, '');
             const text = await file.text();
-            rawLines = text.split(/\r?\n/);
+            rawLines = text.split(/?
+/);
         } else if (manualText.trim()) {
             if (!name) name = 'Новый список';
-            rawLines = manualText.split(/\r?\n/);
+            rawLines = manualText.split(/?
+/);
         } else {
             alert('Выберите .txt файл или введите названия игр!');
             return;
@@ -903,13 +892,8 @@
         closeModal('newListModal');
         renderTabs();
         renderActiveList();
-        await saveDataToGitHub();
 
-        if (appData.apiKey) {
-            fetchCoversForList(newList);
-        } else {
-            alert('Список создан! Укажите ключ RAWG в «⚙ Настройки», чтобы загрузить обложки.');
-        }
+        fetchCoversForList(newList);
     }
 
     async function addSingleGame() {
@@ -931,35 +915,59 @@
         renderTabs();
         renderActiveList();
 
-        if (appData.apiKey) {
-            await fetchGameInfo(newGame);
-            renderGames();
-        }
+        await fetchGameInfo(newGame);
+        renderGames();
         scheduleSave();
     }
 
     async function fetchGameInfo(game) {
-        if (!appData.apiKey) return;
         try {
-            const url = `https://api.rawg.io/api/games?key=${encodeURIComponent(appData.apiKey)}&search=${encodeURIComponent(game.title)}&page_size=1`;
-            const response = await fetch(url);
-            if (!response.ok) return;
-            const data = await response.json();
-            if (data.results && data.results.length > 0) {
-                const info = data.results[0];
-                if (info.background_image) game.cover = info.background_image;
-                if (info.released) game.released = formatDate(info.released);
+            const steamSearchUrl = `https://store.steampowered.com/api/storesearch/?term=${encodeURIComponent(game.title)}&l=russian&cc=RU`;
+            const proxyUrl = `https://api.allorigins.win/get?url=${encodeURIComponent(steamSearchUrl)}`;
+            const res = await fetch(proxyUrl);
+            if (res.ok) {
+                const wrapper = await res.json();
+                const data = JSON.parse(wrapper.contents);
+                if (data && data.items && data.items.length > 0) {
+                    const item = data.items[0];
+                    game.cover = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${item.id}/library_600x900.jpg`;
+
+                    try {
+                        const detailsUrl = `https://store.steampowered.com/api/appdetails?appids=${item.id}&l=russian`;
+                        const detRes = await fetch(`https://api.allorigins.win/get?url=${encodeURIComponent(detailsUrl)}`);
+                        if (detRes.ok) {
+                            const detWrap = await detRes.json();
+                            const detData = JSON.parse(detWrap.contents);
+                            if (detData[item.id]?.success && detData[item.id].data?.release_date?.date) {
+                                game.released = detData[item.id].data.release_date.date;
+                            }
+                        }
+                    } catch (e) {}
+
+                    return;
+                }
             }
         } catch (err) {
-            console.warn('Ошибка поиска:', game.title);
+            console.warn('Steam search fallback для:', game.title);
+        }
+
+        if (appData.apiKey) {
+            try {
+                const url = `https://api.rawg.io/api/games?key=${encodeURIComponent(appData.apiKey)}&search=${encodeURIComponent(game.title)}&page_size=1`;
+                const response = await fetch(url);
+                if (response.ok) {
+                    const data = await response.json();
+                    if (data.results && data.results.length > 0) {
+                        const info = data.results[0];
+                        if (info.background_image) game.cover = info.background_image;
+                        if (info.released) game.released = formatDate(info.released);
+                    }
+                }
+            } catch (err) {}
         }
     }
 
     async function fetchCoversForList(list) {
-        if (!appData.apiKey) {
-            openSettingsModal();
-            return;
-        }
         const gamesToFetch = list.games.filter(g => !g.cover);
         if (gamesToFetch.length === 0) return;
 
@@ -970,10 +978,10 @@
 
         for (let i = 0; i < gamesToFetch.length; i++) {
             if (cancelFetch) break;
-            loadingText.textContent = `Обложки: ${i + 1} / ${gamesToFetch.length} (${gamesToFetch[i].title})`;
+            loadingText.textContent = `Поиск обложек: ${i + 1} / ${gamesToFetch.length} (${gamesToFetch[i].title})`;
             await fetchGameInfo(gamesToFetch[i]);
             if (activeListId === list.id) renderGames();
-            await new Promise(r => setTimeout(r, 250));
+            await new Promise(r => setTimeout(r, 300));
         }
 
         loadingBar.classList.remove('active');
