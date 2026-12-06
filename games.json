@@ -46,7 +46,8 @@
           "year": "1983",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://i.ytimg.com/vi/rlqYs05ySqQ/maxresdefault.jpg"
         },
         {
           "name": "Teenage Mutant Ninja Turtles II: The Arcade Game",
