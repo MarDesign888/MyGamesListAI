@@ -37,12 +37,12 @@
         {
           "name": "RoboCop Versus The Terminator",
           "cover": "https://cdn2.steamgriddb.com/grid/9c9f7290cce668ad1cb399e8c2124115.png",
-          "completed": true
+          "completed": false
         },
         {
           "name": "Golden Axe III",
           "cover": "https://cdn2.steamgriddb.com/grid/18b52216a73590bbbbf9fc5d1342cee5.png",
-          "completed": true
+          "completed": false
         },
         {
           "name": "Sunset Riders",
