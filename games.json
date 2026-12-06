@@ -1678,7 +1678,8 @@
           "completed": false
         }
       ],
-      "name": "GTA"
+      "name": "GTA",
+      "heroBg": "https://cdn2.steamgriddb.com/hero_thumb/d9788dca1673b499692fc7ab062e283f.jpg"
     },
     {
       "id": "tab_1796551490039",
