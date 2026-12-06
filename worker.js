@@ -12,13 +12,6 @@ export default {
 
     try {
       const apiKey = (env.SGDB_API_KEY || '').trim();
-      if (!apiKey) {
-        return new Response(JSON.stringify({
-          name: 'Ошибка: пустой SGDB_API_KEY в Cloudflare',
-          cover: 'https://placehold.co'
-        }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
-      }
-
       const { gameName } = await request.json();
       const headers = {
         'Authorization': 'Bearer ' + apiKey,
@@ -26,17 +19,10 @@ export default {
       };
 
       const cleanName = gameName.replace(/\s*\(.*?\)\s*/g, '').trim();
-      const searchUrl = 'https://steamgriddb.com' + encodeURIComponent(cleanName);
+      const base = 'https://steamgriddb.com';
+      const searchUrl = [base, 'search', 'autocomplete', encodeURIComponent(cleanName)].join('/');
 
       const searchRes = await fetch(searchUrl, { headers });
-
-      if (!searchRes.ok) {
-        return new Response(JSON.stringify({
-          name: gameName + ' (Код: ' + searchRes.status + ')',
-          cover: 'https://placehold.co+' + searchRes.status
-        }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
-      }
-
       const searchData = await searchRes.json();
 
       if (!searchData.success || !searchData.data || searchData.data.length === 0) {
@@ -47,7 +33,7 @@ export default {
       }
 
       const game = searchData.data[0];
-      const gridsUrl = 'https://steamgriddb.com' + game.id + '?dimensions=600x900';
+      const gridsUrl = [base, 'grids', 'game', game.id].join('/') + '?dimensions=600x900';
 
       const gridsRes = await fetch(gridsUrl, { headers });
       const gridsData = await gridsRes.json();
