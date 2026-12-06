@@ -14,15 +14,16 @@ export default {
       const apiKey = (env.SGDB_API_KEY || '').trim();
       if (!apiKey) {
         return new Response(JSON.stringify({
-          name: 'Ошибка: пустой ключ SGDB_API_KEY в Cloudflare',
-          cover: 'https://placehold.co/600x900/1e1e1e/ff5555?text=Empty+Key'
+          name: 'Ошибка: пустой SGDB_API_KEY в Cloudflare',
+          cover: 'https://placehold.co/600x900/1e1e1e/ff5555?text=Empty+Key',
+          year: '',
+          platforms: ''
         }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
       }
 
       const { gameName } = await request.json();
       const headers = {
         'Authorization': 'Bearer ' + apiKey,
-        'Accept': 'application/json',
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) GameTracker/1.0'
       };
 
@@ -33,50 +34,65 @@ export default {
       const searchRes = await fetch(searchUrl, { headers });
       const searchText = await searchRes.text();
 
-      if (!searchRes.ok || searchText.trim().startsWith('<')) {
+      let searchData;
+      try {
+        searchData = JSON.parse(searchText);
+      } catch (e) {
         return new Response(JSON.stringify({
-          name: gameName + ' (HTTP ' + searchRes.status + ')',
-          cover: 'https://placehold.co/600x900/1e1e1e/ff5555?text=HTTP+' + searchRes.status
+          name: gameName,
+          cover: 'https://placehold.co/600x900/1e1e1e/ff5555?text=HTTP+' + searchRes.status,
+          year: '',
+          platforms: ''
         }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
       }
-
-      const searchData = JSON.parse(searchText);
 
       if (!searchData.success || !searchData.data || searchData.data.length === 0) {
         return new Response(JSON.stringify({
           name: gameName,
-          cover: 'https://placehold.co/600x900/1e1e1e/aaaaaa?text=Not+Found'
+          cover: 'https://placehold.co/600x900/1e1e1e/aaaaaa?text=Not+Found',
+          year: '',
+          platforms: ''
         }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
       }
 
       const game = searchData.data[0];
-      const gridsUrl = [base, 'grids', 'game', game.id].join('/') + '?dimensions=600x900';
-
-      const gridsRes = await fetch(gridsUrl, { headers });
-      const gridsText = await gridsRes.text();
-
-      if (!gridsRes.ok || gridsText.trim().startsWith('<')) {
-        return new Response(JSON.stringify({
-          name: gameName + ' (Grid HTTP ' + gridsRes.status + ')',
-          cover: 'https://placehold.co/600x900/1e1e1e/ff5555?text=Grid+HTTP+' + gridsRes.status
-        }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+      let year = '';
+      if (game.release_date) {
+        const d = new Date(game.release_date * 1000);
+        if (!isNaN(d.getFullYear())) {
+          year = String(d.getFullYear());
+        }
       }
 
-      const gridsData = JSON.parse(gridsText);
+      let platforms = '';
+      if (Array.isArray(game.types) && game.types.length > 0) {
+        platforms = game.types.map(t => t.toUpperCase()).join(', ');
+      }
+
+      const gridsUrl = [base, 'grids', 'game', game.id].join('/') + '?dimensions=600x900';
+      const gridsRes = await fetch(gridsUrl, { headers });
+      const gridsData = await gridsRes.json();
 
       let coverUrl = 'https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Grid';
       if (gridsData.success && gridsData.data && gridsData.data.length > 0) {
         coverUrl = gridsData.data[0].url;
       }
 
-      return new Response(JSON.stringify({ name: gameName, cover: coverUrl }), {
+      return new Response(JSON.stringify({
+        name: gameName,
+        cover: coverUrl,
+        year: year,
+        platforms: platforms
+      }), {
         headers: { ...corsHeaders, 'Content-Type': 'application/json' },
       });
 
     } catch (err) {
       return new Response(JSON.stringify({
         name: 'Ошибка: ' + err.message,
-        cover: 'https://placehold.co/600x900/1e1e1e/ff5555?text=Worker+Error'
+        cover: 'https://placehold.co/600x900/1e1e1e/ff5555?text=Worker+Error',
+        year: '',
+        platforms: ''
       }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
     }
   },
