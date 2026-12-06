@@ -757,14 +757,6 @@
           "completed": true
         },
         {
-          "name": "Prince of Persia (1989)",
-          "cover": "https://cdn2.steamgriddb.com/grid/003b36afc53d4e078a9df02e0e43fb28.png",
-          "year": "2008",
-          "platform": "Nes",
-          "comment": "",
-          "completed": false
-        },
-        {
           "name": "Mega Man (1990)",
           "cover": "https://cdn2.steamgriddb.com/grid/20f16dbde9f389fb902074b9a48881a3.png",
           "year": "1987",
