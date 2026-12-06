@@ -477,7 +477,7 @@
           "completed": false
         },
         {
-          "name": "Batman Returns (все части)",
+          "name": "Batman Returns NES",
           "cover": "https://cdn2.steamgriddb.com/grid/8686fb598a42900bcbeb97422293a66d.jpg",
           "year": "1992",
           "platform": "Nes",
@@ -762,7 +762,7 @@
           "year": "1992",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": true
         },
         {
           "name": "Mega Man 6",
