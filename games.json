@@ -283,6 +283,14 @@
           "name": "Zombies Ate My Neighbors",
           "cover": "https://cdn2.steamgriddb.com/grid/f04fadf15f1bc7fac1043656f4d06394.png",
           "completed": false
+        },
+        {
+          "name": "gta 5",
+          "cover": "https://cdn2.steamgriddb.com/grid/1708d3d39aa496d7afcd8aa682b5342b.png",
+          "year": "2015",
+          "platform": "Sega",
+          "comment": "",
+          "completed": false
         }
       ]
     }
