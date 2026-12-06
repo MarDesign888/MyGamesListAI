@@ -1918,7 +1918,8 @@
           "completed": true
         }
       ],
-      "name": "NFS"
+      "name": "NFS",
+      "heroBg": "https://cdn2.steamgriddb.com/hero_thumb/6a8b775235c8d833f423caa1f8ea1e09.jpg"
     },
     {
       "id": "tab_1796546893034",
