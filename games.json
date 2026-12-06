@@ -717,14 +717,6 @@
           "completed": false
         },
         {
-          "name": "Mega Man 4",
-          "cover": "https://cdn2.steamgriddb.com/grid/f98e878a46c6cf03660a2ee4ed9925b4.png",
-          "year": "1991",
-          "platform": "Nes",
-          "comment": "",
-          "completed": true
-        },
-        {
           "name": "Mega Man 1-6",
           "cover": "https://cdn2.steamgriddb.com/grid/20f16dbde9f389fb902074b9a48881a3.png",
           "year": "1987",
