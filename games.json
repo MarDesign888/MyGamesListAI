@@ -3754,5 +3754,17 @@
         }
       ]
     }
+  ],
+  "navLinks": [
+    {
+      "title": "🎮 Игры",
+      "url": "https://mardesign888.github.io/MyGamesListAI/",
+      "active": true
+    },
+    {
+      "title": "Книги",
+      "url": "https://mardesign888.github.io/MyGamesListAI/",
+      "active": false
+    }
   ]
 }
