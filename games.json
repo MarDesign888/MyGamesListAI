@@ -1,3 +1,290 @@
 {
-  "tabs": []
+  "tabs": [
+    {
+      "id": "tab_1796539776008",
+      "title": "Sega",
+      "games": [
+        {
+          "name": "Contra: Hard Corps",
+          "cover": "https://cdn2.steamgriddb.com/grid/21a0cf0088e7e13ca2a8ee316ed1ed2e.png",
+          "completed": false
+        },
+        {
+          "name": "Sonic the Hedgehog 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/4a421463135a0f5e506740db32d16b97.png",
+          "completed": false
+        },
+        {
+          "name": "Dune II: The Building of a Dynasty",
+          "cover": "https://cdn2.steamgriddb.com/grid/4774165006b1b56612265a02b527a12d.png",
+          "completed": false
+        },
+        {
+          "name": "Road Rash 3-D",
+          "cover": "https://cdn2.steamgriddb.com/grid/fc68b9bbb04266b947e74e9305987e56.png",
+          "completed": false
+        },
+        {
+          "name": "Streets of Rage 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/be4fc8968b453e72b5e246cfddf8d968.png",
+          "completed": false
+        },
+        {
+          "name": "Sonic & Knuckles",
+          "cover": "https://cdn2.steamgriddb.com/grid/b0c1e089efc6e1ea96b709748b7b9596.png",
+          "completed": false
+        },
+        {
+          "name": "RoboCop Versus the Terminator",
+          "cover": "https://cdn2.steamgriddb.com/grid/9c9f7290cce668ad1cb399e8c2124115.png",
+          "completed": false
+        },
+        {
+          "name": "Golden Axe III",
+          "cover": "https://cdn2.steamgriddb.com/grid/18b52216a73590bbbbf9fc5d1342cee5.png",
+          "completed": false
+        },
+        {
+          "name": "Sunset Riders",
+          "cover": "https://cdn2.steamgriddb.com/grid/8123fb007df403b1dfb263b3a5496d53.png",
+          "completed": false
+        },
+        {
+          "name": "Doom Troopers: Mutant Chronicles",
+          "cover": "https://cdn2.steamgriddb.com/grid/9703d853ba26fbf3963e52af6a51681f.jpg",
+          "completed": false
+        },
+        {
+          "name": "Desert Strike: Return to the Gulf",
+          "cover": "https://cdn2.steamgriddb.com/grid/f03923abada8ac4917edee2c9d817a71.png",
+          "completed": false
+        },
+        {
+          "name": "Urban Strike",
+          "cover": "https://cdn2.steamgriddb.com/grid/6ac8e08e6bccd54722a88a3fa3b17f9e.png",
+          "completed": false
+        },
+        {
+          "name": "Jungle Strike",
+          "cover": "https://cdn2.steamgriddb.com/grid/10f39dba81ce772b450e776e718ccff3.png",
+          "completed": false
+        },
+        {
+          "name": "Castlevania: Bloodlines",
+          "cover": "https://cdn2.steamgriddb.com/grid/6dcb35fd55d25d92c4a08f67ec636059.png",
+          "completed": false
+        },
+        {
+          "name": "The Adventures of Batman & Robin",
+          "cover": "https://cdn2.steamgriddb.com/grid/4c8c0d20fc1915bcb9492c837f98d1ef.png",
+          "completed": false
+        },
+        {
+          "name": "Batman Forever",
+          "cover": "https://cdn2.steamgriddb.com/grid/5b6ede1e3399ffda9699a70ecf9dfc3d.png",
+          "completed": false
+        },
+        {
+          "name": "Batman",
+          "cover": "https://cdn2.steamgriddb.com/grid/49844124150374928a9184dbcc419302.png",
+          "completed": false
+        },
+        {
+          "name": "Batman: Revenge of the Joker",
+          "cover": "https://cdn2.steamgriddb.com/grid/05b2162564acf208af8e1d88aa653a49.png",
+          "completed": false
+        },
+        {
+          "name": "Demolition Man",
+          "cover": "https://cdn2.steamgriddb.com/grid/3eb40f9f2618ae1d75dfef20df35002e.jpg",
+          "completed": false
+        },
+        {
+          "name": "Beyond Oasis",
+          "cover": "https://cdn2.steamgriddb.com/grid/5312cacba8c7e2867a6e95fa21f42c1b.png",
+          "completed": false
+        },
+        {
+          "name": "Battletech: A Game of Armored Combat",
+          "cover": "https://cdn2.steamgriddb.com/grid/8723cab321d765a712e8aafb463336d8.jpg",
+          "completed": false
+        },
+        {
+          "name": "Vectorman 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/cc73444ec9f0dd62d140fd540bf641c8.png",
+          "completed": false
+        },
+        {
+          "name": "Shinobi III : Return of the Ninja Master",
+          "cover": "https://cdn2.steamgriddb.com/grid/c5e84de96767b5d217316c52c0d20071.png",
+          "completed": false
+        },
+        {
+          "name": "Michael Jackson's Moonwalker",
+          "cover": "https://cdn2.steamgriddb.com/grid/1a8a4f0b39988611cf778fa290ee3f88.png",
+          "completed": false
+        },
+        {
+          "name": "QuackShot starring Donald Duck",
+          "cover": "https://cdn2.steamgriddb.com/grid/cb4247f0aeaad7529c8956f9b070f399.png",
+          "completed": false
+        },
+        {
+          "name": "Ecco: The Tides of Time",
+          "cover": "https://cdn2.steamgriddb.com/grid/bbbe0af373b4e15ef675e44180b3a321.png",
+          "completed": false
+        },
+        {
+          "name": "Pitfall: The Mayan Adventure",
+          "cover": "https://cdn2.steamgriddb.com/grid/527933522b497476e57d39d7c6c47ba4.png",
+          "completed": false
+        },
+        {
+          "name": "Command & Conquer",
+          "cover": "https://cdn2.steamgriddb.com/grid/db1dbea0fa65bdfe370033148e76cc3b.png",
+          "completed": false
+        },
+        {
+          "name": "Asterix and the Power of the Gods",
+          "cover": "https://cdn2.steamgriddb.com/grid/986f21e4092f6ebf904bdfddd663a7fe.png",
+          "completed": false
+        },
+        {
+          "name": "Stargate",
+          "cover": "https://cdn2.steamgriddb.com/grid/d8dc77adb1868e576d5bea6a23798e9c.jpg",
+          "completed": false
+        },
+        {
+          "name": "Snake Rattle 'n' Roll",
+          "cover": "https://cdn2.steamgriddb.com/grid/9bace0d0cd7a5ec559aca8ac8bf67700.png",
+          "completed": false
+        },
+        {
+          "name": "Chase H.Q. 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/dc8c20d56af0dbb6d372253ebf03aa22.jpg",
+          "completed": false
+        },
+        {
+          "name": "The Revenge of Shinobi",
+          "cover": "https://cdn2.steamgriddb.com/grid/7dc9600dd3d594ab6a4017596a7b8f0f.png",
+          "completed": false
+        },
+        {
+          "name": "Landstalker: The Treasures of King Nole",
+          "cover": "https://cdn2.steamgriddb.com/grid/aadda33446a0633e97539c0c7f0b177b.png",
+          "completed": false
+        },
+        {
+          "name": "Donald In Maui Mallard",
+          "cover": "https://cdn2.steamgriddb.com/grid/3aced2fdd639b3e6c4cda8d32c218edc.png",
+          "completed": false
+        },
+        {
+          "name": "Animaniacs",
+          "cover": "https://cdn2.steamgriddb.com/grid/3860fd984bfb595af0b498af6ba01e1f.png",
+          "completed": false
+        },
+        {
+          "name": "Judge Dredd",
+          "cover": "https://cdn2.steamgriddb.com/grid/4ce68bf7cf52fa592892944e3b7bdb00.png",
+          "completed": false
+        },
+        {
+          "name": "Taz in Escape from Mars",
+          "cover": "https://cdn2.steamgriddb.com/grid/07d87a49fed03cc7d85a6f919f781c24.png",
+          "completed": false
+        },
+        {
+          "name": "Daffy Duck in Hollywood",
+          "cover": "https://cdn2.steamgriddb.com/grid/b253fc96ffb1591e2e428648851ad8c0.png",
+          "completed": false
+        },
+        {
+          "name": "Syndicate",
+          "cover": "https://cdn2.steamgriddb.com/grid/a6ac6cce1f378cace454ced797f61497.png",
+          "completed": false
+        },
+        {
+          "name": "Joe & Mac: Caveman Ninja",
+          "cover": "https://cdn2.steamgriddb.com/grid/53209bbef5f87b24ef824a56aa76335d.png",
+          "completed": false
+        },
+        {
+          "name": "Fantastic Dizzy",
+          "cover": "https://cdn2.steamgriddb.com/grid/a42a071f4e0659e59ab823a070ad12df.png",
+          "completed": false
+        },
+        {
+          "name": "Fantasia",
+          "cover": "https://cdn2.steamgriddb.com/grid/567ec7983360eaf99bdb57a08c47227c.jpg",
+          "completed": false
+        },
+        {
+          "name": "Spot goes to Hollywood",
+          "cover": "https://cdn2.steamgriddb.com/grid/c250d1390ea200324964249d53c78993.jpg",
+          "completed": false
+        },
+        {
+          "name": "Dragon: The Bruce Lee Story",
+          "cover": "https://cdn2.steamgriddb.com/grid/c9acaef6b57fa517210b9e457c013c2f.png",
+          "completed": false
+        },
+        {
+          "name": "Mega Bomberman",
+          "cover": "https://cdn2.steamgriddb.com/grid/1231d757a6a4e0b91af141a4f0d4dc32.png",
+          "completed": false
+        },
+        {
+          "name": "B.O.B.",
+          "cover": "https://cdn2.steamgriddb.com/grid/47f4c6ba64b6fb01fddbb239bb0dca1a.png",
+          "completed": false
+        },
+        {
+          "name": "The Great Circus Mystery starring Mickey & Minnie",
+          "cover": "https://cdn2.steamgriddb.com/grid/9fafa622a1f0dbc2bee82d3ac129ea6f.png",
+          "completed": false
+        },
+        {
+          "name": "ToeJam & Earl in Panic on Funkotron",
+          "cover": "https://cdn2.steamgriddb.com/grid/2fb01764f42b78f6cfd98ca9dc908713.jpg",
+          "completed": false
+        },
+        {
+          "name": "Rocket Knight Adventures",
+          "cover": "https://cdn2.steamgriddb.com/grid/4db6dbc80c929345c3d853745508c6a7.png",
+          "completed": false
+        },
+        {
+          "name": "Monster World IV",
+          "cover": "https://cdn2.steamgriddb.com/grid/4544d3e864609d7d2b4630b77dc496eb.png",
+          "completed": false
+        },
+        {
+          "name": "Bonkers",
+          "cover": "https://cdn2.steamgriddb.com/grid/a51dc9e6634d9de6331435d90614a160.png",
+          "completed": false
+        },
+        {
+          "name": "Wonder Boy in Monster World",
+          "cover": "https://cdn2.steamgriddb.com/grid/8a47ec8e6af58688bc58c5a8c2872fde.png",
+          "completed": false
+        },
+        {
+          "name": "Addams Family Values",
+          "cover": "https://cdn2.steamgriddb.com/grid/6ee1efffcd9b3749777779dd2c571609.png",
+          "completed": false
+        },
+        {
+          "name": "OutRun",
+          "cover": "https://cdn2.steamgriddb.com/grid/d01309496ec309c4d609a2d6fdefb834.png",
+          "completed": false
+        },
+        {
+          "name": "Zombies Ate My Neighbors",
+          "cover": "https://cdn2.steamgriddb.com/grid/f04fadf15f1bc7fac1043656f4d06394.png",
+          "completed": false
+        }
+      ]
+    }
+  ]
 }
