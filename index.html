@@ -6,155 +6,154 @@
   <title>Трекер прохождения игр</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --card-hover: #273549;
+      --bg: #0b1120;
+      --surface: #1e293b;
+      --surface-hover: #293548;
       --text: #f8fafc;
       --muted: #94a3b8;
-      --accent: #3b82f6;
-      --accent-hover: #2563eb;
-      --danger: #ef4444;
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
       --success: #10b981;
+      --danger: #ef4444;
       --border: #334155;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: var(--bg); color: var(--text); padding: 20px; max-width: 1100px; margin: 0 auto; }
+    body { background: var(--bg); color: var(--text); padding: 20px; max-width: 1140px; margin: 0 auto; line-height: 1.4; }
 
     /* Шапка */
-    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 15px; padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
-    h1 { font-size: 1.6rem; display: flex; align-items: center; gap: 10px; }
-    #status-badge { font-size: 0.85rem; color: var(--muted); background: var(--card); padding: 4px 10px; border-radius: 6px; display: inline-block; margin-top: 6px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 20px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    h1 { font-size: 1.5rem; }
+    .badge { font-size: 0.8rem; color: var(--muted); background: var(--surface); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); }
 
     .toolbar { display: flex; flex-wrap: wrap; gap: 8px; }
     button {
-      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); border: 1px solid var(--border);
       padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 0.9rem;
-      transition: 0.15s; display: inline-flex; align-items: center; gap: 6px;
+      display: inline-flex; align-items: center; gap: 6px; transition: 0.15s;
     }
-    button:hover:not(:disabled) { background: var(--card-hover); border-color: var(--muted); }
-    button:disabled { opacity: 0.45; cursor: not-allowed; }
-    button.primary { background: var(--accent); border-color: var(--accent); font-weight: 500; }
-    button.primary:hover:not(:disabled) { background: var(--accent-hover); }
+    button:hover:not(:disabled) { background: var(--surface-hover); border-color: var(--muted); }
+    button:disabled { opacity: 0.4; cursor: not-allowed; }
+    button.primary { background: var(--primary); border-color: var(--primary); font-weight: 500; }
+    button.primary:hover:not(:disabled) { background: var(--primary-hover); }
     button.danger { color: #fca5a5; border-color: #7f1d1d; }
     button.danger:hover:not(:disabled) { background: #7f1d1d; color: #fff; }
 
-    /* Прогресс поиска обложек */
-    #cover-progress-bar {
-      display: none; background: var(--card); border: 1px solid var(--accent);
+    /* Скрытие элементов для гостей */
+    .owner-only { display: none !important; }
+    body.is-owner .owner-only { display: inline-flex !important; }
+
+    /* Прогресс-бар обложек */
+    #progress-box {
+      display: none; background: var(--surface); border: 1px solid var(--primary);
       padding: 12px 16px; border-radius: 10px; margin-bottom: 20px;
       justify-content: space-between; align-items: center; gap: 10px;
     }
 
-    /* Вкладки списков */
-    .lists-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
-    .list-tab { padding: 8px 16px; border-radius: 20px; background: var(--card); cursor: pointer; border: 1px solid var(--border); font-size: 0.9rem; }
-    .list-tab.active { background: var(--accent); border-color: var(--accent); font-weight: 600; }
+    /* Табы списков */
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .tab {
+      padding: 8px 16px; border-radius: 99px; background: var(--surface);
+      border: 1px solid var(--border); cursor: pointer; font-size: 0.9rem; user-select: none;
+    }
+    .tab.active { background: var(--primary); border-color: var(--primary); font-weight: 600; }
 
-    /* Панель управления списком и статистика */
-    .list-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 15px; background: var(--card); padding: 15px; border-radius: 12px; margin-bottom: 20px; }
-    .stats { display: flex; gap: 15px; font-size: 0.95rem; }
-    .stats span b { color: var(--accent); }
+    /* Панель списка */
+    .controls-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; background: var(--surface); padding: 14px 16px; border-radius: 12px;
+      border: 1px solid var(--border); margin-bottom: 20px;
+    }
+    .stats { display: flex; gap: 16px; font-size: 0.92rem; }
+    .stats b { color: var(--primary); }
     .filters { display: flex; gap: 6px; }
-    .filter-btn.active { background: var(--accent); border-color: var(--accent); }
+    .filter-btn.active { background: var(--primary); border-color: var(--primary); }
 
     /* Сетка игр */
-    .games-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; }
-    .game-card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-      overflow: hidden; display: flex; flex-direction: column; transition: transform 0.15s; position: relative;
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      overflow: hidden; display: flex; flex-direction: column; transition: transform 0.15s;
     }
-    .game-card:hover { transform: translateY(-3px); border-color: var(--muted); }
-    .game-card.completed { border-color: var(--success); }
-    .game-card.completed .cover-wrap img { opacity: 0.65; }
+    .card:hover { transform: translateY(-2px); border-color: var(--muted); }
+    .card.done { border-color: var(--success); }
+    .card.done .poster img { opacity: 0.55; filter: grayscale(30%); }
 
-    .cover-wrap {
-      width: 100%; aspect-ratio: 2 / 3; background: #0b1120;
-      display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;
+    .poster {
+      width: 100%; aspect-ratio: 2 / 3; background: #060a14;
+      display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;
     }
-    .cover-wrap img { width: 100%; height: 100%; object-fit: cover; }
-    .no-cover { color: var(--muted); font-size: 0.85rem; text-align: center; padding: 10px; }
+    .poster img { width: 100%; height: 100%; object-fit: cover; }
+    .poster-placeholder { color: var(--muted); font-size: 0.85rem; text-align: center; padding: 12px; }
+    .status-ribbon {
+      position: absolute; top: 8px; right: 8px; background: var(--success); color: #fff;
+      font-size: 0.72rem; font-weight: 700; padding: 3px 8px; border-radius: 6px;
+    }
 
-    .game-info { padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
-    .game-title { font-weight: 600; font-size: 0.95rem; line-height: 1.3; }
-    .game-date { font-size: 0.8rem; color: var(--muted); }
+    .card-body { padding: 12px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
+    .game-title { font-weight: 600; font-size: 0.95rem; }
+    .game-meta { font-size: 0.78rem; color: var(--muted); }
 
-    .game-actions { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: auto; }
-    .check-btn { flex: 1; justify-content: center; font-size: 0.82rem; padding: 6px; }
-    .game-card.completed .check-btn { background: var(--success); border-color: var(--success); color: #fff; }
-    .edit-btn { padding: 6px 8px; }
+    .card-footer { margin-top: auto; display: flex; gap: 6px; padding-top: 6px; }
+    .btn-toggle { flex: 1; justify-content: center; font-size: 0.82rem; padding: 6px; }
+    .card.done .btn-toggle { background: var(--success); border-color: var(--success); color: #fff; }
+    .btn-icon { padding: 6px 8px; font-size: 0.85rem; }
 
-    /* Пустое состояние */
-    .empty-state { text-align: center; padding: 60px 20px; background: var(--card); border-radius: 12px; border: 1px dashed var(--border); }
-    .empty-state h2 { margin-bottom: 10px; }
-    .empty-state p { color: var(--muted); }
+    /* Пустой экран */
+    .empty {
+      text-align: center; padding: 60px 20px; background: var(--surface);
+      border-radius: 12px; border: 1px dashed var(--border); color: var(--muted);
+    }
+    .empty h2 { color: var(--text); margin-bottom: 8px; }
 
-    /* Кастомные модальные окна (работают во всех браузерах и WebView) */
+    /* Модальные окна */
     .modal-overlay {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.78);
-      backdrop-filter: blur(2px);
-      z-index: 9999;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
+      display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.78);
+      z-index: 9999; align-items: center; justify-content: center; padding: 16px;
     }
-    .modal-overlay.open {
-      display: flex;
-    }
+    .modal-overlay.open { display: flex; }
     .modal-box {
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 24px;
-      max-width: 440px;
-      width: 100%;
-      max-height: 90vh;
-      overflow-y: auto;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 22px; width: 100%; max-width: 440px; max-height: 90vh; overflow-y: auto;
     }
-    .modal-box h2 { margin-bottom: 10px; font-size: 1.25rem; }
-    .modal-box p.desc { color: var(--muted); font-size: 0.85rem; margin-bottom: 16px; line-height: 1.4; }
-    .form-group { margin-bottom: 14px; }
-    .form-group label { display: block; font-size: 0.85rem; margin-bottom: 6px; color: var(--muted); }
+    .modal-box h2 { font-size: 1.2rem; margin-bottom: 8px; }
+    .modal-box p { font-size: 0.85rem; color: var(--muted); margin-bottom: 16px; }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
     input[type="text"], input[type="password"], textarea {
       width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border);
       background: var(--bg); color: var(--text); font-size: 0.95rem;
     }
     textarea { min-height: 110px; resize: vertical; }
-    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 20px; }
+    .modal-buttons { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
   </style>
 </head>
 <body>
 
   <header>
-    <div>
+    <div class="brand">
       <h1>🎮 Трекер игр</h1>
-      <span id="status-badge">Готово к работе</span>
+      <span class="badge" id="status-text">Загрузка...</span>
     </div>
     <div class="toolbar">
-      <button type="button" id="btn-new-list" onclick="openModal('modal-new-list')" disabled>+ Список (.txt)</button>
-      <button type="button" id="btn-add-game" onclick="openModal('modal-add-game')" disabled>+ Игра</button>
-      <button type="button" id="btn-settings" onclick="openModal('modal-settings')">⚙ Настройки</button>
-      <button type="button" id="btn-save-gh" class="primary" onclick="saveToGitHub()" disabled>💾 Сохранить</button>
+      <button type="button" class="owner-only primary" onclick="openModal('modal-new-list')">+ Список (.txt)</button>
+      <button type="button" class="owner-only" id="btn-add-game" onclick="openModal('modal-add-game')">+ Игра</button>
       <button type="button" id="btn-auth" onclick="openAuthModal()">🔒 Войти</button>
     </div>
   </header>
 
-  <!-- Прогресс поиска обложек -->
-  <div id="cover-progress-bar">
-    <span id="cover-progress-text">Поиск обложек: 0 / 0...</span>
+  <div id="progress-box">
+    <span id="progress-text">Поиск обложек: 0 / 0...</span>
     <button type="button" class="danger" onclick="stopCoverSearch()">Остановить</button>
   </div>
 
-  <!-- Вкладки списков -->
-  <div class="lists-tabs" id="lists-tabs"></div>
+  <div class="tabs" id="tabs-container"></div>
 
-  <!-- Панель текущего списка -->
-  <div class="list-header" id="list-controls" style="display: none;">
+  <div class="controls-bar" id="controls-bar" style="display: none;">
     <div class="stats">
       <span>Всего: <b id="stat-total">0</b></span>
       <span>Пройдено: <b id="stat-done">0</b></span>
@@ -165,572 +164,452 @@
       <button type="button" class="filter-btn" data-filter="left" onclick="setFilter('left')">Осталось</button>
       <button type="button" class="filter-btn" data-filter="done" onclick="setFilter('done')">Пройденные</button>
     </div>
-    <div style="display: flex; gap: 8px;">
-      <button type="button" id="btn-refresh-covers" onclick="fetchMissingCoversForCurrentList()" disabled>🔄 Обложки</button>
-      <button type="button" id="btn-delete-list" class="danger" onclick="deleteCurrentList()" disabled>🗑 Удалить список</button>
+    <div class="owner-only" style="gap: 8px;">
+      <button type="button" onclick="fetchMissingCovers()">🔄 Найти обложки</button>
+      <button type="button" class="danger" onclick="deleteCurrentList()">🗑 Удалить список</button>
     </div>
   </div>
 
-  <!-- Контейнер игр -->
-  <main id="main-content">
-    <div class="empty-state">
-      <h2>Списков пока нет</h2>
-      <p>Если вы владелец сайта, нажмите «🔒 Войти» вверху, чтобы добавить списки.</p>
-    </div>
-  </main>
+  <main id="main-area"></main>
 
-  <!-- МОДАЛКА: Вход GitHub -->
-  <div class="modal-overlay" id="modal-auth" onclick="handleBackdropClick(event, 'modal-auth')">
+  <!-- ОКНО ВХОДА ВЛАДЕЛЬЦА -->
+  <div class="modal-overlay" id="modal-auth">
     <div class="modal-box">
-      <h2>Вход для владельца (GitHub)</h2>
-      <p class="desc">Данные сохраняются в вашем браузере и позволяют записывать изменения прямо в <b>data.json</b> репозитория.</p>
-      <div class="form-group">
-        <label>Логин GitHub (Username):</label>
-        <input type="text" id="gh-user" placeholder="например: ivanov" />
+      <h2>Вход для владельца</h2>
+      <p>Только вы сможете создавать списки и отмечать игры. Данные сохраняются в <b>data.json</b> вашего репозитория.</p>
+      <div class="field">
+        <label>Ваш логин GitHub (Username):</label>
+        <input type="text" id="gh-user" placeholder="например: alexey" />
       </div>
-      <div class="form-group">
+      <div class="field">
         <label>Название репозитория:</label>
-        <input type="text" id="gh-repo" placeholder="например: game-tracker" />
+        <input type="text" id="gh-repo" placeholder="например: games" />
       </div>
-      <div class="form-group">
+      <div class="field">
         <label>GitHub Personal Access Token (права Contents: Read & Write):</label>
         <input type="password" id="gh-token" placeholder="github_pat_..." />
       </div>
-      <div class="modal-actions" style="justify-content: space-between;">
-        <button type="button" class="danger" id="btn-logout" onclick="logoutGitHub()" style="display:none;">Выйти</button>
+      <div class="modal-buttons" style="justify-content: space-between;">
+        <button type="button" class="danger" id="btn-logout" onclick="logout()" style="display:none;">Выйти</button>
         <div style="display:flex; gap:8px; margin-left:auto;">
           <button type="button" onclick="closeModal('modal-auth')">Отмена</button>
-          <button type="button" class="primary" onclick="loginGitHub()">Войти</button>
+          <button type="button" class="primary" onclick="saveAuth()">Войти</button>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- МОДАЛКА: Настройки -->
-  <div class="modal-overlay" id="modal-settings" onclick="handleBackdropClick(event, 'modal-settings')">
+  <!-- ОКНО НОВОГО СПИСКА (.TXT) -->
+  <div class="modal-overlay" id="modal-new-list">
     <div class="modal-box">
-      <h2>Настройки поиска обложек</h2>
-      <p class="desc">По умолчанию обложки и даты автоматически загружаются из <b>базы Steam</b> (API-ключ не требуется).</p>
-      <div class="form-group">
-        <label>Запасной API ключ RAWG (необязательно):</label>
-        <input type="text" id="rawg-key" placeholder="Оставьте пустым для работы только через Steam" />
+      <h2>Новый список из .txt</h2>
+      <div class="field">
+        <label>Название вкладки (например: Избранное Steam, NFS, GTA):</label>
+        <input type="text" id="list-name-input" placeholder="Все части NFS" />
       </div>
-      <div class="modal-actions">
-        <button type="button" onclick="closeModal('modal-settings')">Отмена</button>
-        <button type="button" class="primary" onclick="saveSettings()">Сохранить</button>
+      <div class="field">
+        <label>Выберите .txt файл (по 1 названию игры на строку):</label>
+        <input type="file" id="list-file-input" accept=".txt" onchange="readTxtFile(event)" />
       </div>
-    </div>
-  </div>
-
-  <!-- МОДАЛКА: Новый список -->
-  <div class="modal-overlay" id="modal-new-list" onclick="handleBackdropClick(event, 'modal-new-list')">
-    <div class="modal-box">
-      <h2>Новый список прохождения</h2>
-      <div class="form-group">
-        <label>Название списка (например: Все части NFS):</label>
-        <input type="text" id="new-list-name" placeholder="Моя коллекция" />
+      <div class="field">
+        <label>Или вставьте названия игр вручную:</label>
+        <textarea id="list-games-input" placeholder="Need for Speed Underground 2&#10;Need for Speed Most Wanted&#10;Grand Theft Auto IV"></textarea>
       </div>
-      <div class="form-group">
-        <label>Выберите .txt файл (по 1 игре на строку):</label>
-        <input type="file" id="new-list-file" accept=".txt" onchange="handleTxtUpload(event)" />
-      </div>
-      <div class="form-group">
-        <label>Или вставьте список текстом:</label>
-        <textarea id="new-list-text" placeholder="The Witcher 3&#10;Cyberpunk 2077&#10;Half-Life 2"></textarea>
-      </div>
-      <div class="modal-actions">
+      <div class="modal-buttons">
         <button type="button" onclick="closeModal('modal-new-list')">Отмена</button>
-        <button type="button" class="primary" onclick="createNewList()">Создать и найти обложки</button>
+        <button type="button" class="primary" onclick="createList()">Создать и загрузить обложки</button>
       </div>
     </div>
   </div>
 
-  <!-- МОДАЛКА: Добавить игру -->
-  <div class="modal-overlay" id="modal-add-game" onclick="handleBackdropClick(event, 'modal-add-game')">
+  <!-- ОКНО ДОБАВЛЕНИЯ ОДНОЙ ИГРЫ -->
+  <div class="modal-overlay" id="modal-add-game">
     <div class="modal-box">
-      <h2>Добавить игру в список</h2>
-      <div class="form-group">
+      <h2>Добавить игру</h2>
+      <div class="field">
         <label>Название игры:</label>
-        <input type="text" id="add-game-title" placeholder="Например: Portal 2" />
+        <input type="text" id="single-game-input" placeholder="Например: Cyberpunk 2077" />
       </div>
-      <div class="modal-actions">
+      <div class="modal-buttons">
         <button type="button" onclick="closeModal('modal-add-game')">Отмена</button>
-        <button type="button" class="primary" onclick="addSingleGame()">Добавить</button>
+        <button type="button" class="primary" onclick="addGame()">Добавить</button>
       </div>
     </div>
   </div>
 
-  <!-- МОДАЛКА: Редактировать игру -->
-  <div class="modal-overlay" id="modal-edit-game" onclick="handleBackdropClick(event, 'modal-edit-game')">
+  <!-- ОКНО РЕДАКТИРОВАНИЯ ИГРЫ -->
+  <div class="modal-overlay" id="modal-edit-game">
     <div class="modal-box">
       <h2>Редактировать игру</h2>
-      <input type="hidden" id="edit-game-id" />
-      <div class="form-group">
+      <input type="hidden" id="edit-id" />
+      <div class="field">
         <label>Название:</label>
-        <input type="text" id="edit-game-title" />
+        <input type="text" id="edit-title" />
       </div>
-      <div class="form-group">
-        <label>Дата выхода:</label>
-        <input type="text" id="edit-game-date" placeholder="Например: 19 мая 2015" />
+      <div class="field">
+        <label>Ссылка на обложку (если Steam не нашел или нужна своя):</label>
+        <input type="text" id="edit-cover" placeholder="https://..." />
       </div>
-      <div class="form-group">
-        <label>Ссылка на обложку (URL):</label>
-        <input type="text" id="edit-game-cover" placeholder="https://..." />
-      </div>
-      <div class="modal-actions">
-        <button type="button" onclick="closeModal('modal-edit-game')">Отмена</button>
-        <button type="button" class="primary" onclick="saveEditedGame()">Сохранить</button>
+      <div class="modal-buttons" style="justify-content: space-between;">
+        <button type="button" class="danger" onclick="deleteGame()">Удалить игру</button>
+        <div style="display:flex; gap:8px;">
+          <button type="button" onclick="closeModal('modal-edit-game')">Отмена</button>
+          <button type="button" class="primary" onclick="saveEditGame()">Сохранить</button>
+        </div>
       </div>
     </div>
   </div>
 
   <script>
-    // === БЕЗОПАСНОЕ ХРАНИЛИЩЕ (на случай блокировки localStorage в мобильных/встроенных браузерах) ===
-    const safeStorage = {
-      get(key) {
-        try { return localStorage.getItem(key); } catch (e) { return null; }
-      },
-      set(key, val) {
-        try { localStorage.setItem(key, val); } catch (e) {}
-      },
-      remove(key) {
-        try { localStorage.removeItem(key); } catch (e) {}
-      }
+    const store = {
+      get: (k) => { try { return localStorage.getItem(k) || ''; } catch { return ''; } },
+      set: (k, v) => { try { localStorage.setItem(k, v); } catch {} },
+      del: (k) => { try { localStorage.removeItem(k); } catch {} }
     };
 
-    // === СОСТОЯНИЕ ПРИЛОЖЕНИЯ ===
     let appData = { lists: [] };
     let currentListId = null;
     let currentFilter = 'all';
     let fileSha = null;
-    let stopSearchFlag = false;
+    let stopSearch = false;
 
-    let ghConfig = {
-      user: safeStorage.get('gt_gh_user') || '',
-      repo: safeStorage.get('gt_gh_repo') || '',
-      token: safeStorage.get('gt_gh_token') || ''
+    let auth = {
+      user: store.get('gt_user'),
+      repo: store.get('gt_repo'),
+      token: store.get('gt_token')
     };
-    let rawgKey = safeStorage.get('gt_rawg_key') || '';
 
-    // === УПРАВЛЕНИЕ МОДАЛЬНЫМИ ОКНАМИ ===
-    function openModal(id) {
-      const el = document.getElementById(id);
-      if (el) el.classList.add('open');
-    }
-
-    function closeModal(id) {
-      const el = document.getElementById(id);
-      if (el) el.classList.remove('open');
-    }
-
-    function handleBackdropClick(event, id) {
-      if (event.target && event.target.id === id) {
-        closeModal(id);
-      }
-    }
-
-    // === ИНИЦИАЛИЗАЦИЯ ===
-    document.addEventListener('DOMContentLoaded', async () => {
-      updateAuthUI();
-      const rawgInput = document.getElementById('rawg-key');
-      if (rawgInput) rawgInput.value = rawgKey;
-      await loadInitialData();
+    window.addEventListener('DOMContentLoaded', async () => {
+      applyAuthState();
+      await loadData();
     });
 
-    function setStatus(text) {
-      const badge = document.getElementById('status-badge');
-      if (badge) badge.textContent = text;
+    function setStatus(msg) {
+      document.getElementById('status-text').textContent = msg;
     }
 
-    // === ЗАГРУЗКА ДАННЫХ ===
-    async function loadInitialData() {
-      setStatus('Загрузка списка...');
+    function isOwner() {
+      return Boolean(auth.user && auth.repo && auth.token);
+    }
+
+    function applyAuthState() {
+      const owner = isOwner();
+      document.body.classList.toggle('is-owner', owner);
+      document.getElementById('btn-auth').textContent = owner ? `🔓 ${auth.user}` : '🔒 Войти';
+      document.getElementById('btn-logout').style.display = owner ? 'inline-flex' : 'none';
+      document.getElementById('btn-add-game').disabled = !currentListId;
+    }
+
+    async function loadData() {
+      setStatus('Загрузка списков...');
       try {
-        const res = await fetch(`./data.json?t=${Date.now()}`);
+        const res = await fetch(`./data.json?v=${Date.now()}`);
         if (res.ok) {
           const json = await res.json();
           if (json && Array.isArray(json.lists)) {
             appData = json;
-            setStatus('Данные загружены');
+            setStatus('Актуально');
           }
         } else {
-          const cached = safeStorage.get('gt_backup_data');
-          if (cached) appData = JSON.parse(cached);
-          setStatus('Готово (data.json еще не создан)');
+          const backup = store.get('gt_data_cache');
+          if (backup) appData = JSON.parse(backup);
+          setStatus(isOwner() ? 'Создайте первый список' : 'Списков пока нет');
         }
-      } catch (e) {
-        const cached = safeStorage.get('gt_backup_data');
-        if (cached) {
-          try { appData = JSON.parse(cached); } catch (_) {}
-        }
-        setStatus('Готово к работе');
+      } catch {
+        const backup = store.get('gt_data_cache');
+        if (backup) appData = JSON.parse(backup);
+        setStatus('Локальный режим');
       }
 
-      if (appData.lists.length > 0) {
+      if (appData.lists.length > 0 && !currentListId) {
         currentListId = appData.lists[0].id;
       }
       render();
     }
 
-    // === АВТОРИЗАЦИЯ GITHUB ===
-    function isLoggedIn() {
-      return Boolean(ghConfig.user && ghConfig.repo && ghConfig.token);
-    }
+    async function syncWithGitHub() {
+      store.set('gt_data_cache', JSON.stringify(appData));
+      if (!isOwner()) return;
 
-    function updateAuthUI() {
-      const logged = isLoggedIn();
-      const authBtn = document.getElementById('btn-auth');
-      if (authBtn) {
-        authBtn.textContent = logged ? `🔓 ${ghConfig.user}` : '🔒 Войти';
-        authBtn.disabled = false;
-      }
-
-      document.getElementById('btn-new-list').disabled = !logged;
-      document.getElementById('btn-add-game').disabled = !logged || !currentListId;
-      document.getElementById('btn-save-gh').disabled = !logged;
-      document.getElementById('btn-refresh-covers').disabled = !logged;
-      document.getElementById('btn-delete-list').disabled = !logged;
-      document.getElementById('btn-logout').style.display = logged ? 'inline-flex' : 'none';
-    }
-
-    function openAuthModal() {
-      document.getElementById('gh-user').value = ghConfig.user;
-      document.getElementById('gh-repo').value = ghConfig.repo;
-      document.getElementById('gh-token').value = ghConfig.token;
-      openModal('modal-auth');
-    }
-
-    function loginGitHub() {
-      const user = document.getElementById('gh-user').value.trim();
-      const repo = document.getElementById('gh-repo').value.trim();
-      const token = document.getElementById('gh-token').value.trim();
-
-      if (!user || !repo || !token) {
-        alert('Заполните все три поля для подключения к GitHub.');
-        return;
-      }
-
-      ghConfig = { user, repo, token };
-      safeStorage.set('gt_gh_user', user);
-      safeStorage.set('gt_gh_repo', repo);
-      safeStorage.set('gt_gh_token', token);
-
-      closeModal('modal-auth');
-      updateAuthUI();
-      render();
-      setStatus('Вы вошли как владелец');
-    }
-
-    function logoutGitHub() {
-      ghConfig = { user: '', repo: '', token: '' };
-      safeStorage.remove('gt_gh_user');
-      safeStorage.remove('gt_gh_repo');
-      safeStorage.remove('gt_gh_token');
-      closeModal('modal-auth');
-      updateAuthUI();
-      render();
-      setStatus('Вы вышли из аккаунта');
-    }
-
-    // === СОХРАНЕНИЕ В GITHUB (data.json) ===
-    async function saveToGitHub() {
-      safeStorage.set('gt_backup_data', JSON.stringify(appData));
-      if (!isLoggedIn()) return;
-
-      setStatus('Сохранение в GitHub...');
-      const apiUrl = `https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}/contents/data.json`;
+      setStatus('Сохранение...');
+      const url = `https://api.github.com/repos/${auth.user}/${auth.repo}/contents/data.json`;
 
       try {
-        const getRes = await fetch(apiUrl, {
-          headers: {
-            'Authorization': `Bearer ${ghConfig.token}`,
-            'Accept': 'application/vnd.github.v3+json'
-          }
+        const getRes = await fetch(url, {
+          headers: { 'Authorization': `Bearer ${auth.token}` }
         });
         if (getRes.ok) {
-          const fileInfo = await getRes.json();
-          fileSha = fileInfo.sha;
+          const info = await getRes.json();
+          fileSha = info.sha;
         }
 
-        const jsonString = JSON.stringify(appData, null, 2);
-        const base64Content = btoa(unescape(encodeURIComponent(jsonString)));
-
-        const body = {
-          message: 'Обновление трекера игр',
-          content: base64Content
+        const contentBase64 = btoa(unescape(encodeURIComponent(JSON.stringify(appData, null, 2))));
+        const payload = {
+          message: 'Обновление прогресса игр',
+          content: contentBase64
         };
-        if (fileSha) body.sha = fileSha;
+        if (fileSha) payload.sha = fileSha;
 
-        const putRes = await fetch(apiUrl, {
+        const putRes = await fetch(url, {
           method: 'PUT',
           headers: {
-            'Authorization': `Bearer ${ghConfig.token}`,
-            'Accept': 'application/vnd.github.v3+json',
+            'Authorization': `Bearer ${auth.token}`,
             'Content-Type': 'application/json'
           },
-          body: JSON.stringify(body)
+          body: JSON.stringify(payload)
         });
 
         if (!putRes.ok) {
           const err = await putRes.json();
-          throw new Error(err.message || 'Ошибка записи в GitHub');
+          throw new Error(err.message || 'Ошибка доступа к репозиторию');
         }
 
-        const result = await putRes.json();
-        fileSha = result.content.sha;
-        setStatus('✅ Сохранено в GitHub!');
+        const saved = await putRes.json();
+        fileSha = saved.content.sha;
+        setStatus('✅ Сохранено в GitHub');
       } catch (e) {
-        console.error(e);
         setStatus('❌ Ошибка сохранения');
         alert('Не удалось сохранить в GitHub: ' + e.message);
       }
     }
 
-    // === ПОИСК ОБЛОЖЕК ЧЕРЕЗ STEAM БЕЗ API-КЛЮЧА ===
-    async function fetchGameFromSteam(gameTitle) {
+    async function findSteamCover(title) {
       try {
-        const searchUrl = `https://store.steampowered.com/api/storesearch/?term=${encodeURIComponent(gameTitle)}&l=russian&cc=RU`;
-        const proxySearch = `https://api.allorigins.win/get?url=${encodeURIComponent(searchUrl)}`;
+        const steamUrl = `https://store.steampowered.com/api/storesearch/?term=${encodeURIComponent(title)}&l=russian&cc=RU`;
+        const proxyUrl = `https://api.allorigins.win/get?url=${encodeURIComponent(steamUrl)}`;
+        const res = await fetch(proxyUrl);
+        if (!res.ok) return '';
 
-        const res = await fetch(proxySearch);
-        if (!res.ok) return null;
-        const proxyJson = await res.json();
-        const data = JSON.parse(proxyJson.contents);
+        const wrapper = await res.json();
+        const data = JSON.parse(wrapper.contents);
 
         if (data.total > 0 && data.items && data.items.length > 0) {
           const appId = data.items[0].id;
-          const verticalCover = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appId}/library_600x900.jpg`;
-          const headerCover = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appId}/header.jpg`;
+          const vertical = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appId}/library_600x900.jpg`;
+          const header = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appId}/header.jpg`;
 
-          const hasVertical = await checkImageExists(verticalCover);
-          const cover = hasVertical ? verticalCover : headerCover;
-
-          let releaseDate = '';
-          try {
-            const detailsUrl = `https://store.steampowered.com/api/appdetails?appids=${appId}&l=russian`;
-            const proxyDetails = `https://api.allorigins.win/get?url=${encodeURIComponent(detailsUrl)}`;
-            const detRes = await fetch(proxyDetails);
-            if (detRes.ok) {
-              const detProxyJson = await detRes.json();
-              const detData = JSON.parse(detProxyJson.contents);
-              if (detData[appId]?.success && detData[appId].data?.release_date?.date) {
-                releaseDate = detData[appId].data.release_date.date;
-              }
-            }
-          } catch (_) {}
-
-          return { cover, releaseDate };
+          const exists = await new Promise((resolve) => {
+            const img = new Image();
+            img.onload = () => resolve(true);
+            img.onerror = () => resolve(false);
+            img.src = vertical;
+          });
+          return exists ? vertical : header;
         }
-      } catch (e) {
-        console.warn('Steam search error for:', gameTitle, e);
-      }
-      return null;
+      } catch {}
+      return '';
     }
 
-    function checkImageExists(url) {
-      return new Promise((resolve) => {
-        const img = new Image();
-        img.onload = () => resolve(true);
-        img.onerror = () => resolve(false);
-        img.src = url;
-      });
-    }
+    async function processCovers(games) {
+      if (!games.length) return;
+      stopSearch = false;
+      const box = document.getElementById('progress-box');
+      const txt = document.getElementById('progress-text');
+      box.style.display = 'flex';
 
-    async function fetchCoversForGames(gamesArray) {
-      if (!gamesArray.length) return;
-      stopSearchFlag = false;
-      const bar = document.getElementById('cover-progress-bar');
-      const text = document.getElementById('cover-progress-text');
-      bar.style.display = 'flex';
-
-      for (let i = 0; i < gamesArray.length; i++) {
-        if (stopSearchFlag) break;
-        const game = gamesArray[i];
-        text.textContent = `Поиск обложек (Steam): ${i + 1} / ${gamesArray.length} — ${game.title}`;
-
-        const info = await fetchGameFromSteam(game.title);
-        if (info) {
-          if (info.cover) game.cover = info.cover;
-          if (info.releaseDate && !game.releaseDate) game.releaseDate = info.releaseDate;
+      for (let i = 0; i < games.length; i++) {
+        if (stopSearch) break;
+        txt.textContent = `Поиск обложек в Steam: ${i + 1} из ${games.length} (${games[i].title})`;
+        const cover = await findSteamCover(games[i].title);
+        if (cover) {
+          games[i].cover = cover;
           render();
         }
-
-        await new Promise(r => setTimeout(r, 450));
+        await new Promise(r => setTimeout(r, 400));
       }
 
-      bar.style.display = 'none';
-      safeStorage.set('gt_backup_data', JSON.stringify(appData));
-      if (isLoggedIn()) await saveToGitHub();
+      box.style.display = 'none';
+      await syncWithGitHub();
     }
 
     function stopCoverSearch() {
-      stopSearchFlag = true;
-      document.getElementById('cover-progress-bar').style.display = 'none';
+      stopSearch = true;
+      document.getElementById('progress-box').style.display = 'none';
     }
 
-    async function fetchMissingCoversForCurrentList() {
-      const list = getCurrentList();
-      if (!list) return;
-      const missing = list.games.filter(g => !g.cover);
-      if (missing.length === 0) {
-        alert('У всех игр в этом списке уже есть обложки!');
-        return;
-      }
-      await fetchCoversForGames(missing);
+    function openAuthModal() {
+      document.getElementById('gh-user').value = auth.user;
+      document.getElementById('gh-repo').value = auth.repo;
+      document.getElementById('gh-token').value = auth.token;
+      openModal('modal-auth');
     }
 
-    // === УПРАВЛЕНИЕ СПИСКАМИ И ИГРАМИ ===
-    function getCurrentList() {
-      return appData.lists.find(l => l.id === currentListId) || null;
+    function saveAuth() {
+      const user = document.getElementById('gh-user').value.trim();
+      const repo = document.getElementById('gh-repo').value.trim();
+      const token = document.getElementById('gh-token').value.trim();
+      if (!user || !repo || !token) return alert('Заполните все поля');
+
+      auth = { user, repo, token };
+      store.set('gt_user', user);
+      store.set('gt_repo', repo);
+      store.set('gt_token', token);
+
+      closeModal('modal-auth');
+      applyAuthState();
+      render();
+      setStatus('Режим владельца');
     }
 
-    function handleTxtUpload(event) {
-      const file = event.target.files[0];
+    function logout() {
+      auth = { user: '', repo: '', token: '' };
+      store.del('gt_user');
+      store.del('gt_repo');
+      store.del('gt_token');
+      closeModal('modal-auth');
+      applyAuthState();
+      render();
+      setStatus('Режим просмотра');
+    }
+
+    function readTxtFile(e) {
+      const file = e.target.files[0];
       if (!file) return;
       const reader = new FileReader();
-      reader.onload = (e) => {
-        document.getElementById('new-list-text').value = e.target.result;
-        if (!document.getElementById('new-list-name').value) {
-          document.getElementById('new-list-name').value = file.name.replace(/\.txt$/i, '');
+      reader.onload = (ev) => {
+        document.getElementById('list-games-input').value = ev.target.result;
+        if (!document.getElementById('list-name-input').value.trim()) {
+          document.getElementById('list-name-input').value = file.name.replace(/\.txt$/i, '');
         }
       };
       reader.readAsText(file);
     }
 
-    async function createNewList() {
-      const name = document.getElementById('new-list-name').value.trim();
-      const rawText = document.getElementById('new-list-text').value;
-      const lines = rawText.split(/?
+    async function createList() {
+      const name = document.getElementById('list-name-input').value.trim();
+      const lines = document.getElementById('list-games-input').value
+        .split(/?
 /).map(s => s.trim()).filter(Boolean);
 
-      if (!name) return alert('Введите название списка');
-      if (lines.length === 0) return alert('Добавьте хотя бы одну игру');
+      if (!name) return alert('Укажите название вкладки');
+      if (!lines.length) return alert('Список игр пуст');
 
       const newList = {
-        id: 'list_' + Date.now(),
+        id: 'l_' + Date.now(),
         name,
-        games: lines.map((title, idx) => ({
-          id: 'game_' + Date.now() + '_' + idx,
+        games: lines.map((title, i) => ({
+          id: 'g_' + Date.now() + '_' + i,
           title,
-          completed: false,
-          cover: '',
-          releaseDate: ''
+          done: false,
+          cover: ''
         }))
       };
 
       appData.lists.push(newList);
       currentListId = newList.id;
 
-      document.getElementById('new-list-name').value = '';
-      document.getElementById('new-list-text').value = '';
-      document.getElementById('new-list-file').value = '';
+      document.getElementById('list-name-input').value = '';
+      document.getElementById('list-games-input').value = '';
+      document.getElementById('list-file-input').value = '';
       closeModal('modal-new-list');
 
       render();
-      await fetchCoversForGames(newList.games);
+      await processCovers(newList.games);
     }
 
-    async function addSingleGame() {
-      const list = getCurrentList();
-      if (!list) return;
-      const title = document.getElementById('add-game-title').value.trim();
-      if (!title) return;
+    async function addGame() {
+      const list = appData.lists.find(l => l.id === currentListId);
+      const title = document.getElementById('single-game-input').value.trim();
+      if (!list || !title) return;
 
-      const newGame = {
-        id: 'game_' + Date.now(),
-        title,
-        completed: false,
-        cover: '',
-        releaseDate: ''
-      };
-
-      list.games.push(newGame);
-      document.getElementById('add-game-title').value = '';
+      const game = { id: 'g_' + Date.now(), title, done: false, cover: '' };
+      list.games.push(game);
+      document.getElementById('single-game-input').value = '';
       closeModal('modal-add-game');
       render();
-      await fetchCoversForGames([newGame]);
+      await processCovers([game]);
     }
 
-    function toggleGameCompleted(gameId) {
-      if (!isLoggedIn()) return;
-      const list = getCurrentList();
-      const game = list?.games.find(g => g.id === gameId);
-      if (game) {
-        game.completed = !game.completed;
-        safeStorage.set('gt_backup_data', JSON.stringify(appData));
-        render();
-      }
-    }
-
-    function openEditGame(gameId) {
-      const list = getCurrentList();
+    async function toggleDone(gameId) {
+      if (!isOwner()) return;
+      const list = appData.lists.find(l => l.id === currentListId);
       const game = list?.games.find(g => g.id === gameId);
       if (!game) return;
 
-      document.getElementById('edit-game-id').value = game.id;
-      document.getElementById('edit-game-title').value = game.title;
-      document.getElementById('edit-game-date').value = game.releaseDate || '';
-      document.getElementById('edit-game-cover').value = game.cover || '';
+      game.done = !game.done;
+      render();
+      await syncWithGitHub();
+    }
+
+    async function fetchMissingCovers() {
+      const list = appData.lists.find(l => l.id === currentListId);
+      if (!list) return;
+      const missing = list.games.filter(g => !g.cover);
+      if (!missing.length) return alert('У всех игр в списке уже есть обложки');
+      await processCovers(missing);
+    }
+
+    async function deleteCurrentList() {
+      if (!currentListId || !confirm('Удалить всю вкладку со списком?')) return;
+      appData.lists = appData.lists.filter(l => l.id !== currentListId);
+      currentListId = appData.lists.length ? appData.lists[0].id : null;
+      render();
+      await syncWithGitHub();
+    }
+
+    function openEdit(gameId) {
+      const list = appData.lists.find(l => l.id === currentListId);
+      const game = list?.games.find(g => g.id === gameId);
+      if (!game) return;
+      document.getElementById('edit-id').value = game.id;
+      document.getElementById('edit-title').value = game.title;
+      document.getElementById('edit-cover').value = game.cover || '';
       openModal('modal-edit-game');
     }
 
-    function saveEditedGame() {
-      const list = getCurrentList();
-      const id = document.getElementById('edit-game-id').value;
+    async function saveEditGame() {
+      const list = appData.lists.find(l => l.id === currentListId);
+      const id = document.getElementById('edit-id').value;
       const game = list?.games.find(g => g.id === id);
       if (!game) return;
 
-      game.title = document.getElementById('edit-game-title').value.trim() || game.title;
-      game.releaseDate = document.getElementById('edit-game-date').value.trim();
-      game.cover = document.getElementById('edit-game-cover').value.trim();
-
+      game.title = document.getElementById('edit-title').value.trim() || game.title;
+      game.cover = document.getElementById('edit-cover').value.trim();
       closeModal('modal-edit-game');
-      safeStorage.set('gt_backup_data', JSON.stringify(appData));
+      render();
+      await syncWithGitHub();
+    }
+
+    async function deleteGame() {
+      const list = appData.lists.find(l => l.id === currentListId);
+      const id = document.getElementById('edit-id').value;
+      if (!list) return;
+      list.games = list.games.filter(g => g.id !== id);
+      closeModal('modal-edit-game');
+      render();
+      await syncWithGitHub();
+    }
+
+    function setFilter(f) {
+      currentFilter = f;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.dataset.filter === f));
       render();
     }
 
-    function deleteCurrentList() {
-      if (!currentListId || !confirm('Удалить этот список?')) return;
-      appData.lists = appData.lists.filter(l => l.id !== currentListId);
-      currentListId = appData.lists.length ? appData.lists[0].id : null;
-      safeStorage.set('gt_backup_data', JSON.stringify(appData));
+    function selectTab(id) {
+      currentListId = id;
       render();
     }
 
-    function setFilter(filter) {
-      currentFilter = filter;
-      document.querySelectorAll('.filter-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.filter === filter);
-      });
-      render();
-    }
-
-    function saveSettings() {
-      rawgKey = document.getElementById('rawg-key').value.trim();
-      safeStorage.set('gt_rawg_key', rawgKey);
-      closeModal('modal-settings');
-    }
-
-    // === ОТРИСОВКА ИНТЕРФЕЙСА ===
     function render() {
-      updateAuthUI();
-      const tabsEl = document.getElementById('lists-tabs');
-      const controlsEl = document.getElementById('list-controls');
-      const mainEl = document.getElementById('main-content');
+      applyAuthState();
+      const tabsEl = document.getElementById('tabs-container');
+      const controlsEl = document.getElementById('controls-bar');
+      const mainEl = document.getElementById('main-area');
 
-      tabsEl.innerHTML = appData.lists.map(list => `
-        <div class="list-tab ${list.id === currentListId ? 'active' : ''}" onclick="selectList('${list.id}')">
-          ${escapeHtml(list.name)} (${list.games.length})
+      tabsEl.innerHTML = appData.lists.map(l => `
+        <div class="tab ${l.id === currentListId ? 'active' : ''}" onclick="selectTab('${l.id}')">
+          ${esc(l.name)} (${l.games.filter(g => g.done).length}/${l.games.length})
         </div>
       `).join('');
 
-      const list = getCurrentList();
+      const list = appData.lists.find(l => l.id === currentListId);
       if (!list) {
         controlsEl.style.display = 'none';
         mainEl.innerHTML = `
-          <div class="empty-state">
-            <h2>Списков пока нет</h2>
-            <p>Если вы владелец сайта, нажмите «🔒 Войти» вверху, чтобы добавить списки.</p>
+          <div class="empty">
+            <h2>Списков игр пока нет</h2>
+            <p>${isOwner() ? 'Нажмите «+ Список (.txt)» вверху, чтобы загрузить первый список.' : 'Владелец еще не добавил списки прохождения.'}</p>
           </div>
         `;
         return;
@@ -738,49 +617,46 @@
 
       controlsEl.style.display = 'flex';
       const total = list.games.length;
-      const done = list.games.filter(g => g.completed).length;
+      const done = list.games.filter(g => g.done).length;
       document.getElementById('stat-total').textContent = total;
       document.getElementById('stat-done').textContent = done;
       document.getElementById('stat-left').textContent = total - done;
 
-      const filtered = list.games.filter(g => {
-        if (currentFilter === 'done') return g.completed;
-        if (currentFilter === 'left') return !g.completed;
+      const visible = list.games.filter(g => {
+        if (currentFilter === 'done') return g.done;
+        if (currentFilter === 'left') return !g.done;
         return true;
       });
 
-      const logged = isLoggedIn();
-      mainEl.innerHTML = `<div class="games-grid">${filtered.map(game => `
-        <div class="game-card ${game.completed ? 'completed' : ''}">
-          <div class="cover-wrap">
-            ${game.cover
-              ? `<img src="${escapeHtml(game.cover)}" alt="${escapeHtml(game.title)}" loading="lazy" onerror="this.style.display='none'" />`
-              : `<div class="no-cover">Нет обложки<br>🎮</div>`
+      const owner = isOwner();
+      mainEl.innerHTML = `<div class="grid">${visible.map(g => `
+        <div class="card ${g.done ? 'done' : ''}">
+          <div class="poster">
+            ${g.done ? '<span class="status-ribbon">ПРОЙДЕНО</span>' : ''}
+            ${g.cover
+              ? `<img src="${esc(g.cover)}" alt="${esc(g.title)}" loading="lazy" onerror="this.style.display='none'" />`
+              : `<div class="poster-placeholder">🎮<br>${esc(g.title)}</div>`
             }
           </div>
-          <div class="game-info">
-            <div>
-              <div class="game-title">${escapeHtml(game.title)}</div>
-              ${game.releaseDate ? `<div class="game-date">${escapeHtml(game.releaseDate)}</div>` : ''}
-            </div>
-            <div class="game-actions">
-              <button type="button" class="check-btn" onclick="toggleGameCompleted('${game.id}')" ${!logged ? 'disabled' : ''}>
-                ${game.completed ? '✅ Пройдено' : '⬜ В планах'}
-              </button>
-              ${logged ? `<button type="button" class="edit-btn" onclick="openEditGame('${game.id}')" title="Редактировать">✏️</button>` : ''}
-            </div>
+          <div class="card-body">
+            <div class="game-title">${esc(g.title)}</div>
+            ${owner ? `
+              <div class="card-footer">
+                <button type="button" class="btn-toggle" onclick="toggleDone('${g.id}')">
+                  ${g.done ? '✅ Пройдено' : '⬜ Отметить'}
+                </button>
+                <button type="button" class="btn-icon" onclick="openEdit('${g.id}')" title="Изменить">✏️</button>
+              </div>
+            ` : ''}
           </div>
         </div>
       `).join('')}</div>`;
     }
 
-    function selectList(id) {
-      currentListId = id;
-      render();
-    }
-
-    function escapeHtml(str) {
-      return String(str).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    function openModal(id) { document.getElementById(id).classList.add('open'); }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
     }
   </script>
 </body>
