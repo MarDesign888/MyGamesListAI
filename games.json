@@ -295,6 +295,484 @@
           "completed": false
         }
       ]
+    },
+    {
+      "id": "tab_1796545040474",
+      "title": "Nes",
+      "games": [
+        {
+          "name": "Super Mario Bros.",
+          "cover": "https://cdn2.steamgriddb.com/grid/75f29e87a3923053bde594667a5e33d3.png",
+          "year": "1985",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Battle City",
+          "cover": "https://cdn2.steamgriddb.com/grid/9b06c290e92cdb39f68f6581921c56e9.png",
+          "year": "",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Battletoads & Double Dragon: The Ultimate Team",
+          "cover": "https://cdn2.steamgriddb.com/grid/ac6ca9fea2a709e9af949f6ac0f37a5e.png",
+          "year": "1993",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Battletoads",
+          "cover": "https://cdn2.steamgriddb.com/grid/d2adc3dfcae845b31b0b9fd80cc4469b.png",
+          "year": "1991",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Bomberman",
+          "cover": "https://cdn2.steamgriddb.com/grid/2f46d045a3d3e21f1afb816f7fb9e3c2.png",
+          "year": "1983",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles II: The Arcade Game",
+          "cover": "https://cdn2.steamgriddb.com/grid/08306f402e3b6d9414c8499d6adca174.png",
+          "year": "1990",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Prince of Persia",
+          "cover": "https://cdn2.steamgriddb.com/grid/003b36afc53d4e078a9df02e0e43fb28.png",
+          "year": "2008",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Tom & Jerry: The Ultimate Game of Cat and Mouse!",
+          "cover": "https://cdn2.steamgriddb.com/grid/cb8f1d3f8ea648b71a43ec32ba1f127b.png",
+          "year": "1991",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "RoboCop 3",
+          "cover": "https://cdn2.steamgriddb.com/grid/005eabd3c746e899e13d1758c1817b94.png",
+          "year": "1993",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Lode Runner",
+          "cover": "https://cdn2.steamgriddb.com/grid/5c5da76a1c319f66b7e2e6daef9b8c9f.png",
+          "year": "1983",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Mighty Final Fight",
+          "cover": "https://cdn2.steamgriddb.com/grid/1edf5db79230c5153225bddbe19dfcf3.png",
+          "year": "1993",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles",
+          "cover": "https://cdn2.steamgriddb.com/grid/b07a96a2dc3b4fd34238d255f7d0bb47.png",
+          "year": "1989",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Shatterhand",
+          "cover": "https://cdn2.steamgriddb.com/grid/ee71e9af36413d25ae238726bf22b812.png",
+          "year": "1991",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Castlevania",
+          "cover": "https://cdn2.steamgriddb.com/grid/af3f3aefaf93ea8364b3e2cb27b9594c.png",
+          "year": "1986",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Ice Climber",
+          "cover": "https://cdn2.steamgriddb.com/grid/c5ecbc9e8ba21e24c01efc6842e13616.png",
+          "year": "1985",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Batman: The Video Game (все части)",
+          "cover": "https://cdn2.steamgriddb.com/grid/c93e9b31774cab8b88b011a981271077.jpg",
+          "year": "1989",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Captain America and the Avengers",
+          "cover": "https://cdn2.steamgriddb.com/grid/b6c29b32ba3e1f2aaa20084072c81347.png",
+          "year": "1995",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Adventure Island",
+          "cover": "https://cdn2.steamgriddb.com/grid/b72b9eb43520ea932bbce720ef4f72f0.png",
+          "year": "1986",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Ninja Gaiden 1-3",
+          "cover": "https://cdn2.steamgriddb.com/grid/1db045b127046cebc16716a595db611c.png",
+          "year": "1990",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Terminator 2: Judgment Day",
+          "cover": "https://cdn2.steamgriddb.com/grid/2667d593b8e1728dcfe5fb0b46aa0961.png",
+          "year": "",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Batman: Return of the Joker",
+          "cover": "https://cdn2.steamgriddb.com/grid/81e157b995ae23ff6d4bf916d294b061.png",
+          "year": "1991",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Metal Gear",
+          "cover": "https://cdn2.steamgriddb.com/grid/300e886725c1be52bfffc0692c6a656d.png",
+          "year": "1987",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Batman Returns (все части)",
+          "cover": "https://cdn2.steamgriddb.com/grid/8686fb598a42900bcbeb97422293a66d.jpg",
+          "year": "1992",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "P.O.W.: Prisoners of War",
+          "cover": "https://cdn2.steamgriddb.com/grid/fd69cccb909603d6b8c4217cadb387a1.jpg",
+          "year": "",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Zen: Intergalactic Ninja",
+          "cover": "https://cdn2.steamgriddb.com/grid/d03a04ac8fcee3b8dfa1e114fbbfb463.png",
+          "year": "",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Young Indiana Jones Chronicles, The",
+          "cover": "https://cdn2.steamgriddb.com/grid/67e13cd3cf1d4aa2faf6d1fc615e23a7.jpg",
+          "year": "1993",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Legend of Zelda, The",
+          "cover": "https://cdn2.steamgriddb.com/grid/e49cc7c344acaf1160fd6c2a0190f056.png",
+          "year": "1986",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Bucky O'Hare",
+          "cover": "https://cdn2.steamgriddb.com/grid/7cda6a6ef6435d9f88ce616a9be7f598.png",
+          "year": "1992",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Blaster Master",
+          "cover": "https://cdn2.steamgriddb.com/grid/768a658fabf9c53584a5e0c1cab6e3de.jpg",
+          "year": "1988",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Kirby's Adventure",
+          "cover": "https://cdn2.steamgriddb.com/grid/549fbcedc81aeae88e6f566545d7baf3.jpg",
+          "year": "1993",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Alien 3",
+          "cover": "https://cdn2.steamgriddb.com/grid/95b05417ffc8fb50e79f1c69266d4598.png",
+          "year": "1992",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Metroid",
+          "cover": "https://cdn2.steamgriddb.com/grid/3f1f477b13ae93243c16cc90e518ee09.png",
+          "year": "1986",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Blades of Steel",
+          "cover": "https://cdn2.steamgriddb.com/grid/8b73a16f10caac1a99f3df219c37a89c.png",
+          "year": "",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Rockin' Kats",
+          "cover": "https://cdn2.steamgriddb.com/grid/747ab677d86e03ceb0ad76f94bcc7b3f.png",
+          "year": "",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Ghosts 'n Goblins",
+          "cover": "https://cdn2.steamgriddb.com/grid/bece005119a18546b9a4be3e6e299ec4.png",
+          "year": "",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Lunar Pool",
+          "cover": "https://cdn2.steamgriddb.com/grid/24ae3cc57407baf2c740ce413fed2dce.png",
+          "year": "",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Zelda II: The Adventure of Link",
+          "cover": "https://cdn2.steamgriddb.com/grid/657b0ad0569f3ceae3427be2623753cc.png",
+          "year": "1987",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Bram Stoker's Dracula",
+          "cover": "https://cdn2.steamgriddb.com/grid/0ec9b53298f22c499d45a3bfab49944b.png",
+          "year": "1993",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Little Samson",
+          "cover": "https://cdn2.steamgriddb.com/grid/241f3360c114425c150ff1a38d70d6b2.png",
+          "year": "1992",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Rollergames",
+          "cover": "https://cdn2.steamgriddb.com/grid/a68ee8e8d2ca1cea83c67e9a9c887c5e.jpg",
+          "year": "1990",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Snow Brothers (на вторую концовку)",
+          "cover": "https://cdn2.steamgriddb.com/grid/6545a32087c3341e11d520648697f7e2.png",
+          "year": "",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "MetalMech: Man & Machine",
+          "cover": "https://cdn2.steamgriddb.com/grid/d20cd97b179264772cd68d4deefffbd4.png",
+          "year": "",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Mickey Mousecapade",
+          "cover": "https://cdn2.steamgriddb.com/grid/0dd7f0b6ee268d7ae402c25c36cb0d3b.png",
+          "year": "1987",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Legend of Kage, The",
+          "cover": "https://cdn2.steamgriddb.com/grid/6b627bbefa313e033064931628b1dbd7.png",
+          "year": "1986",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Final Fantasy 1-3",
+          "cover": "https://cdn2.steamgriddb.com/grid/aa2efc5d4abc39907cde97e4e54a154b.png",
+          "year": "2009",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Toxic Crusaders",
+          "cover": "https://cdn2.steamgriddb.com/grid/e51b991a5eec4f569d3ca4634bf1017d.png",
+          "year": "1992",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Heavy Barrel (чип и дейл 3)",
+          "cover": "https://cdn2.steamgriddb.com/grid/5f5d055af1b5351322ff061a914aa272.png",
+          "year": "",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Cliffhanger",
+          "cover": "https://cdn2.steamgriddb.com/grid/5e4895500dbde306d029b711e2ea238b.png",
+          "year": "1993",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Karateka",
+          "cover": "https://cdn2.steamgriddb.com/grid/994a421b0909cb88574479db2e715b4e.png",
+          "year": "2012",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Gremlins 2: The New Batch",
+          "cover": "https://cdn2.steamgriddb.com/grid/d8f93309ae153d1beaf0e5d83088e4ea.png",
+          "year": "",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Wrecking Crew",
+          "cover": "https://cdn2.steamgriddb.com/grid/f06067263051b3f5a73ddeebadf6faab.png",
+          "year": "1984",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Choujikuu Yousai: Macross",
+          "cover": "https://cdn2.steamgriddb.com/grid/e911087c91c63c9d3e7ee83e372d10f7.png",
+          "year": "1985",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Hello Kitty World",
+          "cover": "https://cdn2.steamgriddb.com/grid/1d766651fcec0fa25b2750d296b73c2e.png",
+          "year": "1992",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Mega Man 1",
+          "cover": "https://cdn2.steamgriddb.com/grid/7633ab5eb56ce725d9d8b290598989bf.png",
+          "year": "2023",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Mega Man 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/16266c6156a9fda5bbd9ea9a566042bd.png",
+          "year": "1988",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Mega Man 3",
+          "cover": "https://cdn2.steamgriddb.com/grid/d497074d65a576a26b5f1a9e1a2306ce.png",
+          "year": "1990",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Mega Man 4",
+          "cover": "https://cdn2.steamgriddb.com/grid/f98e878a46c6cf03660a2ee4ed9925b4.png",
+          "year": "1991",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Mega Man 5",
+          "cover": "https://cdn2.steamgriddb.com/grid/d875f401fc66d7fe96649715edda117a.png",
+          "year": "1992",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Mega Man 6",
+          "cover": "https://cdn2.steamgriddb.com/grid/a0b8baaadb45895ea51d461f7d9670ff.png",
+          "year": "1993",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false
+        }
+      ]
     }
   ]
 }
