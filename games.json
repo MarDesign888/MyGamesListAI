@@ -291,6 +291,14 @@
           "platform": "Sega",
           "comment": "",
           "completed": false
+        },
+        {
+          "name": "GTA V",
+          "cover": "https://cdn2.steamgriddb.com/grid/1708d3d39aa496d7afcd8aa682b5342b.png",
+          "year": "2015",
+          "platform": "Sega",
+          "comment": "",
+          "completed": false
         }
       ]
     }
