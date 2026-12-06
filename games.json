@@ -744,7 +744,8 @@
           "cover": "https://cdn2.steamgriddb.com/grid/f04fadf15f1bc7fac1043656f4d06394.png",
           "completed": false
         }
-      ]
+      ],
+      "name": "SEGA"
     },
     {
       "id": "tab_1796546083033",
@@ -1572,7 +1573,8 @@
           "comment": "",
           "completed": false
         }
-      ]
+      ],
+      "name": "Экс PS"
     },
     {
       "id": "tab_1796551231666",
