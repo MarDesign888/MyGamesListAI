@@ -1,7 +1,5 @@
 export default {
   async fetch(request, env) {
-    const SGDB_API_KEY = env.SGDB_API_KEY;
-
     const corsHeaders = {
       'Access-Control-Allow-Origin': '*',
       'Access-Control-Allow-Methods': 'POST, OPTIONS',
@@ -13,9 +11,17 @@ export default {
     }
 
     try {
+      const apiKey = (env.SGDB_API_KEY || '').trim();
+      if (!apiKey) {
+        return new Response(JSON.stringify({
+          name: 'Ошибка: пустой SGDB_API_KEY в Cloudflare',
+          cover: 'https://placehold.co'
+        }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+      }
+
       const { gameName } = await request.json();
       const headers = {
-        'Authorization': `Bearer ${SGDB_API_KEY}`,
+        'Authorization': `Bearer ${apiKey}`,
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) GameTracker/1.0'
       };
 
@@ -28,7 +34,7 @@ export default {
 
       if (!searchRes.ok) {
         return new Response(JSON.stringify({
-          name: gameName,
+          name: `${gameName} (Код: ${searchRes.status})`,
           cover: `https://placehold.co{searchRes.status}`
         }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
       }
@@ -61,8 +67,8 @@ export default {
 
     } catch (err) {
       return new Response(JSON.stringify({
-        name: 'Error',
-        cover: `https://placehold.co`
+        name: `Ошибка: ${err.message}`,
+        cover: 'https://placehold.co'
       }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
     }
   },
