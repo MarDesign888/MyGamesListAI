@@ -28,7 +28,8 @@
           "year": "1993",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://i.ytimg.com/vi/nTuMho1L6K8/maxresdefault.jpg"
         },
         {
           "name": "Battletoads",
