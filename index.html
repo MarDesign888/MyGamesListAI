@@ -291,6 +291,7 @@
       display: flex;
       align-items: center;
       gap: 12px;
+      margin-left: auto;
     }
 
     .admin-body {
@@ -860,6 +861,7 @@
         </div>
         <div class="admin-header-right">
           <span class="status-text" id="statusMsg"></span>
+          <a href="https://www.steamgriddb.com/" target="_blank" rel="noopener noreferrer" class="btn">🖼️ Открыть SteamGridDB</a>
         </div>
       </div>
 
@@ -871,7 +873,6 @@
             <input type="file" id="txtFileInput" accept=".txt">
             <button type="button" class="primary-btn" id="uploadBtn" data-action="upload-txt">Загрузить из TXT</button>
             <button type="button" id="toggleNotepadBtn" data-action="toggle-notepad" onclick="toggleNotepadBox(event)">📝 Создать список</button>
-            <a href="https://www.steamgriddb.com/" target="_blank" rel="noopener noreferrer" class="btn">🖼️ Открыть SteamGridDB</a>
           </div>
 
           <div class="notepad-box" id="notepadBox">
