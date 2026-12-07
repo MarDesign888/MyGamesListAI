@@ -219,98 +219,6 @@ function renderAdminPanelState() {
   });
 }
 
-/* Управление встроенным блокнотом создания списка */
-function toggleNotepad(forceState) {
-  const wrap = document.getElementById('notepadWrap');
-  const btn = document.getElementById('toggleNotepadBtn');
-  const textarea = document.getElementById('notepadTextarea');
-  if (!wrap) return;
-
-  const willOpen = typeof forceState === 'boolean' ? forceState : !wrap.classList.contains('open');
-  wrap.classList.toggle('open', willOpen);
-  wrap.style.display = willOpen ? 'flex' : 'none';
-
-  if (btn) {
-    btn.textContent = willOpen ? '✖ Закрыть блокнот' : '📝 Создать список';
-  }
-  if (willOpen && textarea) {
-    updateNotepadCounter();
-    textarea.focus();
-  }
-}
-
-function updateNotepadCounter() {
-  const textarea = document.getElementById('notepadTextarea');
-  const counterEl = document.getElementById('notepadLineCount');
-  if (!textarea || !counterEl) return;
-
-  const lines = textarea.value
-    .split('\r').join('')
-    .split('\n')
-    .map(l => l.trim())
-    .filter(l => l.length > 0);
-
-  counterEl.textContent = 'Игр в списке: ' + lines.length;
-}
-
-async function createListFromNotepad() {
-  const tabNameInput = document.getElementById('tabNameInput');
-  const textarea = document.getElementById('notepadTextarea');
-  const createBtn = document.getElementById('createFromNotepadBtn');
-
-  const tabName = tabNameInput ? tabNameInput.value.trim() : '';
-  const rawText = textarea ? textarea.value : '';
-
-  if (!tabName) {
-    alert('Введите название списка в поле «Новый список»!');
-    if (tabNameInput) tabNameInput.focus();
-    return;
-  }
-
-  const lines = rawText
-    .split('\r').join('')
-    .split('\n')
-    .map(l => l.trim())
-    .filter(l => l.length > 0);
-
-  if (lines.length === 0) {
-    alert('Введите хотя бы одно название игры в блокнот (каждая игра с новой строки)!');
-    if (textarea) textarea.focus();
-    return;
-  }
-
-  if (createBtn) createBtn.disabled = true;
-
-  const games = [];
-  for (let i = 0; i < lines.length; i++) {
-    setStatus('Поиск обложки: ' + (i + 1) + ' из ' + lines.length + '...');
-    const item = await fetchGameFromProxy(lines[i], tabName);
-    games.push(item);
-  }
-
-  const newTab = {
-    id: 'tab_' + Date.now(),
-    name: tabName,
-    heroBg: '',
-    games
-  };
-
-  appData.tabs.push(newTab);
-  currentTabId = newTab.id;
-  syncUrlWithCurrentTab();
-
-  const saved = await saveData('Add list from notepad: ' + tabName);
-  if (saved) {
-    if (tabNameInput) tabNameInput.value = '';
-    if (textarea) textarea.value = '';
-    updateNotepadCounter();
-    toggleNotepad(false);
-    render();
-  }
-
-  if (createBtn) createBtn.disabled = false;
-}
-
 /* Управление фоновым Hero-изображением */
 function applyHeroBackground() {
   const imgEl = document.getElementById('heroBgImg');
@@ -663,7 +571,107 @@ function renderGrid() {
   });
 }
 
-/* Дублирование карточки игры в другой список */
+/* Модальное окно Блокнота для ручного создания списка */
+function updateNotepadCounter() {
+  const textarea = document.getElementById('notepadTextarea');
+  const counterEl = document.getElementById('notepadLineCount');
+  if (!textarea || !counterEl) return;
+
+  const lines = textarea.value
+    .split('\r').join('')
+    .split('\n')
+    .map(l => l.trim())
+    .filter(l => l.length > 0);
+
+  counterEl.textContent = String(lines.length);
+}
+
+function openNotepadModal() {
+  const modal = document.getElementById('notepadModal');
+  const nameInput = document.getElementById('notepadListName');
+  const mainNameInput = document.getElementById('tabNameInput');
+  const textarea = document.getElementById('notepadTextarea');
+
+  if (!modal) return;
+  if (nameInput && mainNameInput && mainNameInput.value.trim() && !nameInput.value.trim()) {
+    nameInput.value = mainNameInput.value.trim();
+  }
+  updateNotepadCounter();
+  modal.classList.add('open');
+
+  setTimeout(() => {
+    if (nameInput && !nameInput.value.trim()) {
+      nameInput.focus();
+    } else if (textarea) {
+      textarea.focus();
+    }
+  }, 50);
+}
+
+function closeNotepadModal() {
+  const modal = document.getElementById('notepadModal');
+  if (modal) modal.classList.remove('open');
+}
+
+async function createListFromNotepad() {
+  const nameInput = document.getElementById('notepadListName');
+  const textarea = document.getElementById('notepadTextarea');
+  const createBtn = document.getElementById('createFromNotepadBtn');
+  const mainNameInput = document.getElementById('tabNameInput');
+
+  const tabName = (nameInput ? nameInput.value : '').trim();
+  const rawText = textarea ? textarea.value : '';
+  const lines = rawText
+    .split('\r').join('')
+    .split('\n')
+    .map(l => l.trim())
+    .filter(l => l.length > 0);
+
+  if (!tabName) {
+    alert('Введите название нового списка!');
+    if (nameInput) nameInput.focus();
+    return;
+  }
+
+  if (lines.length === 0) {
+    alert('Впишите в блокнот хотя бы одно название игры (каждое с новой строки)!');
+    if (textarea) textarea.focus();
+    return;
+  }
+
+  if (createBtn) createBtn.disabled = true;
+  closeNotepadModal();
+
+  const games = [];
+  for (let i = 0; i < lines.length; i++) {
+    setStatus('Поиск обложки: ' + (i + 1) + ' из ' + lines.length + '...');
+    const item = await fetchGameFromProxy(lines[i], tabName);
+    games.push(item);
+  }
+
+  const newTab = {
+    id: 'tab_' + Date.now(),
+    name: tabName,
+    heroBg: '',
+    games
+  };
+
+  appData.tabs.push(newTab);
+  currentTabId = newTab.id;
+  syncUrlWithCurrentTab();
+
+  const saved = await saveData('Create list "' + tabName + '" from notepad');
+  if (saved) {
+    if (nameInput) nameInput.value = '';
+    if (mainNameInput) mainNameInput.value = '';
+    if (textarea) textarea.value = '';
+    updateNotepadCounter();
+    render();
+  }
+  if (createBtn) createBtn.disabled = false;
+}
+
+/* Модальное окно дублирования карточки игры в другой список */
 function openDuplicateModal(tabId, idx) {
   const sourceTab = appData.tabs.find(t => t.id === tabId);
   if (!sourceTab || !sourceTab.games[idx]) return;
@@ -782,9 +790,15 @@ function scrollToTop() {
 
 /* Единое делегирование кликов по всей странице */
 document.addEventListener('click', (e) => {
-  const modalBackdrop = document.getElementById('duplicateModal');
-  if (modalBackdrop && e.target === modalBackdrop) {
+  const duplicateBackdrop = document.getElementById('duplicateModal');
+  if (duplicateBackdrop && e.target === duplicateBackdrop) {
     closeDuplicateModal();
+    return;
+  }
+
+  const notepadBackdrop = document.getElementById('notepadModal');
+  if (notepadBackdrop && e.target === notepadBackdrop) {
+    closeNotepadModal();
     return;
   }
 
@@ -800,8 +814,8 @@ document.addEventListener('click', (e) => {
     if (action === 'backup') downloadBackup();
     else if (action === 'toggle-admin') toggleAdmin();
     else if (action === 'upload-txt') uploadTxt();
-    else if (action === 'toggle-notepad') toggleNotepad();
-    else if (action === 'close-notepad') toggleNotepad(false);
+    else if (action === 'open-notepad') openNotepadModal();
+    else if (action === 'close-notepad') closeNotepadModal();
     else if (action === 'create-from-notepad') createListFromNotepad();
     else if (action === 'add-single') addSingleGame();
     else if (action === 'edit-hero') editHeroBackground();
@@ -849,11 +863,13 @@ document.addEventListener('click', (e) => {
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
     closeDuplicateModal();
+    closeNotepadModal();
   }
 });
 
 function bindControlEvents() {
   const backupBtn = document.getElementById('downloadBackupBtn');
+  const openNotepadBtn = document.getElementById('openNotepadBtn');
   const notepadTextarea = document.getElementById('notepadTextarea');
   const searchInput = document.getElementById('searchInput');
   const globalSearchCheck = document.getElementById('globalSearchCheck');
@@ -866,6 +882,12 @@ function bindControlEvents() {
     backupBtn.addEventListener('click', (e) => {
       e.stopPropagation();
       downloadBackup();
+    });
+  }
+  if (openNotepadBtn) {
+    openNotepadBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      openNotepadModal();
     });
   }
   if (notepadTextarea) {
