@@ -364,39 +364,35 @@ async function deleteNavLink(idx) {
   await saveData('Delete navigation link');
 }
 
-/* Статистика: подсчёт по уникальным названиям игр во всех списках */
+/* Статистика с дедупликацией игр по точному названию */
 function renderStats() {
-  const uniqueGamesMap = new Map();
-  let totalCards = 0;
-  let completedCards = 0;
+  const uniqueGames = new Map();
+  let rawTotal = 0;
 
   appData.tabs.forEach(tab => {
-    tab.games.forEach(game => {
-      totalCards += 1;
-      if (game.completed) completedCards += 1;
-
-      const normalizedTitle = (game.name || '').trim().toLowerCase();
-      if (!normalizedTitle) return;
-
-      const prevCompleted = uniqueGamesMap.get(normalizedTitle) || false;
-      uniqueGamesMap.set(normalizedTitle, prevCompleted || Boolean(game.completed));
+    tab.games.forEach(g => {
+      rawTotal += 1;
+      const key = (g.name || '').trim().toLowerCase();
+      if (!key) return;
+      const prev = uniqueGames.get(key) || false;
+      uniqueGames.set(key, prev || Boolean(g.completed));
     });
   });
 
-  const totalUnique = uniqueGamesMap.size;
-  let completedUnique = 0;
-  uniqueGamesMap.forEach(isDone => {
-    if (isDone) completedUnique += 1;
+  const total = uniqueGames.size;
+  let completed = 0;
+  uniqueGames.forEach(isDone => {
+    if (isDone) completed += 1;
   });
 
-  const percent = totalUnique > 0 ? Math.round((completedUnique / totalUnique) * 100) : 0;
+  const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
   const textEl = document.getElementById('globalStatsText');
   const pctEl = document.getElementById('globalStatsPercent');
   const barEl = document.getElementById('globalProgressFill');
 
   if (textEl) {
-    textEl.textContent = 'Общий прогресс: ' + completedUnique + ' из ' + totalUnique + ' уникальных игр';
-    textEl.title = 'Всего карточек по всем спискам: ' + completedCards + ' из ' + totalCards;
+    textEl.textContent = 'Общий прогресс: ' + completed + ' из ' + total + ' уникальных игр';
+    textEl.title = 'Всего карточек во всех списках: ' + rawTotal;
   }
   if (pctEl) pctEl.textContent = percent + '%';
   if (barEl) barEl.style.width = percent + '%';
@@ -425,12 +421,11 @@ function ensureTabsContainer() {
   let container = document.getElementById('tabsContainer');
   if (!container) {
     const toolbar = document.querySelector('.toolbar');
-    const pageContainer = document.querySelector('.page-container');
-    if (toolbar && pageContainer) {
+    if (toolbar && toolbar.parentNode) {
       container = document.createElement('div');
       container.id = 'tabsContainer';
       container.className = 'tabs';
-      pageContainer.insertBefore(container, toolbar);
+      toolbar.parentNode.insertBefore(container, toolbar);
     }
   }
   return container;
@@ -466,8 +461,30 @@ function renderGrid() {
   const filterVal = document.getElementById('filterSelect')?.value || 'all';
   const sortVal = document.getElementById('sortSelect')?.value || 'default';
 
+  const isDuplicatesMode = filterVal === 'duplicates';
+  const showTabBadges = isGlobal || isDuplicatesMode;
+
   let items = [];
-  if (isGlobal) {
+
+  if (isDuplicatesMode) {
+    const nameCounts = new Map();
+    appData.tabs.forEach(tab => {
+      tab.games.forEach(game => {
+        const key = (game.name || '').trim().toLowerCase();
+        if (!key) return;
+        nameCounts.set(key, (nameCounts.get(key) || 0) + 1);
+      });
+    });
+
+    appData.tabs.forEach(tab => {
+      tab.games.forEach((game, idx) => {
+        const key = (game.name || '').trim().toLowerCase();
+        if (key && (nameCounts.get(key) || 0) > 1) {
+          items.push({ game, tabId: tab.id, tabName: tab.name, originalIndex: idx });
+        }
+      });
+    });
+  } else if (isGlobal) {
     appData.tabs.forEach(tab => {
       tab.games.forEach((game, idx) => {
         items.push({ game, tabId: tab.id, tabName: tab.name, originalIndex: idx });
@@ -491,7 +508,7 @@ function renderGrid() {
     return true;
   });
 
-  if (sortVal === 'name-asc') {
+  if (sortVal === 'name-asc' || (isDuplicatesMode && sortVal === 'default')) {
     items.sort((a, b) => a.game.name.localeCompare(b.game.name, 'ru'));
   } else if (sortVal === 'name-desc') {
     items.sort((a, b) => b.game.name.localeCompare(a.game.name, 'ru'));
@@ -499,6 +516,16 @@ function renderGrid() {
     items.sort((a, b) => (parseInt(b.game.year, 10) || 0) - (parseInt(a.game.year, 10) || 0));
   } else if (sortVal === 'year-asc') {
     items.sort((a, b) => (parseInt(a.game.year, 10) || 9999) - (parseInt(b.game.year, 10) || 9999));
+  }
+
+  if (items.length === 0) {
+    const emptyMsg = document.createElement('div');
+    emptyMsg.style.cssText = 'grid-column: 1 / -1; text-align: center; padding: 36px 16px; color: var(--steam-text-muted); font-size: 14px; background: rgba(23, 26, 33, 0.55); border: 1px dashed var(--steam-border); border-radius: 6px;';
+    emptyMsg.textContent = isDuplicatesMode
+      ? 'Дубликатов игр в списках не найдено.'
+      : 'Игры по заданным условиям не найдены.';
+    grid.appendChild(emptyMsg);
+    return;
   }
 
   items.forEach(({ game, tabId, tabName, originalIndex }) => {
@@ -509,7 +536,7 @@ function renderGrid() {
     const cardKey = tabId + '_' + originalIndex;
 
     let metaHtml = '';
-    if (isGlobal) {
+    if (showTabBadges) {
       metaHtml += '<span class="badge tab-badge">' + escapeHtml(tabName) + '</span>';
     }
     if (game.platform) {
@@ -605,71 +632,76 @@ function renderGrid() {
   });
 }
 
-/* Блокнот: подсчёт строк и создание нового списка вручную */
-function updateNotepadCount() {
-  const textarea = document.getElementById('notepadTextarea') || document.getElementById('notepadGamesInput');
-  const countEl = document.getElementById('notepadLineCount');
-  if (!textarea || !countEl) return;
+/* Блокнот ручного создания списка */
+function getNotepadElements() {
+  return {
+    box: document.getElementById('notepadBox') || document.getElementById('notepadWrap') || document.getElementById('notepadModal'),
+    textarea: document.getElementById('notepadTextarea'),
+    counter: document.getElementById('notepadLineCount'),
+    submitBtn: document.getElementById('createNotepadListBtn') || document.getElementById('createFromNotepadBtn')
+  };
+}
 
+function updateNotepadCounter() {
+  const { textarea, counter } = getNotepadElements();
+  if (!textarea || !counter) return;
   const lines = textarea.value
     .split('\r').join('')
     .split('\n')
     .map(l => l.trim())
     .filter(l => l.length > 0);
-
-  countEl.textContent = String(lines.length);
+  counter.textContent = 'Игр в списке: ' + lines.length;
 }
 
-function toggleNotepadBox(forceOpen) {
-  const box = document.getElementById('notepadBox') || document.getElementById('notepadWrap');
-  const modal = document.getElementById('notepadModal');
-  if (box) {
-    const shouldOpen = typeof forceOpen === 'boolean' ? forceOpen : !box.classList.contains('open');
-    box.classList.toggle('open', shouldOpen);
-    if (shouldOpen) {
-      updateNotepadCount();
-      const textarea = document.getElementById('notepadTextarea');
-      if (textarea) textarea.focus();
-    }
-  } else if (modal) {
-    const shouldOpen = typeof forceOpen === 'boolean' ? forceOpen : !modal.classList.contains('open');
-    modal.classList.toggle('open', shouldOpen);
-    if (shouldOpen) updateNotepadCount();
+function toggleNotepad() {
+  const { box, textarea } = getNotepadElements();
+  if (!box) return;
+  const isOpen = box.classList.contains('open') || box.classList.contains('visible') || box.style.display === 'flex' || box.style.display === 'block';
+  if (isOpen) {
+    box.classList.remove('open', 'visible');
+    box.style.display = 'none';
+  } else {
+    box.classList.add('open', 'visible');
+    box.style.display = 'flex';
+    updateNotepadCounter();
+    if (textarea) textarea.focus();
   }
+}
+
+function closeNotepad() {
+  const { box } = getNotepadElements();
+  if (!box) return;
+  box.classList.remove('open', 'visible');
+  box.style.display = 'none';
 }
 
 async function createListFromNotepad() {
   const tabNameInput = document.getElementById('tabNameInput');
-  const modalNameInput = document.getElementById('notepadListNameInput');
-  const textarea = document.getElementById('notepadTextarea') || document.getElementById('notepadGamesInput');
-  const createBtn = document.getElementById('createNotepadListBtn') || document.getElementById('createFromNotepadBtn');
+  const { textarea, submitBtn } = getNotepadElements();
 
-  let tabName = '';
-  if (modalNameInput && modalNameInput.value.trim()) {
-    tabName = modalNameInput.value.trim();
-  } else if (tabNameInput && tabNameInput.value.trim()) {
-    tabName = tabNameInput.value.trim();
-  } else {
-    const promptedName = prompt('Введите название нового списка (например: Sega, PlayStation, PC):');
+  if (!textarea) {
+    alert('Поле блокнота не найдено на странице.');
+    return;
+  }
+
+  let tabName = tabNameInput ? tabNameInput.value.trim() : '';
+  if (!tabName) {
+    const promptedName = prompt('Введите название нового списка (например, PlayStation 2 или Избранное):');
     if (!promptedName || !promptedName.trim()) return;
     tabName = promptedName.trim();
     if (tabNameInput) tabNameInput.value = tabName;
   }
 
-  const rawText = textarea ? textarea.value : '';
-  const lines = rawText
-    .split('\r').join('')
-    .split('\n')
-    .map(l => l.trim())
-    .filter(l => l.length > 0);
+  const rawLines = textarea.value.split('\r').join('').split('\n');
+  const lines = rawLines.map(l => l.trim()).filter(l => l.length > 0);
 
   if (lines.length === 0) {
-    alert('Введите хотя бы одно название игры в блокнот (каждая игра с новой строки)!');
-    if (textarea) textarea.focus();
+    alert('Введите в блокнот хотя бы одно название игры (каждую игру с новой строки)!');
+    textarea.focus();
     return;
   }
 
-  if (createBtn) createBtn.disabled = true;
+  if (submitBtn) submitBtn.disabled = true;
 
   try {
     const games = [];
@@ -690,17 +722,16 @@ async function createListFromNotepad() {
     currentTabId = newTab.id;
     syncUrlWithCurrentTab();
 
-    const saved = await saveData('Create list from notepad: ' + tabName);
+    const saved = await saveData('Create list "' + tabName + '" from notepad');
     if (saved) {
       if (tabNameInput) tabNameInput.value = '';
-      if (modalNameInput) modalNameInput.value = '';
-      if (textarea) textarea.value = '';
-      updateNotepadCount();
-      toggleNotepadBox(false);
+      textarea.value = '';
+      updateNotepadCounter();
+      closeNotepad();
       render();
     }
   } finally {
-    if (createBtn) createBtn.disabled = false;
+    if (submitBtn) submitBtn.disabled = false;
   }
 }
 
@@ -823,8 +854,8 @@ function scrollToTop() {
 
 /* Единое делегирование кликов по всей странице */
 document.addEventListener('click', (e) => {
-  const dupBackdrop = document.getElementById('duplicateModal');
-  if (dupBackdrop && e.target === dupBackdrop) {
+  const modalBackdrop = document.getElementById('duplicateModal');
+  if (modalBackdrop && e.target === modalBackdrop) {
     closeDuplicateModal();
     return;
   }
@@ -842,6 +873,9 @@ document.addEventListener('click', (e) => {
     else if (action === 'toggle-admin') toggleAdmin();
     else if (action === 'upload-txt') uploadTxt();
     else if (action === 'add-single') addSingleGame();
+    else if (action === 'toggle-notepad' || action === 'open-notepad-modal') toggleNotepad();
+    else if (action === 'close-notepad' || action === 'close-notepad-modal') closeNotepad();
+    else if (action === 'create-notepad-list' || action === 'create-from-notepad') createListFromNotepad();
     else if (action === 'edit-hero') editHeroBackground();
     else if (action === 'edit-global-hero') editGlobalHeroBackground();
     else if (action === 'clear-hero') clearCurrentHeroBackground();
@@ -851,9 +885,6 @@ document.addEventListener('click', (e) => {
     else if (action === 'rename-tab') renameCurrentTab();
     else if (action === 'delete-tab') deleteCurrentTab();
     else if (action === 'scroll-top') scrollToTop();
-    else if (action === 'toggle-notepad' || action === 'open-notepad-modal') toggleNotepadBox();
-    else if (action === 'close-notepad' || action === 'close-notepad-modal') toggleNotepadBox(false);
-    else if (action === 'create-notepad-list' || action === 'create-from-notepad') createListFromNotepad();
     else if (action === 'close-duplicate-modal') closeDuplicateModal();
     else if (action === 'confirm-duplicate') confirmDuplicateGame();
     return;
@@ -890,7 +921,7 @@ document.addEventListener('click', (e) => {
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
     closeDuplicateModal();
-    toggleNotepadBox(false);
+    closeNotepad();
   }
 });
 
@@ -902,8 +933,7 @@ function bindControlEvents() {
   const sortSelect = document.getElementById('sortSelect');
   const opacityRange = document.getElementById('heroOpacityRange');
   const heightRange = document.getElementById('heroHeightRange');
-  const notepadTextarea = document.getElementById('notepadTextarea') || document.getElementById('notepadGamesInput');
-  const createNotepadBtn = document.getElementById('createNotepadListBtn') || document.getElementById('createFromNotepadBtn');
+  const { textarea, submitBtn } = getNotepadElements();
 
   if (backupBtn) {
     backupBtn.addEventListener('click', (e) => {
@@ -911,8 +941,11 @@ function bindControlEvents() {
       downloadBackup();
     });
   }
-  if (createNotepadBtn) {
-    createNotepadBtn.addEventListener('click', (e) => {
+  if (textarea) {
+    textarea.addEventListener('input', updateNotepadCounter);
+  }
+  if (submitBtn) {
+    submitBtn.addEventListener('click', (e) => {
       e.stopPropagation();
       createListFromNotepad();
     });
@@ -923,7 +956,6 @@ function bindControlEvents() {
   if (sortSelect) sortSelect.addEventListener('change', renderGrid);
   if (opacityRange) opacityRange.addEventListener('input', updateHeroSettings);
   if (heightRange) heightRange.addEventListener('input', updateHeroSettings);
-  if (notepadTextarea) notepadTextarea.addEventListener('input', updateNotepadCount);
 
   window.addEventListener('scroll', handleScrollTopVisibility, { passive: true });
 }
