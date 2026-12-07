@@ -2596,126 +2596,6 @@
       "heroBg": "https://cdn2.steamgriddb.com/hero_thumb/1d2a48c55f6f10010887cc7d849469a1.jpg"
     },
     {
-      "id": "tab_1796562949385",
-      "title": "Семейная группа",
-      "games": [
-        {
-          "name": "Fallout",
-          "cover": "https://cdn2.steamgriddb.com/grid/838b5a042f1761ef0b5981585a0a7f38.png",
-          "year": "2008",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Fallout 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/5609571bd6572cdb562cea3562df8b83.png",
-          "year": "1998",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Fallout 4",
-          "cover": "https://cdn2.steamgriddb.com/grid/2d92b989deeb771206e2f924073f81cd.png",
-          "year": "2015",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Fallout Tactics: Brotherhood of Steel",
-          "cover": "https://cdn2.steamgriddb.com/grid/59d669b722b6fe9f492c5d7ec134f63e.png",
-          "year": "2001",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Fallout New Vegas",
-          "cover": "https://cdn2.steamgriddb.com/grid/0088f68f9e771f24b774dce80886fc25.png",
-          "year": "2010",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Darkwood",
-          "cover": "https://cdn2.steamgriddb.com/grid/ec4bc13eae49a9ea0d83deeb4ebd5127.png",
-          "year": "2017",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Half-Life Alyx",
-          "cover": "https://cdn2.steamgriddb.com/grid/980c9d1c2752a29a8cdc5669b9e22e6f.png",
-          "year": "2020",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "HITMAN 2016",
-          "cover": "https://cdn2.steamgriddb.com/grid/94b4f1c7033b10801cd7696329c5d15d.png",
-          "year": "2016",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "HITMAN 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/4d516fbc2b9e8863f443f3a58b9da44f.png",
-          "year": "2018",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Shadow Tactics: Blades of the Shogun",
-          "cover": "https://cdn2.steamgriddb.com/grid/602452081f39ae918b5aabcacd29719b.jpg",
-          "year": "2016",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Risen 3",
-          "cover": "https://cdn2.steamgriddb.com/grid/9484d3d801e7a0c0cbf0db0f64fbfabe.png",
-          "year": "2014",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "The Binding of Isaac: Rebirth",
-          "cover": "https://cdn2.steamgriddb.com/grid/6dc83d2991a673298f4804a5ba075e16.png",
-          "year": "2014",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "This War of Mine",
-          "cover": "https://cdn2.steamgriddb.com/grid/e089cde0cb1dba5629577807517594e5.png",
-          "year": "2014",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Tom Clancy's Rainbow Six® Vegas",
-          "cover": "https://cdn2.steamgriddb.com/grid/6385db535c50d5bfe89bee1e5dd7cedb.png",
-          "year": "2006",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        }
-      ],
-      "name": "Семейная группа",
-      "heroBg": "https://cdn2.steamgriddb.com/hero_thumb/1accdd0ee4cf7775f311ee228d73d074.jpg"
-    },
-    {
       "id": "tab_1796554840211",
       "title": "Желаемое стим",
       "games": [
@@ -3851,6 +3731,126 @@
       ],
       "name": "Желаемое стим",
       "heroBg": "https://cdn2.steamgriddb.com/hero_thumb/51a1f67432f7cb0f6e885a6b9dcaf1f1.jpg"
+    },
+    {
+      "id": "tab_1796562949385",
+      "title": "Семейная группа",
+      "games": [
+        {
+          "name": "Fallout",
+          "cover": "https://cdn2.steamgriddb.com/grid/838b5a042f1761ef0b5981585a0a7f38.png",
+          "year": "2008",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Fallout 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/5609571bd6572cdb562cea3562df8b83.png",
+          "year": "1998",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Fallout 4",
+          "cover": "https://cdn2.steamgriddb.com/grid/2d92b989deeb771206e2f924073f81cd.png",
+          "year": "2015",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Fallout Tactics: Brotherhood of Steel",
+          "cover": "https://cdn2.steamgriddb.com/grid/59d669b722b6fe9f492c5d7ec134f63e.png",
+          "year": "2001",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Fallout New Vegas",
+          "cover": "https://cdn2.steamgriddb.com/grid/0088f68f9e771f24b774dce80886fc25.png",
+          "year": "2010",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Darkwood",
+          "cover": "https://cdn2.steamgriddb.com/grid/ec4bc13eae49a9ea0d83deeb4ebd5127.png",
+          "year": "2017",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Half-Life Alyx",
+          "cover": "https://cdn2.steamgriddb.com/grid/980c9d1c2752a29a8cdc5669b9e22e6f.png",
+          "year": "2020",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "HITMAN 2016",
+          "cover": "https://cdn2.steamgriddb.com/grid/94b4f1c7033b10801cd7696329c5d15d.png",
+          "year": "2016",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "HITMAN 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/4d516fbc2b9e8863f443f3a58b9da44f.png",
+          "year": "2018",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Shadow Tactics: Blades of the Shogun",
+          "cover": "https://cdn2.steamgriddb.com/grid/602452081f39ae918b5aabcacd29719b.jpg",
+          "year": "2016",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Risen 3",
+          "cover": "https://cdn2.steamgriddb.com/grid/9484d3d801e7a0c0cbf0db0f64fbfabe.png",
+          "year": "2014",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "The Binding of Isaac: Rebirth",
+          "cover": "https://cdn2.steamgriddb.com/grid/6dc83d2991a673298f4804a5ba075e16.png",
+          "year": "2014",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "This War of Mine",
+          "cover": "https://cdn2.steamgriddb.com/grid/e089cde0cb1dba5629577807517594e5.png",
+          "year": "2014",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six® Vegas",
+          "cover": "https://cdn2.steamgriddb.com/grid/6385db535c50d5bfe89bee1e5dd7cedb.png",
+          "year": "2006",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        }
+      ],
+      "name": "Семейная группа",
+      "heroBg": "https://cdn2.steamgriddb.com/hero_thumb/1accdd0ee4cf7775f311ee228d73d074.jpg"
     }
   ],
   "navLinks": [
