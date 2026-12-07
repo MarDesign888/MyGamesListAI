@@ -403,8 +403,18 @@ function render() {
 }
 
 function renderTabs() {
-  const container = document.getElementById('tabsContainer');
-  if (!container) return;
+  let container = document.getElementById('tabsContainer');
+  if (!container) {
+    const toolbar = document.querySelector('.toolbar');
+    if (toolbar && toolbar.parentNode) {
+      container = document.createElement('div');
+      container.id = 'tabsContainer';
+      container.className = 'tabs';
+      toolbar.parentNode.insertBefore(container, toolbar);
+    } else {
+      return;
+    }
+  }
   container.innerHTML = '';
 
   appData.tabs.forEach(tab => {
@@ -571,11 +581,17 @@ function renderGrid() {
   });
 }
 
-/* Модальное окно Блокнота для ручного создания списка */
-function updateNotepadCounter() {
+/* Встроенный блокнот для создания списка вручную */
+function getNotepadContainer() {
+  return document.getElementById('notepadBox') ||
+         document.getElementById('notepadWrap') ||
+         document.getElementById('notepadModal');
+}
+
+function updateNotepadStats() {
   const textarea = document.getElementById('notepadTextarea');
-  const counterEl = document.getElementById('notepadLineCount');
-  if (!textarea || !counterEl) return;
+  const countEl = document.getElementById('notepadLineCount');
+  if (!textarea || !countEl) return;
 
   const lines = textarea.value
     .split('\r').join('')
@@ -583,95 +599,99 @@ function updateNotepadCounter() {
     .map(l => l.trim())
     .filter(l => l.length > 0);
 
-  counterEl.textContent = String(lines.length);
+  countEl.textContent = 'Игр в списке: ' + lines.length;
 }
 
-function openNotepadModal() {
-  const modal = document.getElementById('notepadModal');
-  const nameInput = document.getElementById('notepadListName');
-  const mainNameInput = document.getElementById('tabNameInput');
-  const textarea = document.getElementById('notepadTextarea');
+function toggleNotepadVisibility(forceState) {
+  const box = getNotepadContainer();
+  if (!box) return;
+  const shouldOpen = typeof forceState === 'boolean'
+    ? forceState
+    : !(box.classList.contains('open') || box.classList.contains('visible') || box.style.display === 'flex' || box.style.display === 'block');
 
-  if (!modal) return;
-  if (nameInput && mainNameInput && mainNameInput.value.trim() && !nameInput.value.trim()) {
-    nameInput.value = mainNameInput.value.trim();
+  box.classList.toggle('open', shouldOpen);
+  box.classList.toggle('visible', shouldOpen);
+  if (box.style.display && box.style.display !== '') {
+    box.style.display = shouldOpen ? 'flex' : 'none';
   }
-  updateNotepadCounter();
-  modal.classList.add('open');
-
-  setTimeout(() => {
-    if (nameInput && !nameInput.value.trim()) {
-      nameInput.focus();
-    } else if (textarea) {
-      textarea.focus();
-    }
-  }, 50);
-}
-
-function closeNotepadModal() {
-  const modal = document.getElementById('notepadModal');
-  if (modal) modal.classList.remove('open');
+  if (shouldOpen) {
+    updateNotepadStats();
+    const textarea = document.getElementById('notepadTextarea');
+    if (textarea) textarea.focus();
+  }
 }
 
 async function createListFromNotepad() {
-  const nameInput = document.getElementById('notepadListName');
+  const tabNameInput = document.getElementById('tabNameInput');
+  const notepadNameInput = document.getElementById('notepadTabNameInput');
   const textarea = document.getElementById('notepadTextarea');
-  const createBtn = document.getElementById('createFromNotepadBtn');
-  const mainNameInput = document.getElementById('tabNameInput');
+  const createBtn = document.getElementById('createNotepadListBtn') ||
+                    document.getElementById('createFromNotepadBtn') ||
+                    document.querySelector('button[data-action="create-notepad-list"]') ||
+                    document.querySelector('button[data-action="create-from-notepad"]');
 
-  const tabName = (nameInput ? nameInput.value : '').trim();
-  const rawText = textarea ? textarea.value : '';
-  const lines = rawText
-    .split('\r').join('')
-    .split('\n')
-    .map(l => l.trim())
-    .filter(l => l.length > 0);
-
-  if (!tabName) {
-    alert('Введите название нового списка!');
-    if (nameInput) nameInput.focus();
+  if (!textarea) {
+    alert('Поле блокнота не найдено на странице. Обновите index.html.');
     return;
   }
 
+  let tabName = '';
+  if (notepadNameInput && notepadNameInput.value.trim()) {
+    tabName = notepadNameInput.value.trim();
+  } else if (tabNameInput && tabNameInput.value.trim()) {
+    tabName = tabNameInput.value.trim();
+  } else {
+    const promptedName = prompt('Введите название нового списка (например, Sega, PlayStation, PC):');
+    if (!promptedName || !promptedName.trim()) return;
+    tabName = promptedName.trim();
+    if (tabNameInput) tabNameInput.value = tabName;
+  }
+
+  const rawLines = textarea.value.split('\r').join('').split('\n');
+  const lines = rawLines.map(l => l.trim()).filter(l => l.length > 0);
+
   if (lines.length === 0) {
-    alert('Впишите в блокнот хотя бы одно название игры (каждое с новой строки)!');
-    if (textarea) textarea.focus();
+    alert('Впишите в блокнот хотя бы одно название игры (каждую с новой строки)!');
+    textarea.focus();
     return;
   }
 
   if (createBtn) createBtn.disabled = true;
-  closeNotepadModal();
 
-  const games = [];
-  for (let i = 0; i < lines.length; i++) {
-    setStatus('Поиск обложки: ' + (i + 1) + ' из ' + lines.length + '...');
-    const item = await fetchGameFromProxy(lines[i], tabName);
-    games.push(item);
+  try {
+    const games = [];
+    for (let i = 0; i < lines.length; i++) {
+      setStatus('Поиск обложки: ' + (i + 1) + ' из ' + lines.length + ' (' + lines[i] + ')...');
+      const item = await fetchGameFromProxy(lines[i], tabName);
+      games.push(item);
+    }
+
+    const newTab = {
+      id: 'tab_' + Date.now(),
+      name: tabName,
+      heroBg: '',
+      games
+    };
+
+    appData.tabs.push(newTab);
+    currentTabId = newTab.id;
+    syncUrlWithCurrentTab();
+
+    const saved = await saveData('Create list from notepad: ' + tabName);
+    if (saved) {
+      if (tabNameInput) tabNameInput.value = '';
+      if (notepadNameInput) notepadNameInput.value = '';
+      textarea.value = '';
+      updateNotepadStats();
+      toggleNotepadVisibility(false);
+      render();
+    }
+  } finally {
+    if (createBtn) createBtn.disabled = false;
   }
-
-  const newTab = {
-    id: 'tab_' + Date.now(),
-    name: tabName,
-    heroBg: '',
-    games
-  };
-
-  appData.tabs.push(newTab);
-  currentTabId = newTab.id;
-  syncUrlWithCurrentTab();
-
-  const saved = await saveData('Create list "' + tabName + '" from notepad');
-  if (saved) {
-    if (nameInput) nameInput.value = '';
-    if (mainNameInput) mainNameInput.value = '';
-    if (textarea) textarea.value = '';
-    updateNotepadCounter();
-    render();
-  }
-  if (createBtn) createBtn.disabled = false;
 }
 
-/* Модальное окно дублирования карточки игры в другой список */
+/* Дублирование карточки игры в другой список */
 function openDuplicateModal(tabId, idx) {
   const sourceTab = appData.tabs.find(t => t.id === tabId);
   if (!sourceTab || !sourceTab.games[idx]) return;
@@ -682,7 +702,29 @@ function openDuplicateModal(tabId, idx) {
   const selectEl = document.getElementById('duplicateTargetSelect');
   const resetCheck = document.getElementById('duplicateResetCompleted');
 
-  if (!modal || !selectEl) return;
+  if (!modal || !selectEl) {
+    const targetTabs = appData.tabs.filter(t => t.id !== tabId);
+    if (targetTabs.length === 0) {
+      alert('Нет других списков! Сначала создайте хотя бы ещё один список.');
+      return;
+    }
+    const listPrompt = targetTabs.map((t, i) => (i + 1) + '. ' + t.name).join('\n');
+    const answer = prompt('Куда дублировать «' + game.name + '»? Введите номер или название:\n\n' + listPrompt);
+    if (!answer || !answer.trim()) return;
+    const trimmed = answer.trim();
+    const num = parseInt(trimmed, 10);
+    const chosen = (!isNaN(num) && String(num) === trimmed && num >= 1 && num <= targetTabs.length)
+      ? targetTabs[num - 1]
+      : targetTabs.find(t => t.name.toLowerCase() === trimmed.toLowerCase());
+    if (!chosen) {
+      alert('Список не найден.');
+      return;
+    }
+    chosen.games.push(JSON.parse(JSON.stringify(game)));
+    render();
+    saveData('Duplicate game "' + game.name + '" to ' + chosen.name);
+    return;
+  }
 
   duplicateContext = { tabId, idx };
   if (gameNameEl) gameNameEl.textContent = game.name;
@@ -790,15 +832,9 @@ function scrollToTop() {
 
 /* Единое делегирование кликов по всей странице */
 document.addEventListener('click', (e) => {
-  const duplicateBackdrop = document.getElementById('duplicateModal');
-  if (duplicateBackdrop && e.target === duplicateBackdrop) {
+  const modalBackdrop = document.getElementById('duplicateModal');
+  if (modalBackdrop && e.target === modalBackdrop) {
     closeDuplicateModal();
-    return;
-  }
-
-  const notepadBackdrop = document.getElementById('notepadModal');
-  if (notepadBackdrop && e.target === notepadBackdrop) {
-    closeNotepadModal();
     return;
   }
 
@@ -814,10 +850,10 @@ document.addEventListener('click', (e) => {
     if (action === 'backup') downloadBackup();
     else if (action === 'toggle-admin') toggleAdmin();
     else if (action === 'upload-txt') uploadTxt();
-    else if (action === 'open-notepad') openNotepadModal();
-    else if (action === 'close-notepad') closeNotepadModal();
-    else if (action === 'create-from-notepad') createListFromNotepad();
     else if (action === 'add-single') addSingleGame();
+    else if (action === 'toggle-notepad' || action === 'open-notepad-modal') toggleNotepadVisibility();
+    else if (action === 'close-notepad' || action === 'close-notepad-modal') toggleNotepadVisibility(false);
+    else if (action === 'create-notepad-list' || action === 'create-from-notepad') createListFromNotepad();
     else if (action === 'edit-hero') editHeroBackground();
     else if (action === 'edit-global-hero') editGlobalHeroBackground();
     else if (action === 'clear-hero') clearCurrentHeroBackground();
@@ -863,14 +899,13 @@ document.addEventListener('click', (e) => {
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
     closeDuplicateModal();
-    closeNotepadModal();
   }
 });
 
 function bindControlEvents() {
   const backupBtn = document.getElementById('downloadBackupBtn');
-  const openNotepadBtn = document.getElementById('openNotepadBtn');
   const notepadTextarea = document.getElementById('notepadTextarea');
+  const createNotepadBtn = document.getElementById('createNotepadListBtn') || document.getElementById('createFromNotepadBtn');
   const searchInput = document.getElementById('searchInput');
   const globalSearchCheck = document.getElementById('globalSearchCheck');
   const filterSelect = document.getElementById('filterSelect');
@@ -884,14 +919,15 @@ function bindControlEvents() {
       downloadBackup();
     });
   }
-  if (openNotepadBtn) {
-    openNotepadBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      openNotepadModal();
-    });
-  }
   if (notepadTextarea) {
-    notepadTextarea.addEventListener('input', updateNotepadCounter);
+    notepadTextarea.addEventListener('input', updateNotepadStats);
+  }
+  if (createNotepadBtn) {
+    createNotepadBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      createListFromNotepad();
+    });
   }
   if (searchInput) searchInput.addEventListener('input', renderGrid);
   if (globalSearchCheck) globalSearchCheck.addEventListener('change', renderGrid);
@@ -942,8 +978,8 @@ async function uploadTxt() {
   const fileInput = document.getElementById('txtFileInput');
   const uploadBtn = document.getElementById('uploadBtn');
 
-  const tabName = tabNameInput.value.trim();
-  const file = fileInput.files[0];
+  const tabName = tabNameInput ? tabNameInput.value.trim() : '';
+  const file = fileInput ? fileInput.files[0] : null;
 
   if (!tabName || !file) {
     alert('Введите название списка и выберите .txt файл!');
