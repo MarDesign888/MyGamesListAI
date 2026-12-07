@@ -40,6 +40,41 @@ function toggleAdmin() {
   }
 }
 
+function switchAdminTab(tabName) {
+  activeAdminTab = tabName === 'bg' ? 'bg' : 'lists';
+  renderAdminPanelState();
+}
+
+function toggleAdminCollapse() {
+  isAdminCollapsed = !isAdminCollapsed;
+  renderAdminPanelState();
+}
+
+function renderAdminPanelState() {
+  const adminPanel = document.getElementById('adminPanel');
+  const collapseBtn = document.getElementById('toggleAdminCollapseBtn');
+  const tabButtons = document.querySelectorAll('[data-admin-tab]');
+  const listsPane = document.getElementById('adminTabLists');
+  const bgPane = document.getElementById('adminTabBg');
+
+  if (adminPanel) {
+    adminPanel.classList.toggle('collapsed', isAdminCollapsed);
+  }
+  if (collapseBtn) {
+    collapseBtn.textContent = isAdminCollapsed ? '▼ Развернуть' : '▲ Свернуть';
+  }
+  tabButtons.forEach(btn => {
+    const isTarget = btn.getAttribute('data-admin-tab') === activeAdminTab;
+    btn.classList.toggle('active', isTarget);
+  });
+  if (listsPane) {
+    listsPane.classList.toggle('active', activeAdminTab === 'lists');
+  }
+  if (bgPane) {
+    bgPane.classList.toggle('active', activeAdminTab === 'bg');
+  }
+}
+
 function setStatus(msg) {
   const el = document.getElementById('statusMsg');
   if (el) el.textContent = msg;
@@ -138,43 +173,6 @@ async function saveData(commitMessage) {
     alert('Ошибка сохранения! Проверьте права GitHub токена. (' + err.message + ')');
     return false;
   }
-}
-
-/* Управление панелью настроек: вкладки и сворачивание */
-function renderAdminPanelState() {
-  const adminPanel = document.getElementById('adminPanel');
-  const collapseBtn = document.getElementById('toggleAdminCollapseBtn');
-  const tabBtns = document.querySelectorAll('[data-admin-tab]');
-  const tabLists = document.getElementById('adminTabLists');
-  const tabBg = document.getElementById('adminTabBg');
-
-  if (adminPanel) {
-    adminPanel.classList.toggle('collapsed', isAdminCollapsed);
-  }
-  if (collapseBtn) {
-    collapseBtn.textContent = isAdminCollapsed ? '▼ Развернуть' : '▲ Свернуть';
-  }
-
-  tabBtns.forEach(btn => {
-    const tabKey = btn.getAttribute('data-admin-tab');
-    btn.classList.toggle('active', tabKey === activeAdminTab);
-  });
-
-  if (tabLists) tabLists.classList.toggle('active', activeAdminTab === 'lists');
-  if (tabBg) tabBg.classList.toggle('active', activeAdminTab === 'bg');
-}
-
-function setAdminTab(tabKey) {
-  activeAdminTab = tabKey;
-  if (isAdminCollapsed) {
-    isAdminCollapsed = false;
-  }
-  renderAdminPanelState();
-}
-
-function toggleAdminCollapse() {
-  isAdminCollapsed = !isAdminCollapsed;
-  renderAdminPanelState();
 }
 
 /* Управление фоновым Hero-изображением (индивидуально для вкладки и общим) */
@@ -278,8 +276,8 @@ function renderNav() {
     html += '<span class="nav-item">' +
       '<a href="' + escapeHtml(link.url) + '" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">' + escapeHtml(link.title) + '</a>';
     if (isAdmin()) {
-      html += '<button type="button" class="nav-mini-btn" data-nav-action="edit" data-nav-idx="' + idx + '" title="Редактировать">✏️</button>' +
-              '<button type="button" class="nav-mini-btn" data-nav-action="delete" data-nav-idx="' + idx + '" title="Удалить">✕</button>';
+      html += '<button type="button" class="nav-mini-btn" title="Редактировать" data-nav-action="edit" data-nav-idx="' + idx + '">✏️</button>' +
+              '<button type="button" class="nav-mini-btn" title="Удалить" data-nav-action="delete" data-nav-idx="' + idx + '">✕</button>';
     }
     html += '</span>';
   });
@@ -322,6 +320,25 @@ async function deleteNavLink(idx) {
   await saveData('Delete navigation link');
 }
 
+/* Статистика */
+function renderStats() {
+  let total = 0;
+  let completed = 0;
+  appData.tabs.forEach(tab => {
+    total += tab.games.length;
+    completed += tab.games.filter(g => g.completed).length;
+  });
+
+  const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
+  const textEl = document.getElementById('globalStatsText');
+  const pctEl = document.getElementById('globalStatsPercent');
+  const barEl = document.getElementById('globalProgressFill');
+
+  if (textEl) textEl.textContent = 'Общий прогресс: ' + completed + ' из ' + total + ' игр';
+  if (pctEl) pctEl.textContent = percent + '%';
+  if (barEl) barEl.style.width = percent + '%';
+}
+
 /* Общий рендер */
 function render() {
   const admin = isAdmin();
@@ -335,6 +352,7 @@ function render() {
 
   renderAdminPanelState();
   renderNav();
+  renderStats();
   renderTabs();
   applyHeroBackground();
   renderGrid();
@@ -508,14 +526,7 @@ function renderGrid() {
   });
 }
 
-/* Единый делегированный обработчик кликов */
 document.addEventListener('click', (e) => {
-  const adminTabBtn = e.target.closest('button[data-admin-tab]');
-  if (adminTabBtn) {
-    setAdminTab(adminTabBtn.getAttribute('data-admin-tab'));
-    return;
-  }
-
   const navBtn = e.target.closest('button[data-nav-action]');
   if (navBtn) {
     const navAction = navBtn.getAttribute('data-nav-action');
@@ -523,6 +534,12 @@ document.addEventListener('click', (e) => {
     if (navAction === 'add') addNavLink();
     else if (navAction === 'edit') editNavLink(navIdx);
     else if (navAction === 'delete') deleteNavLink(navIdx);
+    return;
+  }
+
+  const adminTabBtn = e.target.closest('button[data-admin-tab]');
+  if (adminTabBtn) {
+    switchAdminTab(adminTabBtn.getAttribute('data-admin-tab'));
     return;
   }
 
@@ -541,32 +558,6 @@ document.addEventListener('click', (e) => {
   else if (action === 'delete') deleteGame(tabId, idx);
   else if (action === 'toggle') toggleGame(tabId, idx);
 });
-
-/* Привязка статических элементов интерфейса */
-function bindStaticEvents() {
-  document.getElementById('backupBtn')?.addEventListener('click', downloadBackup);
-  document.getElementById('loginBtn')?.addEventListener('click', toggleAdmin);
-  document.getElementById('toggleAdminCollapseBtn')?.addEventListener('click', toggleAdminCollapse);
-
-  document.getElementById('uploadBtn')?.addEventListener('click', uploadTxt);
-  document.getElementById('addSingleBtn')?.addEventListener('click', addSingleGame);
-
-  document.getElementById('changeHeroBtn')?.addEventListener('click', editHeroBackground);
-  document.getElementById('globalHeroBtn')?.addEventListener('click', editGlobalHeroBackground);
-  document.getElementById('clearHeroBtn')?.addEventListener('click', clearCurrentHeroBackground);
-  document.getElementById('heroOpacityRange')?.addEventListener('input', updateHeroSettings);
-  document.getElementById('heroHeightRange')?.addEventListener('input', updateHeroSettings);
-
-  document.getElementById('searchInput')?.addEventListener('input', renderGrid);
-  document.getElementById('globalSearchCheck')?.addEventListener('change', renderGrid);
-  document.getElementById('filterSelect')?.addEventListener('change', renderGrid);
-  document.getElementById('sortSelect')?.addEventListener('change', renderGrid);
-
-  document.getElementById('moveTabLeftBtn')?.addEventListener('click', () => moveTab(-1));
-  document.getElementById('moveTabRightBtn')?.addEventListener('click', () => moveTab(1));
-  document.getElementById('renameTabBtn')?.addEventListener('click', renameCurrentTab);
-  document.getElementById('deleteTabBtn')?.addEventListener('click', deleteCurrentTab);
-}
 
 async function fetchGameFromProxy(gameName, defaultPlatform) {
   try {
@@ -806,5 +797,4 @@ function downloadBackup() {
   URL.revokeObjectURL(url);
 }
 
-bindStaticEvents();
 loadData();
