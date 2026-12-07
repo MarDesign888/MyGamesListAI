@@ -3601,7 +3601,8 @@
           "year": "2025",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://i.ytimg.com/vi/mh3I30kV3aM/maxresdefault.jpg"
         },
         {
           "name": "Atomic Heart 2",
