@@ -73,6 +73,83 @@ function base64ToUtf8(b64) {
   return new TextDecoder().decode(bytes);
 }
 
+/* Работа со ссылками на конкретный список (?list=...) */
+function getRequestedTabFromUrl() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const listParam = params.get('list') || params.get('tab');
+    if (listParam) return listParam.trim();
+    if (window.location.hash && window.location.hash.startsWith('#tab=')) {
+      return decodeURIComponent(window.location.hash.slice(5)).trim();
+    }
+  } catch (e) {
+    console.error(e);
+  }
+  return '';
+}
+
+function syncUrlWithCurrentTab() {
+  try {
+    if (!currentTabId) return;
+    const url = new URL(window.location.href);
+    url.searchParams.set('list', currentTabId);
+    window.history.replaceState({}, '', url.toString());
+  } catch (e) {
+    console.error(e);
+  }
+}
+
+async function copyCurrentTabLink() {
+  if (!currentTabId) {
+    alert('Сначала выберите список!');
+    return;
+  }
+  const url = new URL(window.location.href);
+  url.searchParams.set('list', currentTabId);
+  const shareUrl = url.toString();
+
+  const btn = document.getElementById('copyTabLinkBtn');
+  const origText = btn ? btn.textContent : '🔗 Ссылка на список';
+
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(shareUrl);
+    } else {
+      const tmp = document.createElement('input');
+      tmp.value = shareUrl;
+      document.body.appendChild(tmp);
+      tmp.select();
+      document.execCommand('copy');
+      document.body.removeChild(tmp);
+    }
+    if (btn) {
+      btn.textContent = '✓ Ссылка скопирована!';
+      setTimeout(() => {
+        btn.textContent = origText;
+      }, 2200);
+    }
+    setStatus('Ссылка на список скопирована!');
+    setTimeout(() => setStatus(''), 2500);
+  } catch (err) {
+    prompt('Скопируйте ссылку на этот список:', shareUrl);
+  }
+}
+
+/* Кнопка плавной прокрутки наверх */
+function handleScrollButtonVisibility() {
+  const btn = document.getElementById('scrollTopBtn');
+  if (!btn) return;
+  if (window.scrollY > 300) {
+    btn.classList.add('visible');
+  } else {
+    btn.classList.remove('visible');
+  }
+}
+
+function scrollToTopSmooth() {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
 async function loadData() {
   try {
     const url = 'https://api.github.com/repos/' + CONFIG.GITHUB_USER + '/' + CONFIG.GITHUB_REPO + '/contents/' + CONFIG.FILE_PATH + '?t=' + Date.now();
@@ -88,9 +165,22 @@ async function loadData() {
     appData.heroOpacity = typeof parsed.heroOpacity === 'number' ? parsed.heroOpacity : 0.42;
     appData.heroHeight = typeof parsed.heroHeight === 'number' ? parsed.heroHeight : 480;
 
+    const requested = getRequestedTabFromUrl();
+    if (requested && appData.tabs.length > 0) {
+      const foundById = appData.tabs.find(t => t.id === requested);
+      const foundByName = appData.tabs.find(t => t.name.toLowerCase() === requested.toLowerCase());
+      if (foundById) {
+        currentTabId = foundById.id;
+      } else if (foundByName) {
+        currentTabId = foundByName.id;
+      }
+    }
+
     if (appData.tabs.length > 0 && !appData.tabs.some(t => t.id === currentTabId)) {
       currentTabId = appData.tabs[0].id;
     }
+
+    syncUrlWithCurrentTab();
     render();
   } catch (err) {
     console.error(err);
@@ -358,6 +448,7 @@ function renderTabs() {
     btn.textContent = tab.name + ' (' + done + '/' + tab.games.length + ')';
     btn.addEventListener('click', () => {
       currentTabId = tab.id;
+      syncUrlWithCurrentTab();
       render();
     });
     container.appendChild(btn);
@@ -512,6 +603,29 @@ function renderGrid() {
   });
 }
 
+/* Надежное скачивание резервной копии JSON */
+function downloadBackup() {
+  try {
+    const jsonStr = JSON.stringify(appData, null, 2);
+    const blob = new Blob([jsonStr], { type: 'application/json;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    const dateStr = new Date().toISOString().slice(0, 10);
+    a.style.display = 'none';
+    a.href = url;
+    a.download = 'games-backup-' + dateStr + '.json';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => {
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }, 1000);
+  } catch (err) {
+    console.error('Ошибка создания бэкапа:', err);
+    alert('Не удалось скачать бэкап: ' + err.message);
+  }
+}
+
 /* Единое делегирование кликов по всей странице */
 document.addEventListener('click', (e) => {
   const adminTabBtn = e.target.closest('button[data-admin-tab]');
@@ -530,6 +644,8 @@ document.addEventListener('click', (e) => {
     else if (action === 'edit-hero') editHeroBackground();
     else if (action === 'edit-global-hero') editGlobalHeroBackground();
     else if (action === 'clear-hero') clearCurrentHeroBackground();
+    else if (action === 'copy-tab-link') copyCurrentTabLink();
+    else if (action === 'scroll-top') scrollToTopSmooth();
     else if (action === 'move-tab-left') moveTab(-1);
     else if (action === 'move-tab-right') moveTab(1);
     else if (action === 'rename-tab') renameCurrentTab();
@@ -566,6 +682,7 @@ document.addEventListener('click', (e) => {
 
 function bindControlEvents() {
   const backupBtn = document.getElementById('downloadBackupBtn');
+  const scrollTopBtn = document.getElementById('scrollTopBtn');
   const searchInput = document.getElementById('searchInput');
   const globalSearchCheck = document.getElementById('globalSearchCheck');
   const filterSelect = document.getElementById('filterSelect');
@@ -573,14 +690,17 @@ function bindControlEvents() {
   const opacityRange = document.getElementById('heroOpacityRange');
   const heightRange = document.getElementById('heroHeightRange');
 
-  if (backupBtn && !backupBtn.dataset.bound) {
-    backupBtn.dataset.bound = '1';
+  if (backupBtn) {
     backupBtn.addEventListener('click', (e) => {
-      e.preventDefault();
       e.stopPropagation();
       downloadBackup();
     });
   }
+  if (scrollTopBtn) {
+    scrollTopBtn.addEventListener('click', scrollToTopSmooth);
+  }
+  window.addEventListener('scroll', handleScrollButtonVisibility, { passive: true });
+
   if (searchInput) searchInput.addEventListener('input', renderGrid);
   if (globalSearchCheck) globalSearchCheck.addEventListener('change', renderGrid);
   if (filterSelect) filterSelect.addEventListener('change', renderGrid);
@@ -657,6 +777,7 @@ async function uploadTxt() {
 
   appData.tabs.push(newTab);
   currentTabId = newTab.id;
+  syncUrlWithCurrentTab();
 
   const saved = await saveData('Add list ' + tabName);
   if (saved) {
@@ -812,30 +933,9 @@ async function deleteCurrentTab() {
 
   appData.tabs.splice(idx, 1);
   currentTabId = appData.tabs.length > 0 ? appData.tabs[0].id : null;
+  syncUrlWithCurrentTab();
   render();
   await saveData('Delete list ' + tabName);
-}
-
-function downloadBackup() {
-  try {
-    const jsonStr = JSON.stringify(appData, null, 2);
-    const blob = new Blob([jsonStr], { type: 'application/json;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    const dateStr = new Date().toISOString().slice(0, 10);
-    a.href = url;
-    a.download = 'games-backup-' + dateStr + '.json';
-    a.style.display = 'none';
-    document.body.appendChild(a);
-    a.click();
-    setTimeout(() => {
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-    }, 200);
-  } catch (err) {
-    console.error(err);
-    alert('Не удалось скачать бэкап: ' + err.message);
-  }
 }
 
 bindControlEvents();
