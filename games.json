@@ -3851,6 +3851,103 @@
       ],
       "name": "Семейная группа",
       "heroBg": "https://cdn2.steamgriddb.com/hero_thumb/1accdd0ee4cf7775f311ee228d73d074.jpg"
+    },
+    {
+      "id": "tab_1796662056767",
+      "name": "NS",
+      "heroBg": "",
+      "games": [
+        {
+          "name": "Super Mario Odyssey",
+          "cover": "https://cdn2.steamgriddb.com/grid/505870c8848f2d550944bf64008c9472.png",
+          "gameplay": "",
+          "year": "2017",
+          "platform": "NS",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "The Legend of Zelda: Echoes of Wisdom",
+          "cover": "https://cdn2.steamgriddb.com/grid/e488d6f4064e1584c115f2cd7bed74f0.png",
+          "gameplay": "",
+          "year": "2024",
+          "platform": "NS",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Kirby’s Dream Buffet",
+          "cover": "https://cdn2.steamgriddb.com/grid/3866a1c0c762230d56d7cb9d746a3710.jpg",
+          "gameplay": "",
+          "year": "2022",
+          "platform": "NS",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Hyrule Warriors: Age of Calamity",
+          "cover": "https://cdn2.steamgriddb.com/grid/6984e6338fd527d6353298cce568d8ef.png",
+          "gameplay": "",
+          "year": "2020",
+          "platform": "NS",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Hyrule Warriors: Age of Imprisonment",
+          "cover": "https://cdn2.steamgriddb.com/grid/982c3862cb923009235057d94c31c7cb.jpg",
+          "gameplay": "",
+          "year": "2025",
+          "platform": "NS",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Paper Mario: The Origami King",
+          "cover": "https://cdn2.steamgriddb.com/grid/cdc7e0acf91aaa57001a05ba6831482c.png",
+          "gameplay": "",
+          "year": "2020",
+          "platform": "NS",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "The Legend of Zelda: Ocarina of Time 2026",
+          "cover": "https://cdn2.steamgriddb.com/grid/2644a3967c43b879d262ec0d06de3801.png",
+          "gameplay": "",
+          "year": "2026",
+          "platform": "NS",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Super Mario Bros. Wonder",
+          "cover": "https://cdn2.steamgriddb.com/grid/66da3b21fe18692332284c64e08b8e02.png",
+          "gameplay": "",
+          "year": "2023",
+          "platform": "NS",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Donkey Kong Bananza",
+          "cover": "https://cdn2.steamgriddb.com/grid/4e8f053b3087c9ecc66e2488b1551c72.png",
+          "gameplay": "",
+          "year": "2025",
+          "platform": "NS",
+          "comment": "",
+          "link": "",
+          "completed": false
+        }
+      ]
     }
   ],
   "navLinks": [
