@@ -124,7 +124,8 @@
           "year": "1986",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "link": "https://mingame.ru/game/castlevania-ru"
         },
         {
           "name": "Ice Climber",
