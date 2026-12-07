@@ -3565,7 +3565,8 @@
           "year": "",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://s3-b3bucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2021/03/02203615/lnatnf_NightSky-1024x574.jpg"
         },
         {
           "name": "Toxic Crusaders",
