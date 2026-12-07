@@ -3610,7 +3610,8 @@
           "year": "",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://static.eldorado.ru/promo/src/atomic-heart-2/img/img1.webp"
         },
         {
           "name": "Санаторий у Седой Трески",
