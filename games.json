@@ -142,7 +142,8 @@
           "year": "1989",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "link": "https://mingame.ru/game/batman"
         },
         {
           "name": "Captain America and the Avengers",
