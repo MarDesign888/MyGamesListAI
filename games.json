@@ -3349,7 +3349,8 @@
           "year": "2002",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://ru2-files.vgtimes.ru/gallery/main/265/mwind-pc44.webp"
         },
         {
           "name": "Fallout 3",
