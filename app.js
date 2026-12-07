@@ -17,6 +17,7 @@ let currentTabId = null;
 let fileSha = null;
 let gameplayTimers = {};
 let activeAdminTab = 'lists';
+let duplicateContext = null;
 
 function getToken() {
   return localStorage.getItem('gh_pat_token') || '';
@@ -73,56 +74,54 @@ function base64ToUtf8(b64) {
   return new TextDecoder().decode(bytes);
 }
 
-/* Работа с URL-параметром ?list= для прямых ссылок на списки */
-function getRequestedListParam() {
+function getTabIdFromUrl() {
   try {
     const params = new URLSearchParams(window.location.search);
-    return (params.get('list') || '').trim();
+    const listParam = params.get('list');
+    if (listParam) return listParam;
   } catch (e) {
-    return '';
+    console.error(e);
   }
+  return null;
 }
 
 function syncUrlWithCurrentTab() {
-  if (!currentTabId) return;
+  if (!currentTabId || !window.history || !window.history.replaceState) return;
   try {
     const url = new URL(window.location.href);
     url.searchParams.set('list', currentTabId);
     window.history.replaceState({}, '', url.toString());
   } catch (e) {
-    console.warn('Не удалось обновить URL:', e);
+    console.error(e);
   }
 }
 
-async function copyCurrentTabLink() {
-  if (!currentTabId) return;
-  try {
-    const url = new URL(window.location.href);
-    url.searchParams.set('list', currentTabId);
-    const shareUrl = url.toString();
+function copyCurrentTabLink() {
+  const currentTab = appData.tabs.find(t => t.id === currentTabId);
+  if (!currentTab) return;
 
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      await navigator.clipboard.writeText(shareUrl);
-    } else {
-      const tempInput = document.createElement('input');
-      tempInput.value = shareUrl;
-      document.body.appendChild(tempInput);
-      tempInput.select();
-      document.execCommand('copy');
-      document.body.removeChild(tempInput);
-    }
+  const url = new URL(window.location.href);
+  url.searchParams.set('list', currentTab.id);
+  const shareUrl = url.toString();
 
-    const btn = document.getElementById('copyTabLinkBtn');
-    if (btn) {
-      btn.textContent = '✓';
-      clearTimeout(window._copyLinkTimer);
-      window._copyLinkTimer = setTimeout(() => {
-        btn.textContent = '🔗';
-      }, 1800);
-    }
-  } catch (err) {
-    console.error('Ошибка копирования ссылки:', err);
-    alert('Не удалось скопировать ссылку: ' + err.message);
+  const btn = document.getElementById('copyTabLinkBtn');
+  const showCopiedFeedback = () => {
+    if (!btn) return;
+    btn.textContent = '✓';
+    clearTimeout(window._copyLinkTimer);
+    window._copyLinkTimer = setTimeout(() => {
+      btn.textContent = '🔗';
+    }, 1800);
+  };
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(shareUrl)
+      .then(showCopiedFeedback)
+      .catch(() => {
+        prompt('Скопируйте прямую ссылку на список «' + currentTab.name + '»:', shareUrl);
+      });
+  } else {
+    prompt('Скопируйте прямую ссылку на список «' + currentTab.name + '»:', shareUrl);
   }
 }
 
@@ -141,22 +140,14 @@ async function loadData() {
     appData.heroOpacity = typeof parsed.heroOpacity === 'number' ? parsed.heroOpacity : 0.42;
     appData.heroHeight = typeof parsed.heroHeight === 'number' ? parsed.heroHeight : 480;
 
-    if (appData.tabs.length > 0) {
-      const requestedList = getRequestedListParam();
-      if (requestedList) {
-        const matchedTab = appData.tabs.find(
-          t => t.id === requestedList || t.name.toLowerCase() === requestedList.toLowerCase()
-        );
-        if (matchedTab) {
-          currentTabId = matchedTab.id;
-        }
-      }
-      if (!appData.tabs.some(t => t.id === currentTabId)) {
-        currentTabId = appData.tabs[0].id;
-      }
-      syncUrlWithCurrentTab();
+    const requestedTab = getTabIdFromUrl();
+    if (requestedTab && appData.tabs.some(t => t.id === requestedTab)) {
+      currentTabId = requestedTab;
+    } else if (appData.tabs.length > 0 && !appData.tabs.some(t => t.id === currentTabId)) {
+      currentTabId = appData.tabs[0].id;
     }
 
+    syncUrlWithCurrentTab();
     render();
   } catch (err) {
     console.error(err);
@@ -398,12 +389,10 @@ function render() {
   const adminPanel = document.getElementById('adminPanel');
   const loginBtn = document.getElementById('loginBtn');
   const tabAdminControls = document.getElementById('tabAdminControls');
-  const copyLinkBtn = document.getElementById('copyTabLinkBtn');
 
   if (adminPanel) adminPanel.classList.toggle('visible', admin);
   if (loginBtn) loginBtn.textContent = admin ? 'Выйти' : 'Вход для автора';
   if (tabAdminControls) tabAdminControls.style.display = (admin && appData.tabs.length > 0) ? 'flex' : 'none';
-  if (copyLinkBtn) copyLinkBtn.style.display = appData.tabs.length > 0 ? 'inline-flex' : 'none';
 
   renderAdminPanelState();
   renderNav();
@@ -582,6 +571,185 @@ function renderGrid() {
   });
 }
 
+/* Создание нового списка вручную (Блокнот) */
+function updateNotepadCount() {
+  const textarea = document.getElementById('notepadGamesInput');
+  const countEl = document.getElementById('notepadLineCount');
+  if (!textarea || !countEl) return;
+
+  const lines = textarea.value
+    .split('\r').join('')
+    .split('\n')
+    .map(l => l.trim())
+    .filter(l => l.length > 0);
+
+  countEl.textContent = String(lines.length);
+}
+
+function openNotepadModal() {
+  const modal = document.getElementById('notepadModal');
+  const tabNameInput = document.getElementById('tabNameInput');
+  const notepadNameInput = document.getElementById('notepadListName');
+  const notepadGamesInput = document.getElementById('notepadGamesInput');
+
+  if (!modal) return;
+
+  if (notepadNameInput) {
+    notepadNameInput.value = tabNameInput ? tabNameInput.value.trim() : '';
+  }
+  if (notepadGamesInput) {
+    notepadGamesInput.value = '';
+  }
+  updateNotepadCount();
+  modal.classList.add('open');
+
+  setTimeout(() => {
+    if (notepadNameInput && !notepadNameInput.value) {
+      notepadNameInput.focus();
+    } else if (notepadGamesInput) {
+      notepadGamesInput.focus();
+    }
+  }, 50);
+}
+
+function closeNotepadModal() {
+  const modal = document.getElementById('notepadModal');
+  if (modal) modal.classList.remove('open');
+}
+
+async function createListFromNotepad() {
+  const nameInput = document.getElementById('notepadListName');
+  const gamesInput = document.getElementById('notepadGamesInput');
+  const createBtn = document.getElementById('confirmNotepadBtn');
+
+  const tabName = (nameInput?.value || '').trim();
+  const rawText = gamesInput?.value || '';
+  const lines = rawText
+    .split('\r').join('')
+    .split('\n')
+    .map(l => l.trim())
+    .filter(l => l.length > 0);
+
+  if (!tabName) {
+    alert('Введите название нового списка!');
+    if (nameInput) nameInput.focus();
+    return;
+  }
+
+  if (lines.length === 0) {
+    alert('Введите хотя бы одно название игры (каждое с новой строки)!');
+    if (gamesInput) gamesInput.focus();
+    return;
+  }
+
+  if (createBtn) createBtn.disabled = true;
+  closeNotepadModal();
+
+  const games = [];
+  for (let i = 0; i < lines.length; i++) {
+    setStatus('Поиск обложки: ' + (i + 1) + ' из ' + lines.length + '...');
+    const item = await fetchGameFromProxy(lines[i], tabName);
+    games.push(item);
+  }
+
+  const newTab = {
+    id: 'tab_' + Date.now(),
+    name: tabName,
+    heroBg: '',
+    games
+  };
+
+  appData.tabs.push(newTab);
+  currentTabId = newTab.id;
+  syncUrlWithCurrentTab();
+
+  const saved = await saveData('Create list "' + tabName + '" via notepad');
+  if (saved) {
+    const topTabNameInput = document.getElementById('tabNameInput');
+    if (topTabNameInput) topTabNameInput.value = '';
+    if (nameInput) nameInput.value = '';
+    if (gamesInput) gamesInput.value = '';
+    render();
+  }
+  if (createBtn) createBtn.disabled = false;
+}
+
+/* Дублирование карточки игры в другой список */
+function openDuplicateModal(tabId, idx) {
+  const sourceTab = appData.tabs.find(t => t.id === tabId);
+  if (!sourceTab || !sourceTab.games[idx]) return;
+
+  const game = sourceTab.games[idx];
+  const modal = document.getElementById('duplicateModal');
+  const gameNameEl = document.getElementById('duplicateGameName');
+  const selectEl = document.getElementById('duplicateTargetSelect');
+  const resetCheck = document.getElementById('duplicateResetCompleted');
+
+  if (!modal || !selectEl) return;
+
+  duplicateContext = { tabId, idx };
+  if (gameNameEl) gameNameEl.textContent = game.name;
+  if (resetCheck) resetCheck.checked = false;
+
+  selectEl.innerHTML = '';
+  let defaultSelected = false;
+
+  appData.tabs.forEach(tab => {
+    const opt = document.createElement('option');
+    opt.value = tab.id;
+    opt.textContent = tab.name + (tab.id === tabId ? ' (текущий список)' : '');
+    if (!defaultSelected && tab.id !== tabId) {
+      opt.selected = true;
+      defaultSelected = true;
+    }
+    selectEl.appendChild(opt);
+  });
+
+  modal.classList.add('open');
+}
+
+function closeDuplicateModal() {
+  const modal = document.getElementById('duplicateModal');
+  if (modal) modal.classList.remove('open');
+  duplicateContext = null;
+}
+
+async function confirmDuplicateGame() {
+  if (!duplicateContext) return;
+
+  const { tabId, idx } = duplicateContext;
+  const sourceTab = appData.tabs.find(t => t.id === tabId);
+  if (!sourceTab || !sourceTab.games[idx]) {
+    closeDuplicateModal();
+    return;
+  }
+
+  const selectEl = document.getElementById('duplicateTargetSelect');
+  const resetCheck = document.getElementById('duplicateResetCompleted');
+  const targetTabId = selectEl ? selectEl.value : null;
+  const targetTab = appData.tabs.find(t => t.id === targetTabId);
+
+  if (!targetTab) {
+    alert('Выберите целевой список!');
+    return;
+  }
+
+  const clonedGame = JSON.parse(JSON.stringify(sourceTab.games[idx]));
+  if (resetCheck && resetCheck.checked) {
+    clonedGame.completed = false;
+  }
+
+  targetTab.games.push(clonedGame);
+  closeDuplicateModal();
+  render();
+
+  const saved = await saveData('Duplicate game "' + clonedGame.name + '" to ' + targetTab.name);
+  if (saved) {
+    setStatus('Скопировано в «' + targetTab.name + '»!');
+    setTimeout(() => setStatus(''), 2500);
+  }
+}
+
 /* Надежное скачивание резервной копии JSON */
 function downloadBackup() {
   try {
@@ -605,7 +773,17 @@ function downloadBackup() {
   }
 }
 
-/* Плавная прокрутка наверх */
+/* Кнопка плавной прокрутки наверх */
+function handleScrollTopVisibility() {
+  const btn = document.getElementById('scrollTopBtn');
+  if (!btn) return;
+  if (window.scrollY > 300) {
+    btn.classList.add('visible');
+  } else {
+    btn.classList.remove('visible');
+  }
+}
+
 function scrollToTop() {
   window.scrollTo({
     top: 0,
@@ -613,15 +791,20 @@ function scrollToTop() {
   });
 }
 
-function handleScrollVisibility() {
-  const scrollBtn = document.getElementById('scrollTopBtn');
-  if (!scrollBtn) return;
-  const scrollY = window.scrollY || document.documentElement.scrollTop || 0;
-  scrollBtn.classList.toggle('visible', scrollY > 300);
-}
-
 /* Единое делегирование кликов по всей странице */
 document.addEventListener('click', (e) => {
+  const duplicateBackdrop = document.getElementById('duplicateModal');
+  if (duplicateBackdrop && e.target === duplicateBackdrop) {
+    closeDuplicateModal();
+    return;
+  }
+
+  const notepadBackdrop = document.getElementById('notepadModal');
+  if (notepadBackdrop && e.target === notepadBackdrop) {
+    closeNotepadModal();
+    return;
+  }
+
   const adminTabBtn = e.target.closest('button[data-admin-tab]');
   if (adminTabBtn) {
     switchAdminTab(adminTabBtn.getAttribute('data-admin-tab'));
@@ -634,16 +817,21 @@ document.addEventListener('click', (e) => {
     if (action === 'backup') downloadBackup();
     else if (action === 'toggle-admin') toggleAdmin();
     else if (action === 'upload-txt') uploadTxt();
+    else if (action === 'open-notepad') openNotepadModal();
+    else if (action === 'close-notepad-modal') closeNotepadModal();
+    else if (action === 'confirm-notepad') createListFromNotepad();
     else if (action === 'add-single') addSingleGame();
     else if (action === 'edit-hero') editHeroBackground();
     else if (action === 'edit-global-hero') editGlobalHeroBackground();
     else if (action === 'clear-hero') clearCurrentHeroBackground();
     else if (action === 'copy-tab-link') copyCurrentTabLink();
-    else if (action === 'scroll-top') scrollToTop();
     else if (action === 'move-tab-left') moveTab(-1);
     else if (action === 'move-tab-right') moveTab(1);
     else if (action === 'rename-tab') renameCurrentTab();
     else if (action === 'delete-tab') deleteCurrentTab();
+    else if (action === 'scroll-top') scrollToTop();
+    else if (action === 'close-duplicate-modal') closeDuplicateModal();
+    else if (action === 'confirm-duplicate') confirmDuplicateGame();
     return;
   }
 
@@ -669,9 +857,16 @@ document.addEventListener('click', (e) => {
     else if (action === 'meta') editMeta(tabId, idx);
     else if (action === 'comment') editComment(tabId, idx);
     else if (action === 'link') editLink(tabId, idx);
-    else if (action === 'duplicate') duplicateGameToTab(tabId, idx);
+    else if (action === 'duplicate') openDuplicateModal(tabId, idx);
     else if (action === 'delete') deleteGame(tabId, idx);
     else if (action === 'toggle') toggleGame(tabId, idx);
+  }
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    closeDuplicateModal();
+    closeNotepadModal();
   }
 });
 
@@ -683,6 +878,7 @@ function bindControlEvents() {
   const sortSelect = document.getElementById('sortSelect');
   const opacityRange = document.getElementById('heroOpacityRange');
   const heightRange = document.getElementById('heroHeightRange');
+  const notepadGamesInput = document.getElementById('notepadGamesInput');
 
   if (backupBtn) {
     backupBtn.addEventListener('click', (e) => {
@@ -696,9 +892,9 @@ function bindControlEvents() {
   if (sortSelect) sortSelect.addEventListener('change', renderGrid);
   if (opacityRange) opacityRange.addEventListener('input', updateHeroSettings);
   if (heightRange) heightRange.addEventListener('input', updateHeroSettings);
+  if (notepadGamesInput) notepadGamesInput.addEventListener('input', updateNotepadCount);
 
-  window.addEventListener('scroll', handleScrollVisibility, { passive: true });
-  handleScrollVisibility();
+  window.addEventListener('scroll', handleScrollTopVisibility, { passive: true });
 }
 
 async function fetchGameFromProxy(gameName, defaultPlatform) {
@@ -882,62 +1078,6 @@ async function editLink(tabId, idx) {
   tab.games[idx].link = link.trim();
   render();
   await saveData('Update link: ' + tab.games[idx].name);
-}
-
-/* Дублирование карточки игры в другой список */
-async function duplicateGameToTab(sourceTabId, idx) {
-  const sourceTab = appData.tabs.find(t => t.id === sourceTabId);
-  if (!sourceTab || !sourceTab.games[idx]) return;
-
-  const targetTabs = appData.tabs.filter(t => t.id !== sourceTabId);
-  if (targetTabs.length === 0) {
-    alert('Нет других списков! Сначала создайте хотя бы ещё один список.');
-    return;
-  }
-
-  const game = sourceTab.games[idx];
-  const listPrompt = targetTabs
-    .map((t, i) => (i + 1) + '. ' + t.name + ' (' + t.games.length + ' игр)')
-    .join('\n');
-
-  const answer = prompt(
-    'Куда дублировать игру «' + game.name + '»?\nВведите номер или название списка:\n\n' + listPrompt
-  );
-  if (answer === null || !answer.trim()) return;
-
-  const trimmed = answer.trim();
-  let chosenTab = null;
-
-  const num = parseInt(trimmed, 10);
-  if (!isNaN(num) && String(num) === trimmed && num >= 1 && num <= targetTabs.length) {
-    chosenTab = targetTabs[num - 1];
-  } else {
-    chosenTab = targetTabs.find(t => t.name.toLowerCase() === trimmed.toLowerCase());
-  }
-
-  if (!chosenTab) {
-    alert('Список не найден. Введите точный номер из предложенного списка (от 1 до ' + targetTabs.length + ') или точное название.');
-    return;
-  }
-
-  const alreadyExists = chosenTab.games.some(
-    g => g.name.trim().toLowerCase() === game.name.trim().toLowerCase()
-  );
-  if (alreadyExists) {
-    if (!confirm('Игра «' + game.name + '» уже есть в списке «' + chosenTab.name + '». Всё равно добавить копию?')) {
-      return;
-    }
-  }
-
-  const gameCopy = JSON.parse(JSON.stringify(game));
-  chosenTab.games.push(gameCopy);
-
-  render();
-  const saved = await saveData('Duplicate game "' + game.name + '" to ' + chosenTab.name);
-  if (saved) {
-    setStatus('Скопировано в «' + chosenTab.name + '»!');
-    setTimeout(() => setStatus(''), 2500);
-  }
 }
 
 async function deleteGame(tabId, idx) {
