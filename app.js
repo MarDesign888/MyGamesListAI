@@ -73,81 +73,62 @@ function base64ToUtf8(b64) {
   return new TextDecoder().decode(bytes);
 }
 
-/* Работа со ссылками на конкретный список (?list=...) */
-function getRequestedTabFromUrl() {
+/* Синхронизация текущего списка с URL (?list=...) */
+function getTabParamFromUrl() {
   try {
     const params = new URLSearchParams(window.location.search);
-    const listParam = params.get('list') || params.get('tab');
-    if (listParam) return listParam.trim();
-    if (window.location.hash && window.location.hash.startsWith('#tab=')) {
-      return decodeURIComponent(window.location.hash.slice(5)).trim();
-    }
+    return params.get('list') || '';
   } catch (e) {
-    console.error(e);
+    return '';
   }
-  return '';
 }
 
 function syncUrlWithCurrentTab() {
   try {
-    if (!currentTabId) return;
     const url = new URL(window.location.href);
-    url.searchParams.set('list', currentTabId);
+    if (currentTabId) {
+      url.searchParams.set('list', currentTabId);
+    } else {
+      url.searchParams.delete('list');
+    }
     window.history.replaceState({}, '', url.toString());
   } catch (e) {
-    console.error(e);
+    console.warn(e);
   }
 }
 
 async function copyCurrentTabLink() {
-  if (!currentTabId) {
-    alert('Сначала выберите список!');
-    return;
-  }
-  const url = new URL(window.location.href);
-  url.searchParams.set('list', currentTabId);
-  const shareUrl = url.toString();
-
-  const btn = document.getElementById('copyTabLinkBtn');
-  const origText = btn ? btn.textContent : '🔗 Ссылка на список';
-
+  if (!currentTabId) return;
   try {
+    const url = new URL(window.location.href);
+    url.searchParams.set('list', currentTabId);
+    const shareUrl = url.toString();
+
     if (navigator.clipboard && navigator.clipboard.writeText) {
       await navigator.clipboard.writeText(shareUrl);
     } else {
-      const tmp = document.createElement('input');
-      tmp.value = shareUrl;
-      document.body.appendChild(tmp);
-      tmp.select();
+      const ta = document.createElement('textarea');
+      ta.value = shareUrl;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
       document.execCommand('copy');
-      document.body.removeChild(tmp);
+      document.body.removeChild(ta);
     }
+
+    const btn = document.getElementById('copyTabLinkBtn');
     if (btn) {
-      btn.textContent = '✓ Ссылка скопирована!';
-      setTimeout(() => {
-        btn.textContent = origText;
-      }, 2200);
+      btn.textContent = '✓';
+      clearTimeout(window._copyLinkTimer);
+      window._copyLinkTimer = setTimeout(() => {
+        btn.textContent = '🔗';
+      }, 1500);
     }
-    setStatus('Ссылка на список скопирована!');
-    setTimeout(() => setStatus(''), 2500);
   } catch (err) {
-    prompt('Скопируйте ссылку на этот список:', shareUrl);
+    console.error(err);
+    alert('Не удалось скопировать ссылку: ' + err.message);
   }
-}
-
-/* Кнопка плавной прокрутки наверх */
-function handleScrollButtonVisibility() {
-  const btn = document.getElementById('scrollTopBtn');
-  if (!btn) return;
-  if (window.scrollY > 300) {
-    btn.classList.add('visible');
-  } else {
-    btn.classList.remove('visible');
-  }
-}
-
-function scrollToTopSmooth() {
-  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 async function loadData() {
@@ -165,22 +146,19 @@ async function loadData() {
     appData.heroOpacity = typeof parsed.heroOpacity === 'number' ? parsed.heroOpacity : 0.42;
     appData.heroHeight = typeof parsed.heroHeight === 'number' ? parsed.heroHeight : 480;
 
-    const requested = getRequestedTabFromUrl();
-    if (requested && appData.tabs.length > 0) {
-      const foundById = appData.tabs.find(t => t.id === requested);
-      const foundByName = appData.tabs.find(t => t.name.toLowerCase() === requested.toLowerCase());
-      if (foundById) {
-        currentTabId = foundById.id;
-      } else if (foundByName) {
-        currentTabId = foundByName.id;
+    const urlTabParam = getTabParamFromUrl();
+    if (urlTabParam) {
+      const found = appData.tabs.find(
+        t => t.id === urlTabParam || t.name.toLowerCase() === urlTabParam.toLowerCase()
+      );
+      if (found) {
+        currentTabId = found.id;
       }
     }
 
     if (appData.tabs.length > 0 && !appData.tabs.some(t => t.id === currentTabId)) {
       currentTabId = appData.tabs[0].id;
     }
-
-    syncUrlWithCurrentTab();
     render();
   } catch (err) {
     console.error(err);
@@ -422,11 +400,14 @@ function render() {
   const adminPanel = document.getElementById('adminPanel');
   const loginBtn = document.getElementById('loginBtn');
   const tabAdminControls = document.getElementById('tabAdminControls');
+  const copyLinkBtn = document.getElementById('copyTabLinkBtn');
 
   if (adminPanel) adminPanel.classList.toggle('visible', admin);
   if (loginBtn) loginBtn.textContent = admin ? 'Выйти' : 'Вход для автора';
   if (tabAdminControls) tabAdminControls.style.display = (admin && appData.tabs.length > 0) ? 'flex' : 'none';
+  if (copyLinkBtn) copyLinkBtn.style.display = appData.tabs.length > 0 ? 'inline-flex' : 'none';
 
+  syncUrlWithCurrentTab();
   renderAdminPanelState();
   renderNav();
   renderStats();
@@ -448,7 +429,6 @@ function renderTabs() {
     btn.textContent = tab.name + ' (' + done + '/' + tab.games.length + ')';
     btn.addEventListener('click', () => {
       currentTabId = tab.id;
-      syncUrlWithCurrentTab();
       render();
     });
     container.appendChild(btn);
@@ -626,6 +606,18 @@ function downloadBackup() {
   }
 }
 
+/* Плавная прокрутка наверх страницы */
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function updateScrollTopButton() {
+  const btn = document.getElementById('scrollTopBtn');
+  if (!btn) return;
+  const scrollY = window.scrollY || document.documentElement.scrollTop || 0;
+  btn.classList.toggle('visible', scrollY > 300);
+}
+
 /* Единое делегирование кликов по всей странице */
 document.addEventListener('click', (e) => {
   const adminTabBtn = e.target.closest('button[data-admin-tab]');
@@ -645,11 +637,11 @@ document.addEventListener('click', (e) => {
     else if (action === 'edit-global-hero') editGlobalHeroBackground();
     else if (action === 'clear-hero') clearCurrentHeroBackground();
     else if (action === 'copy-tab-link') copyCurrentTabLink();
-    else if (action === 'scroll-top') scrollToTopSmooth();
     else if (action === 'move-tab-left') moveTab(-1);
     else if (action === 'move-tab-right') moveTab(1);
     else if (action === 'rename-tab') renameCurrentTab();
     else if (action === 'delete-tab') deleteCurrentTab();
+    else if (action === 'scroll-top') scrollToTop();
     return;
   }
 
@@ -697,9 +689,13 @@ function bindControlEvents() {
     });
   }
   if (scrollTopBtn) {
-    scrollTopBtn.addEventListener('click', scrollToTopSmooth);
+    scrollTopBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      scrollToTop();
+    });
   }
-  window.addEventListener('scroll', handleScrollButtonVisibility, { passive: true });
+  window.addEventListener('scroll', updateScrollTopButton, { passive: true });
+  updateScrollTopButton();
 
   if (searchInput) searchInput.addEventListener('input', renderGrid);
   if (globalSearchCheck) globalSearchCheck.addEventListener('change', renderGrid);
@@ -777,7 +773,6 @@ async function uploadTxt() {
 
   appData.tabs.push(newTab);
   currentTabId = newTab.id;
-  syncUrlWithCurrentTab();
 
   const saved = await saveData('Add list ' + tabName);
   if (saved) {
@@ -933,7 +928,6 @@ async function deleteCurrentTab() {
 
   appData.tabs.splice(idx, 1);
   currentTabId = appData.tabs.length > 0 ? appData.tabs[0].id : null;
-  syncUrlWithCurrentTab();
   render();
   await saveData('Delete list ' + tabName);
 }
