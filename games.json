@@ -3517,7 +3517,8 @@
           "year": "2000",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://i.ytimg.com/vi/FD0l842P-pU/maxresdefault.jpg"
         },
         {
           "name": "Greak: Memories of Azur",
