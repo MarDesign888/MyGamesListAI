@@ -201,56 +201,95 @@
       border-color: #c93b3b;
     }
 
-    /* Панель общего прогресса */
-    .stats-bar {
-      background: rgba(23, 26, 33, 0.78);
-      backdrop-filter: blur(6px);
-      border: 1px solid var(--steam-border);
-      border-radius: 6px;
-      padding: 12px 18px;
-      margin-bottom: 18px;
-    }
-
-    .stats-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 14px;
-      margin-bottom: 8px;
-      color: #ffffff;
-    }
-
-    .progress-track {
-      width: 100%;
-      height: 8px;
-      background: #0e141b;
-      border-radius: 4px;
-      overflow: hidden;
-      border: 1px solid rgba(102, 192, 244, 0.2);
-    }
-
-    .progress-fill {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(90deg, var(--steam-green) 0%, var(--steam-green-bright) 100%);
-      transition: width 0.35s ease;
-    }
-
-    /* Панель администратора */
+    /* Панель администратора (настройки с табами и сворачиванием) */
     .admin-panel {
       display: none;
       flex-direction: column;
-      gap: 12px;
+      gap: 14px;
       background: rgba(22, 32, 45, 0.92);
       backdrop-filter: blur(8px);
       border: 1px solid var(--steam-accent);
       border-radius: 6px;
-      padding: 16px 18px;
+      padding: 14px 18px;
       margin-bottom: 20px;
       box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
     }
 
     .admin-panel.visible { display: flex; }
+
+    .admin-panel.collapsed {
+      gap: 0;
+      padding-bottom: 14px;
+    }
+
+    .admin-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(42, 71, 94, 0.8);
+      padding-bottom: 10px;
+    }
+
+    .admin-panel.collapsed .admin-header {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .admin-tabs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .admin-tab-btn {
+      background: rgba(14, 20, 27, 0.65);
+      color: var(--steam-text);
+      border: 1px solid var(--steam-border);
+      padding: 6px 14px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .admin-tab-btn:hover {
+      background: rgba(102, 192, 244, 0.2);
+      color: #ffffff;
+    }
+
+    .admin-tab-btn.active {
+      background: var(--steam-accent);
+      color: #171a21;
+      border-color: var(--steam-accent);
+    }
+
+    .admin-header-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .admin-body {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .admin-panel.collapsed .admin-body {
+      display: none;
+    }
+
+    .admin-tab-pane {
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .admin-tab-pane.active {
+      display: flex;
+    }
 
     .admin-row {
       display: flex;
@@ -292,11 +331,12 @@
       gap: 16px;
       flex-wrap: wrap;
       background: rgba(14, 20, 27, 0.65);
-      padding: 8px 14px;
+      padding: 10px 14px;
       border-radius: 4px;
       border: 1px solid rgba(42, 71, 94, 0.7);
       font-size: 12px;
       color: var(--steam-text);
+      width: 100%;
     }
 
     .hero-control-group {
@@ -590,7 +630,6 @@
   </style>
 </head>
 <body>
-  <!-- Широкий фоновый Hero-баннер с плавным переходом -->
   <div class="hero-bg-wrap" id="heroBgWrap">
     <img id="heroBgImg" class="hero-bg-img" src="" alt="" style="display: none;">
     <div class="hero-bg-gradient"></div>
@@ -600,56 +639,58 @@
     <div class="header">
       <h1>🎮 Трекер прохождения игр</h1>
 
-      <!-- Навигационное меню по центру шапки -->
       <nav class="top-nav" id="topNav"></nav>
 
       <div class="header-actions">
-        <button type="button" id="changeHeroBtn" onclick="editHeroBackground()" style="display: none;" title="Задать Hero-фон для текущей вкладки или общий">🖼️ Сменить фон</button>
-        <button type="button" onclick="downloadBackup()">📥 Скачать бэкап (JSON)</button>
-        <button type="button" id="loginBtn" onclick="toggleAdmin()">Вход для автора</button>
-      </div>
-    </div>
-
-    <div class="stats-bar">
-      <div class="stats-top">
-        <span id="globalStatsText">Общий прогресс: 0 из 0 игр</span>
-        <span id="globalStatsPercent">0%</span>
-      </div>
-      <div class="progress-track">
-        <div class="progress-fill" id="globalProgressFill"></div>
+        <button type="button" id="downloadBackupBtn">📥 Скачать бэкап (JSON)</button>
+        <button type="button" id="loginBtn">Вход для автора</button>
       </div>
     </div>
 
     <div class="admin-panel" id="adminPanel">
-      <div class="admin-row">
-        <span class="admin-row-label">Новый список:</span>
-        <input type="text" id="tabNameInput" placeholder="Название списка (например, Sega, PlayStation, PC)">
-        <input type="file" id="txtFileInput" accept=".txt">
-        <button type="button" class="primary-btn" id="uploadBtn" onclick="uploadTxt()">Загрузить из TXT</button>
-        <a href="https://www.steamgriddb.com/" target="_blank" rel="noopener noreferrer" class="btn">🖼️ Открыть SteamGridDB</a>
-        <span class="status-text" id="statusMsg"></span>
+      <div class="admin-header">
+        <div class="admin-tabs">
+          <button type="button" class="admin-tab-btn active" data-admin-tab="lists">📋 Настройки списков</button>
+          <button type="button" class="admin-tab-btn" data-admin-tab="bg">🖼️ Настройки фона</button>
+        </div>
+        <div class="admin-header-right">
+          <span class="status-text" id="statusMsg"></span>
+          <button type="button" id="toggleAdminCollapseBtn">▲ Свернуть</button>
+        </div>
       </div>
 
-      <div class="admin-row">
-        <span class="admin-row-label">В текущий список:</span>
-        <input type="text" id="singleGameName" placeholder="Название игры" style="width: 260px;">
-        <input type="text" id="singleGamePlatform" placeholder="Платформа (необязательно)" style="width: 190px;">
-        <button type="button" class="primary-btn" id="addSingleBtn" onclick="addSingleGame()">+ Добавить игру</button>
-      </div>
+      <div class="admin-body" id="adminBody">
+        <div class="admin-tab-pane active" id="adminTabLists">
+          <div class="admin-row">
+            <span class="admin-row-label">Новый список:</span>
+            <input type="text" id="tabNameInput" placeholder="Название списка (например, Sega, PlayStation, PC)">
+            <input type="file" id="txtFileInput" accept=".txt">
+            <button type="button" class="primary-btn" id="uploadBtn">Загрузить из TXT</button>
+            <a href="https://www.steamgriddb.com/" target="_blank" rel="noopener noreferrer" class="btn">🖼️ Открыть SteamGridDB</a>
+          </div>
 
-      <div class="admin-row">
-        <span class="admin-row-label">Настройка Hero-фона:</span>
-        <div class="hero-controls">
-          <div class="hero-control-group">
-            <label for="heroOpacityRange">Яркость фона: <strong id="heroOpacityVal">42%</strong></label>
-            <input type="range" id="heroOpacityRange" min="10" max="85" value="42" oninput="updateHeroSettings()">
+          <div class="admin-row">
+            <span class="admin-row-label">В текущий список:</span>
+            <input type="text" id="singleGameName" placeholder="Название игры" style="width: 260px;">
+            <input type="text" id="singleGamePlatform" placeholder="Платформа (необязательно)" style="width: 190px;">
+            <button type="button" class="primary-btn" id="addSingleBtn">+ Добавить игру</button>
           </div>
-          <div class="hero-control-group">
-            <label for="heroHeightRange">Высота: <strong id="heroHeightVal">480px</strong></label>
-            <input type="range" id="heroHeightRange" min="260" max="800" step="20" value="480" oninput="updateHeroSettings()">
+        </div>
+
+        <div class="admin-tab-pane" id="adminTabBg">
+          <div class="hero-controls">
+            <button type="button" class="primary-btn" id="changeHeroBtn" title="Задать Hero-фон для текущей вкладки или общий">🖼️ Сменить фон</button>
+            <button type="button" id="globalHeroBtn" title="Общий фон по умолчанию для вкладок без своего фона">🌐 Общий фон</button>
+            <button type="button" class="danger-btn" id="clearHeroBtn" title="Удалить фон текущей вкладки">✖ Сбросить фон вкладки</button>
+            <div class="hero-control-group">
+              <label for="heroOpacityRange">Яркость фона: <strong id="heroOpacityVal">42%</strong></label>
+              <input type="range" id="heroOpacityRange" min="10" max="85" value="42">
+            </div>
+            <div class="hero-control-group">
+              <label for="heroHeightRange">Высота: <strong id="heroHeightVal">480px</strong></label>
+              <input type="range" id="heroHeightRange" min="260" max="800" step="20" value="480">
+            </div>
           </div>
-          <button type="button" onclick="editGlobalHeroBackground()" title="Общий фон по умолчанию для вкладок без своего фона">🌐 Общий фон</button>
-          <button type="button" class="danger-btn" onclick="clearCurrentHeroBackground()" title="Удалить фон текущей вкладки">✖ Сбросить фон вкладки</button>
         </div>
       </div>
     </div>
@@ -658,16 +699,16 @@
 
     <div class="toolbar">
       <div class="toolbar-left">
-        <input type="text" id="searchInput" placeholder="🔍 Поиск по названию, заметке, платформе..." oninput="renderGrid()" style="width: 290px;">
+        <input type="text" id="searchInput" placeholder="🔍 Поиск по названию, заметке, платформе..." style="width: 290px;">
         <label class="checkbox-label">
-          <input type="checkbox" id="globalSearchCheck" onchange="renderGrid()"> По всем спискам
+          <input type="checkbox" id="globalSearchCheck"> По всем спискам
         </label>
-        <select id="filterSelect" onchange="renderGrid()">
+        <select id="filterSelect">
           <option value="all">Все игры</option>
           <option value="uncompleted">Непройденные</option>
           <option value="completed">Пройденные</option>
         </select>
-        <select id="sortSelect" onchange="renderGrid()">
+        <select id="sortSelect">
           <option value="default">По порядку</option>
           <option value="name-asc">Название (А → Я)</option>
           <option value="name-desc">Название (Я → А)</option>
@@ -677,10 +718,10 @@
       </div>
 
       <div class="toolbar-right" id="tabAdminControls" style="display: none;">
-        <button type="button" onclick="moveTab(-1)">◀ Влево</button>
-        <button type="button" onclick="moveTab(1)">Вправо ▶</button>
-        <button type="button" onclick="renameCurrentTab()">✏️ Переименовать список</button>
-        <button type="button" class="danger-btn" onclick="deleteCurrentTab()">🗑️ Удалить список</button>
+        <button type="button" id="moveTabLeftBtn">◀ Влево</button>
+        <button type="button" id="moveTabRightBtn">Вправо ▶</button>
+        <button type="button" id="renameTabBtn">✏️ Переименовать список</button>
+        <button type="button" class="danger-btn" id="deleteTabBtn">🗑️ Удалить список</button>
       </div>
     </div>
 
