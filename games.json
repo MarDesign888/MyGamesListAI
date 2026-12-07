@@ -3944,6 +3944,16 @@
           "platform": "Семейная группа",
           "comment": "",
           "completed": false
+        },
+        {
+          "name": "Battletoads",
+          "cover": "https://howlongtobeat.com/games/Battletoads_Coverart.png?width=250",
+          "year": "1991",
+          "platform": "Nes",
+          "comment": "",
+          "completed": false,
+          "gameplay": "https://nextgame.net/upload/dev2fun.imagecompress/webp/iblock/546/maxresdefault.webp",
+          "link": "https://mingame.ru/game/battletoads-ru"
         }
       ],
       "name": "Семейная группа",
