@@ -3629,7 +3629,8 @@
           "year": "2026",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://live.staticflickr.com/65535/55092983040_efc32e0879_o.jpg"
         },
         {
           "name": "Alien: Isolation 2",
