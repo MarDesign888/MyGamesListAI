@@ -2614,7 +2614,8 @@
           "year": "",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420570/ss_4e1b1299a125c9ea04bdf45ac834c3722f175641.1920x1080.jpg?t=1765885018"
         },
         {
           "name": "Unbound: Worlds Apart",
