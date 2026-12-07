@@ -35,6 +35,8 @@ function toggleAdmin() {
     const token = prompt('Введите ваш GitHub Personal Access Token (с правами repo / Contents: Read and write):');
     if (token && token.trim()) {
       localStorage.setItem('gh_pat_token', token.trim());
+      isAdminCollapsed = false;
+      activeAdminTab = 'lists';
       render();
     }
   }
@@ -140,9 +142,12 @@ async function saveData(commitMessage) {
   }
 }
 
-/* Управление табами и сворачиванием настроек */
+/* Управление табами и сворачиванием панели настроек */
 function switchAdminTab(tabName) {
-  activeAdminTab = tabName || 'lists';
+  activeAdminTab = tabName === 'bg' ? 'bg' : 'lists';
+  if (isAdminCollapsed) {
+    isAdminCollapsed = false;
+  }
   renderAdminPanelState();
 }
 
@@ -154,9 +159,9 @@ function toggleAdminCollapse() {
 function renderAdminPanelState() {
   const adminPanel = document.getElementById('adminPanel');
   const collapseBtn = document.getElementById('toggleAdminCollapseBtn');
-  const tabBtns = document.querySelectorAll('[data-admin-tab]');
   const listsPane = document.getElementById('adminTabLists');
   const bgPane = document.getElementById('adminTabBg');
+  const tabBtns = document.querySelectorAll('.admin-tab-btn');
 
   if (adminPanel) {
     adminPanel.classList.toggle('collapsed', isAdminCollapsed);
@@ -164,14 +169,15 @@ function renderAdminPanelState() {
   if (collapseBtn) {
     collapseBtn.textContent = isAdminCollapsed ? '▼ Развернуть' : '▲ Свернуть';
   }
-
+  if (listsPane) {
+    listsPane.classList.toggle('active', activeAdminTab === 'lists');
+  }
+  if (bgPane) {
+    bgPane.classList.toggle('active', activeAdminTab === 'bg');
+  }
   tabBtns.forEach(btn => {
-    const isActive = btn.getAttribute('data-admin-tab') === activeAdminTab;
-    btn.classList.toggle('active', isActive);
+    btn.classList.toggle('active', btn.getAttribute('data-admin-tab') === activeAdminTab);
   });
-
-  if (listsPane) listsPane.classList.toggle('active', activeAdminTab === 'lists');
-  if (bgPane) bgPane.classList.toggle('active', activeAdminTab === 'bg');
 }
 
 /* Управление фоновым Hero-изображением */
@@ -275,14 +281,14 @@ function renderNav() {
     html += '<span class="nav-item">' +
       '<a href="' + escapeHtml(link.url) + '" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">' + escapeHtml(link.title) + '</a>';
     if (isAdmin()) {
-      html += '<button type="button" class="nav-mini-btn" data-action="edit-nav" data-idx="' + idx + '" title="Редактировать">✏️</button>' +
-              '<button type="button" class="nav-mini-btn" data-action="delete-nav" data-idx="' + idx + '" title="Удалить">✕</button>';
+      html += '<button type="button" class="nav-mini-btn" data-nav-action="edit" data-idx="' + idx + '" title="Редактировать">✏️</button>' +
+              '<button type="button" class="nav-mini-btn" data-nav-action="delete" data-idx="' + idx + '" title="Удалить">✕</button>';
     }
     html += '</span>';
   });
 
   if (isAdmin()) {
-    html += '<button type="button" class="nav-item" data-action="add-nav">+ Добавить ссылку</button>';
+    html += '<button type="button" class="nav-item" data-nav-action="add">+ Добавить ссылку</button>';
   }
 
   navEl.innerHTML = html;
@@ -455,19 +461,19 @@ function renderGrid() {
     if (isAdmin()) {
       adminButtons =
         '<div class="actions">' +
-          '<button type="button" class="icon-btn" data-action="name" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Редактировать название">✏️</button>' +
-          '<button type="button" class="icon-btn" data-action="cover" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Заменить обложку">🖼️</button>' +
-          '<button type="button" class="icon-btn" data-action="gameplay" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Скриншот геймплея">🎮</button>' +
-          '<button type="button" class="icon-btn" data-action="meta" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Платформа и год">📅</button>' +
-          '<button type="button" class="icon-btn" data-action="comment" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Заметка">💬</button>' +
-          '<button type="button" class="icon-btn" data-action="link" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Ссылка">🔗</button>' +
-          '<button type="button" class="icon-btn danger-btn" data-action="delete" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Удалить игру">🗑️</button>' +
-          '<button type="button" class="icon-btn check-btn" data-action="toggle" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Отметить пройденной">✓</button>' +
+          '<button type="button" class="icon-btn" data-card-action="name" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Редактировать название">✏️</button>' +
+          '<button type="button" class="icon-btn" data-card-action="cover" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Заменить обложку">🖼️</button>' +
+          '<button type="button" class="icon-btn" data-card-action="gameplay" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Скриншот геймплея">🎮</button>' +
+          '<button type="button" class="icon-btn" data-card-action="meta" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Платформа и год">📅</button>' +
+          '<button type="button" class="icon-btn" data-card-action="comment" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Заметка">💬</button>' +
+          '<button type="button" class="icon-btn" data-card-action="link" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Ссылка">🔗</button>' +
+          '<button type="button" class="icon-btn danger-btn" data-card-action="delete" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Удалить игру">🗑️</button>' +
+          '<button type="button" class="icon-btn check-btn" data-card-action="toggle" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Отметить пройденной">✓</button>' +
         '</div>';
     }
 
-    const coverContentHtml = hasGameplay
-      ? '<div class="cover-flip-inner">' +
+    const mediaInnerHtml = hasGameplay
+      ? '<div class="cover-inner">' +
           '<div class="cover-front">' +
             '<img src="' + escapeHtml(game.cover) + '" alt="' + escapeHtml(game.name) + '" loading="lazy">' +
           '</div>' +
@@ -479,7 +485,7 @@ function renderGrid() {
 
     card.innerHTML =
       '<div class="cover-wrap' + (hasGameplay ? ' has-gameplay' : '') + '">' +
-        coverContentHtml +
+        mediaInnerHtml +
         (game.completed ? '<div class="completed-badge">✓ ПРОЙДЕНО</div>' : '') +
         commentOverlay +
       '</div>' +
@@ -524,44 +530,57 @@ function renderGrid() {
   });
 }
 
-/* Единое делегирование кликов */
+/* Единое делегирование кликов по всей странице */
 document.addEventListener('click', (e) => {
-  const adminTabBtn = e.target.closest('[data-admin-tab]');
+  const adminTabBtn = e.target.closest('button[data-admin-tab]');
   if (adminTabBtn) {
     switchAdminTab(adminTabBtn.getAttribute('data-admin-tab'));
     return;
   }
 
-  const btn = e.target.closest('[data-action]');
-  if (!btn) return;
+  const actionBtn = e.target.closest('button[data-action]');
+  if (actionBtn) {
+    const action = actionBtn.getAttribute('data-action');
+    if (action === 'backup') downloadBackup();
+    else if (action === 'toggle-admin') toggleAdmin();
+    else if (action === 'toggle-collapse') toggleAdminCollapse();
+    else if (action === 'upload-txt') uploadTxt();
+    else if (action === 'add-single') addSingleGame();
+    else if (action === 'edit-hero') editHeroBackground();
+    else if (action === 'edit-global-hero') editGlobalHeroBackground();
+    else if (action === 'clear-hero') clearCurrentHeroBackground();
+    else if (action === 'move-tab-left') moveTab(-1);
+    else if (action === 'move-tab-right') moveTab(1);
+    else if (action === 'rename-tab') renameCurrentTab();
+    else if (action === 'delete-tab') deleteCurrentTab();
+    return;
+  }
 
-  const action = btn.getAttribute('data-action');
-  const tabId = btn.getAttribute('data-tab');
-  const idx = parseInt(btn.getAttribute('data-idx'), 10);
+  const navBtn = e.target.closest('button[data-nav-action]');
+  if (navBtn) {
+    const navAction = navBtn.getAttribute('data-nav-action');
+    const idx = parseInt(navBtn.getAttribute('data-idx'), 10);
+    if (navAction === 'add') addNavLink();
+    else if (navAction === 'edit') editNavLink(idx);
+    else if (navAction === 'delete') deleteNavLink(idx);
+    return;
+  }
 
-  if (action === 'download-backup') downloadBackup();
-  else if (action === 'toggle-admin') toggleAdmin();
-  else if (action === 'toggle-admin-collapse') toggleAdminCollapse();
-  else if (action === 'upload-txt') uploadTxt();
-  else if (action === 'add-single-game') addSingleGame();
-  else if (action === 'edit-hero-bg') editHeroBackground();
-  else if (action === 'edit-global-hero-bg') editGlobalHeroBackground();
-  else if (action === 'clear-hero-bg') clearCurrentHeroBackground();
-  else if (action === 'move-tab-left') moveTab(-1);
-  else if (action === 'move-tab-right') moveTab(1);
-  else if (action === 'rename-tab') renameCurrentTab();
-  else if (action === 'delete-tab') deleteCurrentTab();
-  else if (action === 'add-nav') addNavLink();
-  else if (action === 'edit-nav') editNavLink(idx);
-  else if (action === 'delete-nav') deleteNavLink(idx);
-  else if (action === 'name') editGameName(tabId, idx);
-  else if (action === 'cover') editCover(tabId, idx);
-  else if (action === 'gameplay') editGameplay(tabId, idx);
-  else if (action === 'meta') editMeta(tabId, idx);
-  else if (action === 'comment') editComment(tabId, idx);
-  else if (action === 'link') editLink(tabId, idx);
-  else if (action === 'delete') deleteGame(tabId, idx);
-  else if (action === 'toggle') toggleGame(tabId, idx);
+  const cardBtn = e.target.closest('button[data-card-action]');
+  if (cardBtn) {
+    const action = cardBtn.getAttribute('data-card-action');
+    const tabId = cardBtn.getAttribute('data-tab');
+    const idx = parseInt(cardBtn.getAttribute('data-idx'), 10);
+
+    if (action === 'name') editGameName(tabId, idx);
+    else if (action === 'cover') editCover(tabId, idx);
+    else if (action === 'gameplay') editGameplay(tabId, idx);
+    else if (action === 'meta') editMeta(tabId, idx);
+    else if (action === 'comment') editComment(tabId, idx);
+    else if (action === 'link') editLink(tabId, idx);
+    else if (action === 'delete') deleteGame(tabId, idx);
+    else if (action === 'toggle') toggleGame(tabId, idx);
+  }
 });
 
 function bindControlEvents() {
@@ -569,15 +588,15 @@ function bindControlEvents() {
   const globalSearchCheck = document.getElementById('globalSearchCheck');
   const filterSelect = document.getElementById('filterSelect');
   const sortSelect = document.getElementById('sortSelect');
-  const heroOpacityRange = document.getElementById('heroOpacityRange');
-  const heroHeightRange = document.getElementById('heroHeightRange');
+  const opacityRange = document.getElementById('heroOpacityRange');
+  const heightRange = document.getElementById('heroHeightRange');
 
   if (searchInput) searchInput.addEventListener('input', renderGrid);
   if (globalSearchCheck) globalSearchCheck.addEventListener('change', renderGrid);
   if (filterSelect) filterSelect.addEventListener('change', renderGrid);
   if (sortSelect) sortSelect.addEventListener('change', renderGrid);
-  if (heroOpacityRange) heroOpacityRange.addEventListener('input', updateHeroSettings);
-  if (heroHeightRange) heroHeightRange.addEventListener('input', updateHeroSettings);
+  if (opacityRange) opacityRange.addEventListener('input', updateHeroSettings);
+  if (heightRange) heightRange.addEventListener('input', updateHeroSettings);
 }
 
 async function fetchGameFromProxy(gameName, defaultPlatform) {
