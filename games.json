@@ -196,7 +196,8 @@
           "year": "1987",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "link": "https://mingame.ru/game/metal-gear-ru"
         },
         {
           "name": "Batman Returns NES",
