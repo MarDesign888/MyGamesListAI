@@ -3526,7 +3526,8 @@
           "year": "2021",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://i.ytimg.com/vi/mVvG6sVMq7A/maxresdefault.jpg"
         },
         {
           "name": "Minecraft Dungeons",
