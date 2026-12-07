@@ -3645,7 +3645,8 @@
           "year": "",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203170/7bbc15c1299ae7367463ff6b8ac9bd8693bb4a5a/ss_7bbc15c1299ae7367463ff6b8ac9bd8693bb4a5a.1920x1080.jpg?t=1754915105"
         },
         {
           "name": "Machinarium 2",
