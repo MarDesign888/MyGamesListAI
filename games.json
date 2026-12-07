@@ -70,7 +70,8 @@
           "year": "1991",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "link": "https://mingame.ru/game/tom-jerry-ru"
         },
         {
           "name": "RoboCop 3",
