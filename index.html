@@ -35,7 +35,6 @@
       overflow-x: hidden;
     }
 
-    /* Фоновый Hero-баннер с плавным переходом в цвет фона Steam */
     .hero-bg-wrap {
       position: fixed;
       top: 0;
@@ -74,15 +73,13 @@
       padding: 20px 24px 48px;
     }
 
-    /* Верхняя шапка без подложки-квадрата */
+    /* Верхняя шапка без подложки, обводки и заливки */
     .header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 16px;
       flex-wrap: wrap;
-      background: transparent;
-      border: none;
       padding: 6px 0;
       margin-bottom: 18px;
     }
@@ -94,10 +91,9 @@
       color: #ffffff;
       letter-spacing: 0.3px;
       white-space: nowrap;
-      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
     }
 
-    /* Навигационное меню в центре шапки */
     .top-nav {
       display: flex;
       align-items: center;
@@ -234,7 +230,7 @@
       transition: width 0.35s ease;
     }
 
-    /* Панель администратора (настройки с табами и сворачиванием) */
+    /* Панель администратора (табы и сворачивание) */
     .admin-panel {
       display: none;
       flex-direction: column;
@@ -252,7 +248,6 @@
 
     .admin-panel.collapsed {
       gap: 0;
-      padding-bottom: 14px;
     }
 
     .admin-header {
@@ -261,7 +256,7 @@
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
-      border-bottom: 1px solid rgba(42, 71, 94, 0.8);
+      border-bottom: 1px solid rgba(42, 71, 94, 0.85);
       padding-bottom: 10px;
     }
 
@@ -357,11 +352,10 @@
       max-width: 100%;
     }
 
-    /* Слайдеры настройки Hero-фона */
     .hero-controls {
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
       background: rgba(14, 20, 27, 0.65);
       padding: 10px 14px;
@@ -383,7 +377,6 @@
       cursor: pointer;
     }
 
-    /* Вкладки списков */
     .tabs {
       display: flex;
       gap: 6px;
@@ -416,7 +409,6 @@
       font-weight: 700;
     }
 
-    /* Панель поиска, фильтров и управления списком */
     .toolbar {
       display: flex;
       justify-content: space-between;
@@ -447,7 +439,6 @@
       user-select: none;
     }
 
-    /* Сетка карточек: ровно 6 штук в ряд на широких экранах */
     .grid {
       display: grid;
       grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -464,7 +455,6 @@
       .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
-    /* Карточка игры в стиле Steam */
     .card {
       background: linear-gradient(180deg, #16202d 0%, #1b2838 100%);
       border: 1px solid var(--steam-border);
@@ -502,7 +492,6 @@
       transition: filter 0.25s ease, transform 0.25s ease;
     }
 
-    /* Затемнение пройденных игр + яркость при наведении */
     .card.completed .cover-wrap img {
       filter: brightness(0.32) saturate(0.75);
     }
@@ -527,7 +516,6 @@
       pointer-events: none;
     }
 
-    /* Всплывающий комментарий при наведении на обложку */
     .comment-overlay {
       position: absolute;
       inset: 0;
@@ -611,7 +599,6 @@
       color: #ffffff;
     }
 
-    /* Панель кнопок редактирования внизу карточки */
     .actions {
       display: flex;
       flex-wrap: wrap;
@@ -675,8 +662,8 @@
       <nav class="top-nav" id="topNav"></nav>
 
       <div class="header-actions">
-        <button type="button" id="backupBtn">📥 Скачать бэкап (JSON)</button>
-        <button type="button" id="loginBtn">Вход для автора</button>
+        <button type="button" data-action="download-backup">📥 Скачать бэкап (JSON)</button>
+        <button type="button" id="loginBtn" data-action="toggle-admin">Вход для автора</button>
       </div>
     </div>
 
@@ -693,12 +680,12 @@
     <div class="admin-panel" id="adminPanel">
       <div class="admin-header">
         <div class="admin-tabs">
-          <button type="button" class="admin-tab-btn active" data-admin-tab="lists">📋 Настройки списков</button>
-          <button type="button" class="admin-tab-btn" data-admin-tab="bg">🖼️ Настройка фона</button>
+          <button type="button" class="admin-tab-btn active" data-action="switch-admin-tab" data-admin-tab="lists">📋 Настройки списков</button>
+          <button type="button" class="admin-tab-btn" data-action="switch-admin-tab" data-admin-tab="bg">🖼️ Настройка фона</button>
         </div>
         <div class="admin-header-right">
           <span class="status-text" id="statusMsg"></span>
-          <button type="button" id="toggleAdminCollapseBtn">▲ Свернуть</button>
+          <button type="button" id="toggleAdminCollapseBtn" data-action="toggle-admin-collapse">▲ Свернуть</button>
         </div>
       </div>
 
@@ -708,7 +695,7 @@
             <span class="admin-row-label">Новый список:</span>
             <input type="text" id="tabNameInput" placeholder="Название списка (например, Sega, PlayStation, PC)">
             <input type="file" id="txtFileInput" accept=".txt">
-            <button type="button" class="primary-btn" id="uploadBtn">Загрузить из TXT</button>
+            <button type="button" class="primary-btn" id="uploadBtn" data-action="upload-txt">Загрузить из TXT</button>
             <a href="https://www.steamgriddb.com/" target="_blank" rel="noopener noreferrer" class="btn">🖼️ Открыть SteamGridDB</a>
           </div>
 
@@ -716,15 +703,15 @@
             <span class="admin-row-label">В текущий список:</span>
             <input type="text" id="singleGameName" placeholder="Название игры" style="width: 260px;">
             <input type="text" id="singleGamePlatform" placeholder="Платформа (необязательно)" style="width: 190px;">
-            <button type="button" class="primary-btn" id="addSingleBtn">+ Добавить игру</button>
+            <button type="button" class="primary-btn" id="addSingleBtn" data-action="add-single-game">+ Добавить игру</button>
           </div>
         </div>
 
         <div class="admin-tab-pane" id="adminTabBg">
           <div class="hero-controls">
-            <button type="button" class="primary-btn" id="changeHeroBtn" title="Задать Hero-фон для текущей вкладки или общий">🖼️ Сменить фон</button>
-            <button type="button" id="globalHeroBtn" title="Общий фон по умолчанию для вкладок без своего фона">🌐 Общий фон</button>
-            <button type="button" class="danger-btn" id="clearHeroBtn" title="Удалить фон текущей вкладки">✖ Сбросить фон вкладки</button>
+            <button type="button" class="primary-btn" data-action="edit-tab-hero" title="Задать Hero-фон для текущей вкладки или общий">🖼️ Сменить фон</button>
+            <button type="button" data-action="edit-global-hero" title="Общий фон по умолчанию для вкладок без своего фона">🌐 Общий фон</button>
+            <button type="button" class="danger-btn" data-action="clear-tab-hero" title="Удалить фон текущей вкладки">✖ Сбросить фон вкладки</button>
             <div class="hero-control-group">
               <label for="heroOpacityRange">Яркость фона: <strong id="heroOpacityVal">42%</strong></label>
               <input type="range" id="heroOpacityRange" min="10" max="85" value="42">
@@ -761,10 +748,10 @@
       </div>
 
       <div class="toolbar-right" id="tabAdminControls" style="display: none;">
-        <button type="button" id="moveTabLeftBtn">◀ Влево</button>
-        <button type="button" id="moveTabRightBtn">Вправо ▶</button>
-        <button type="button" id="renameTabBtn">✏️ Переименовать список</button>
-        <button type="button" class="danger-btn" id="deleteTabBtn">🗑️ Удалить список</button>
+        <button type="button" data-action="move-tab-left">◀ Влево</button>
+        <button type="button" data-action="move-tab-right">Вправо ▶</button>
+        <button type="button" data-action="rename-tab">✏️ Переименовать список</button>
+        <button type="button" class="danger-btn" data-action="delete-tab">🗑️ Удалить список</button>
       </div>
     </div>
 

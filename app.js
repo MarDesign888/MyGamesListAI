@@ -40,41 +40,6 @@ function toggleAdmin() {
   }
 }
 
-function switchAdminTab(tabName) {
-  activeAdminTab = tabName === 'bg' ? 'bg' : 'lists';
-  renderAdminPanelState();
-}
-
-function toggleAdminCollapse() {
-  isAdminCollapsed = !isAdminCollapsed;
-  renderAdminPanelState();
-}
-
-function renderAdminPanelState() {
-  const adminPanel = document.getElementById('adminPanel');
-  const collapseBtn = document.getElementById('toggleAdminCollapseBtn');
-  const tabButtons = document.querySelectorAll('[data-admin-tab]');
-  const listsPane = document.getElementById('adminTabLists');
-  const bgPane = document.getElementById('adminTabBg');
-
-  if (adminPanel) {
-    adminPanel.classList.toggle('collapsed', isAdminCollapsed);
-  }
-  if (collapseBtn) {
-    collapseBtn.textContent = isAdminCollapsed ? '▼ Развернуть' : '▲ Свернуть';
-  }
-  tabButtons.forEach(btn => {
-    const isTarget = btn.getAttribute('data-admin-tab') === activeAdminTab;
-    btn.classList.toggle('active', isTarget);
-  });
-  if (listsPane) {
-    listsPane.classList.toggle('active', activeAdminTab === 'lists');
-  }
-  if (bgPane) {
-    bgPane.classList.toggle('active', activeAdminTab === 'bg');
-  }
-}
-
 function setStatus(msg) {
   const el = document.getElementById('statusMsg');
   if (el) el.textContent = msg;
@@ -175,7 +140,46 @@ async function saveData(commitMessage) {
   }
 }
 
-/* Управление фоновым Hero-изображением (индивидуально для вкладки и общим) */
+/* Управление табами и сворачиванием панели настроек */
+function switchAdminTab(tabName) {
+  activeAdminTab = tabName === 'bg' ? 'bg' : 'lists';
+  if (isAdminCollapsed) {
+    isAdminCollapsed = false;
+  }
+  renderAdminPanelState();
+}
+
+function toggleAdminCollapse() {
+  isAdminCollapsed = !isAdminCollapsed;
+  renderAdminPanelState();
+}
+
+function renderAdminPanelState() {
+  const adminPanel = document.getElementById('adminPanel');
+  const collapseBtn = document.getElementById('toggleAdminCollapseBtn');
+  const tabBtns = document.querySelectorAll('[data-admin-tab]');
+  const paneLists = document.getElementById('adminTabLists');
+  const paneBg = document.getElementById('adminTabBg');
+
+  if (adminPanel) {
+    adminPanel.classList.toggle('collapsed', isAdminCollapsed);
+  }
+  if (collapseBtn) {
+    collapseBtn.textContent = isAdminCollapsed ? '▼ Развернуть' : '▲ Свернуть';
+  }
+  tabBtns.forEach(btn => {
+    const t = btn.getAttribute('data-admin-tab');
+    btn.classList.toggle('active', t === activeAdminTab);
+  });
+  if (paneLists) {
+    paneLists.classList.toggle('active', activeAdminTab === 'lists');
+  }
+  if (paneBg) {
+    paneBg.classList.toggle('active', activeAdminTab === 'bg');
+  }
+}
+
+/* Управление фоновым Hero-изображением */
 function applyHeroBackground() {
   const imgEl = document.getElementById('heroBgImg');
   const opacityRange = document.getElementById('heroOpacityRange');
@@ -276,14 +280,14 @@ function renderNav() {
     html += '<span class="nav-item">' +
       '<a href="' + escapeHtml(link.url) + '" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">' + escapeHtml(link.title) + '</a>';
     if (isAdmin()) {
-      html += '<button type="button" class="nav-mini-btn" title="Редактировать" data-nav-action="edit" data-nav-idx="' + idx + '">✏️</button>' +
-              '<button type="button" class="nav-mini-btn" title="Удалить" data-nav-action="delete" data-nav-idx="' + idx + '">✕</button>';
+      html += '<button type="button" class="nav-mini-btn" title="Редактировать" data-action="edit-nav" data-idx="' + idx + '">✏️</button>' +
+              '<button type="button" class="nav-mini-btn" title="Удалить" data-action="delete-nav" data-idx="' + idx + '">✕</button>';
     }
     html += '</span>';
   });
 
   if (isAdmin()) {
-    html += '<button type="button" class="nav-item" data-nav-action="add">+ Добавить ссылку</button>';
+    html += '<button type="button" class="nav-item" data-action="add-nav">+ Добавить ссылку</button>';
   }
 
   navEl.innerHTML = html;
@@ -369,10 +373,10 @@ function renderTabs() {
     btn.type = 'button';
     btn.className = 'tab' + (tab.id === currentTabId ? ' active' : '');
     btn.textContent = tab.name + ' (' + done + '/' + tab.games.length + ')';
-    btn.onclick = () => {
+    btn.addEventListener('click', () => {
       currentTabId = tab.id;
       render();
-    };
+    });
     container.appendChild(btn);
   });
 }
@@ -526,17 +530,8 @@ function renderGrid() {
   });
 }
 
+/* Единое делегирование кликов по data-action */
 document.addEventListener('click', (e) => {
-  const navBtn = e.target.closest('button[data-nav-action]');
-  if (navBtn) {
-    const navAction = navBtn.getAttribute('data-nav-action');
-    const navIdx = parseInt(navBtn.getAttribute('data-nav-idx'), 10);
-    if (navAction === 'add') addNavLink();
-    else if (navAction === 'edit') editNavLink(navIdx);
-    else if (navAction === 'delete') deleteNavLink(navIdx);
-    return;
-  }
-
   const adminTabBtn = e.target.closest('button[data-admin-tab]');
   if (adminTabBtn) {
     switchAdminTab(adminTabBtn.getAttribute('data-admin-tab'));
@@ -549,7 +544,22 @@ document.addEventListener('click', (e) => {
   const tabId = btn.getAttribute('data-tab');
   const idx = parseInt(btn.getAttribute('data-idx'), 10);
 
-  if (action === 'name') editGameName(tabId, idx);
+  if (action === 'download-backup') downloadBackup();
+  else if (action === 'toggle-admin') toggleAdmin();
+  else if (action === 'toggle-admin-collapse') toggleAdminCollapse();
+  else if (action === 'upload-txt') uploadTxt();
+  else if (action === 'add-single-game') addSingleGame();
+  else if (action === 'edit-hero-bg') editHeroBackground();
+  else if (action === 'edit-global-hero-bg') editGlobalHeroBackground();
+  else if (action === 'clear-hero-bg') clearCurrentHeroBackground();
+  else if (action === 'move-tab-left') moveTab(-1);
+  else if (action === 'move-tab-right') moveTab(1);
+  else if (action === 'rename-tab') renameCurrentTab();
+  else if (action === 'delete-tab') deleteCurrentTab();
+  else if (action === 'add-nav') addNavLink();
+  else if (action === 'edit-nav') editNavLink(idx);
+  else if (action === 'delete-nav') deleteNavLink(idx);
+  else if (action === 'name') editGameName(tabId, idx);
   else if (action === 'cover') editCover(tabId, idx);
   else if (action === 'gameplay') editGameplay(tabId, idx);
   else if (action === 'meta') editMeta(tabId, idx);
@@ -797,4 +807,21 @@ function downloadBackup() {
   URL.revokeObjectURL(url);
 }
 
+function bindEvents() {
+  const searchInput = document.getElementById('searchInput');
+  const globalSearchCheck = document.getElementById('globalSearchCheck');
+  const filterSelect = document.getElementById('filterSelect');
+  const sortSelect = document.getElementById('sortSelect');
+  const heroOpacityRange = document.getElementById('heroOpacityRange');
+  const heroHeightRange = document.getElementById('heroHeightRange');
+
+  if (searchInput) searchInput.addEventListener('input', renderGrid);
+  if (globalSearchCheck) globalSearchCheck.addEventListener('change', renderGrid);
+  if (filterSelect) filterSelect.addEventListener('change', renderGrid);
+  if (sortSelect) sortSelect.addEventListener('change', renderGrid);
+  if (heroOpacityRange) heroOpacityRange.addEventListener('input', updateHeroSettings);
+  if (heroHeightRange) heroHeightRange.addEventListener('input', updateHeroSettings);
+}
+
+bindEvents();
 loadData();
