@@ -364,7 +364,7 @@ async function deleteNavLink(idx) {
   await saveData('Delete navigation link');
 }
 
-/* Статистика с дедупликацией игр по точному названию */
+/* Статистика с дедупликацией игр по точному названию (без слова «уникальных» в подписи) */
 function renderStats() {
   const uniqueGames = new Map();
   let rawTotal = 0;
@@ -391,7 +391,7 @@ function renderStats() {
   const barEl = document.getElementById('globalProgressFill');
 
   if (textEl) {
-    textEl.textContent = 'Общий прогресс: ' + completed + ' из ' + total + ' уникальных игр';
+    textEl.textContent = 'Общий прогресс: ' + completed + ' из ' + total + ' игр';
     textEl.title = 'Всего карточек во всех списках: ' + rawTotal;
   }
   if (pctEl) pctEl.textContent = percent + '%';
@@ -650,7 +650,7 @@ function updateNotepadCounter() {
     .split('\n')
     .map(l => l.trim())
     .filter(l => l.length > 0);
-  counter.textContent = 'Игр в списке: ' + lines.length;
+  counter.textContent = 'Строк: ' + lines.length;
 }
 
 function toggleNotepad() {
