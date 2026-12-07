@@ -17,7 +17,6 @@ let currentTabId = null;
 let fileSha = null;
 let gameplayTimers = {};
 let activeAdminTab = 'lists';
-let isAdminCollapsed = false;
 
 function getToken() {
   return localStorage.getItem('gh_pat_token') || '';
@@ -35,7 +34,6 @@ function toggleAdmin() {
     const token = prompt('Введите ваш GitHub Personal Access Token (с правами repo / Contents: Read and write):');
     if (token && token.trim()) {
       localStorage.setItem('gh_pat_token', token.trim());
-      isAdminCollapsed = false;
       activeAdminTab = 'lists';
       render();
     }
@@ -142,33 +140,17 @@ async function saveData(commitMessage) {
   }
 }
 
-/* Управление табами и сворачиванием панели настроек */
+/* Управление табами панели настроек */
 function switchAdminTab(tabName) {
   activeAdminTab = tabName === 'bg' ? 'bg' : 'lists';
-  if (isAdminCollapsed) {
-    isAdminCollapsed = false;
-  }
-  renderAdminPanelState();
-}
-
-function toggleAdminCollapse() {
-  isAdminCollapsed = !isAdminCollapsed;
   renderAdminPanelState();
 }
 
 function renderAdminPanelState() {
-  const adminPanel = document.getElementById('adminPanel');
-  const collapseBtn = document.getElementById('toggleAdminCollapseBtn');
   const listsPane = document.getElementById('adminTabLists');
   const bgPane = document.getElementById('adminTabBg');
   const tabBtns = document.querySelectorAll('.admin-tab-btn');
 
-  if (adminPanel) {
-    adminPanel.classList.toggle('collapsed', isAdminCollapsed);
-  }
-  if (collapseBtn) {
-    collapseBtn.textContent = isAdminCollapsed ? '▼ Развернуть' : '▲ Свернуть';
-  }
   if (listsPane) {
     listsPane.classList.toggle('active', activeAdminTab === 'lists');
   }
@@ -543,7 +525,6 @@ document.addEventListener('click', (e) => {
     const action = actionBtn.getAttribute('data-action');
     if (action === 'backup') downloadBackup();
     else if (action === 'toggle-admin') toggleAdmin();
-    else if (action === 'toggle-collapse') toggleAdminCollapse();
     else if (action === 'upload-txt') uploadTxt();
     else if (action === 'add-single') addSingleGame();
     else if (action === 'edit-hero') editHeroBackground();
@@ -584,6 +565,7 @@ document.addEventListener('click', (e) => {
 });
 
 function bindControlEvents() {
+  const backupBtn = document.getElementById('downloadBackupBtn');
   const searchInput = document.getElementById('searchInput');
   const globalSearchCheck = document.getElementById('globalSearchCheck');
   const filterSelect = document.getElementById('filterSelect');
@@ -591,6 +573,14 @@ function bindControlEvents() {
   const opacityRange = document.getElementById('heroOpacityRange');
   const heightRange = document.getElementById('heroHeightRange');
 
+  if (backupBtn && !backupBtn.dataset.bound) {
+    backupBtn.dataset.bound = '1';
+    backupBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      downloadBackup();
+    });
+  }
   if (searchInput) searchInput.addEventListener('input', renderGrid);
   if (globalSearchCheck) globalSearchCheck.addEventListener('change', renderGrid);
   if (filterSelect) filterSelect.addEventListener('change', renderGrid);
@@ -827,14 +817,25 @@ async function deleteCurrentTab() {
 }
 
 function downloadBackup() {
-  const blob = new Blob([JSON.stringify(appData, null, 2)], { type: 'application/json' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  const dateStr = new Date().toISOString().slice(0, 10);
-  a.href = url;
-  a.download = 'games-backup-' + dateStr + '.json';
-  a.click();
-  URL.revokeObjectURL(url);
+  try {
+    const jsonStr = JSON.stringify(appData, null, 2);
+    const blob = new Blob([jsonStr], { type: 'application/json;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    const dateStr = new Date().toISOString().slice(0, 10);
+    a.href = url;
+    a.download = 'games-backup-' + dateStr + '.json';
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => {
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }, 200);
+  } catch (err) {
+    console.error(err);
+    alert('Не удалось скачать бэкап: ' + err.message);
+  }
 }
 
 bindControlEvents();
