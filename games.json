@@ -4549,6 +4549,243 @@
       ],
       "name": "Семейная группа",
       "heroBg": "https://cdn2.steamgriddb.com/hero_thumb/1accdd0ee4cf7775f311ee228d73d074.jpg"
+    },
+    {
+      "id": "tab_1796719887168",
+      "name": "Joseph",
+      "heroBg": "",
+      "games": [
+        {
+          "name": "Batman: Arkham Origins Blackgate",
+          "cover": "https://cdn2.steamgriddb.com/grid/1a01d4765449d0ca43d17f33392014a4.png",
+          "gameplay": "",
+          "year": "2013",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Batman: Arkham Knight",
+          "cover": "https://cdn2.steamgriddb.com/grid/f84188cb2659a5c8c875d7f0e9fc847c.jpg",
+          "gameplay": "",
+          "year": "2015",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Command and Conquer: Red Alert 3 — Uprising",
+          "cover": "https://cdn2.steamgriddb.com/grid/5c536233de5d5fab26a8cb89b0311625.jpg",
+          "gameplay": "",
+          "year": "2024",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Max Payne 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/275a5602cd91a468a0e10c226a03a39c.png",
+          "gameplay": "",
+          "year": "2003",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Ori and the Will of the Wisps",
+          "cover": "https://cdn2.steamgriddb.com/grid/7cd613b5798d0c540ba064c5f7ecc386.png",
+          "gameplay": "",
+          "year": "2020",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Duke Nukem Forever",
+          "cover": "https://cdn2.steamgriddb.com/grid/9fe352d7912a5310f2510bc441405b94.png",
+          "gameplay": "",
+          "year": "2011",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Mirror's Edge Catalyst",
+          "cover": "https://cdn2.steamgriddb.com/grid/de7253fe8c9508d52b2d38a1ddb4b5f3.png",
+          "gameplay": "",
+          "year": "2016",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Broforce",
+          "cover": "https://cdn2.steamgriddb.com/grid/9863923cd615c6dfedc800f2a4174aa6.png",
+          "gameplay": "",
+          "year": "2015",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Prince of Persia: The Sands of Time",
+          "cover": "https://cdn2.steamgriddb.com/grid/6a8cfab2aa11fbb342063df25c16a5f1.png",
+          "gameplay": "",
+          "year": "2003",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Quake II",
+          "cover": "https://cdn2.steamgriddb.com/grid/5e26badb3867ac7f26d3624ca39a9df4.jpg",
+          "gameplay": "",
+          "year": "1997",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Devil May Cry 3",
+          "cover": "https://cdn2.steamgriddb.com/grid/eeda7b9882543ce81b18415f5e6b42e4.png",
+          "gameplay": "",
+          "year": "2006",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "The Witness",
+          "cover": "https://cdn2.steamgriddb.com/grid/a27ce27d7af9c2e2312c46075c3e4ff0.png",
+          "gameplay": "",
+          "year": "2016",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "LEGO Jurassic World",
+          "cover": "https://cdn2.steamgriddb.com/grid/a01fb04454871133aec4542e8d24f50d.jpg",
+          "gameplay": "",
+          "year": "2015",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Star Wars: Knights of the Old Republic",
+          "cover": "https://cdn2.steamgriddb.com/grid/6a0de0c3cc39d88613eac5f05ba6c94f.png",
+          "gameplay": "",
+          "year": "2003",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Beyond: Two Souls",
+          "cover": "https://cdn2.steamgriddb.com/grid/871a84d1202eb7690577cdadfee758d7.png",
+          "gameplay": "",
+          "year": "2013",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "20XX",
+          "cover": "https://cdn2.steamgriddb.com/grid/0002ac0d783338cfeab0b2bdbd872cda.png",
+          "gameplay": "",
+          "year": "2017",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Need for Speed: Most Wanted 2012",
+          "cover": "https://cdn2.steamgriddb.com/grid/bcee397c146136f405865adcf1655207.png",
+          "gameplay": "",
+          "year": "2012",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto: San Andreas",
+          "cover": "https://cdn2.steamgriddb.com/grid/c4e954b93dc03b0f846db4051a1e6d25.png",
+          "gameplay": "",
+          "year": "2005",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "SOMA",
+          "cover": "https://cdn2.steamgriddb.com/grid/8ecdbbf4ca2a3715337c02cb8d2ea4cc.png",
+          "gameplay": "",
+          "year": "2015",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Amnesia: The Dark Descent",
+          "cover": "https://cdn2.steamgriddb.com/grid/bb4d41b834d1a09bb8e0b39ad59246a6.png",
+          "gameplay": "",
+          "year": "2010",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "F.E.A.R.",
+          "cover": "https://cdn2.steamgriddb.com/grid/6eaf935a9ba18155b5f0e5f74505f4f1.png",
+          "gameplay": "",
+          "year": "2005",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Spec Ops: The Line",
+          "cover": "https://cdn2.steamgriddb.com/grid/0f575f79f610cfa057a51cd284e4b827.png",
+          "gameplay": "",
+          "year": "2012",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Wolfenstein 3D",
+          "cover": "https://cdn2.steamgriddb.com/grid/31017a5aacb8de6b5c793ff5dc1b99eb.jpg",
+          "gameplay": "",
+          "year": "1994",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
+        }
+      ]
     }
   ],
   "navLinks": [
