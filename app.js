@@ -873,9 +873,11 @@ async function confirmDuplicateGame() {
   }
 
   const clonedGame = JSON.parse(JSON.stringify(sourceTab.games[idx]));
-  if (resetCheck && resetCheck.checked) {
-    clonedGame.completed = false;
-  }
+if (resetCheck && resetCheck.checked) {
+  clonedGame.completed = false;
+  clonedGame.status = 'none';
+}
+
 
   targetTab.games.push(clonedGame);
   closeDuplicateModal();
@@ -937,7 +939,13 @@ document.addEventListener('click', (e) => {
     return;
   }
 
-    const statusBackdrop = document.getElementById('statusModal');
+const statusBackdrop = document.getElementById('statusModal');
+if (statusBackdrop && e.target === statusBackdrop) {
+  closeStatusModal();
+  return;
+}
+  
+  const statusBackdrop = document.getElementById('statusModal');
   if (statusBackdrop && e.target === statusBackdrop) {
     closeStatusModal();
     return;
@@ -973,9 +981,16 @@ document.addEventListener('click', (e) => {
     else if (action === 'close-status-modal') closeStatusModal();
     else if (action === 'confirm-status') confirmGameStatus();
     else if (action === 'confirm-duplicate') confirmDuplicateGame();
+    lse if (action === 'close-status-modal') closeStatusModal();
     return;
   }
 
+const statusChoiceBtn = e.target.closest('button[data-status-choice]');
+if (statusChoiceBtn) {
+  applyStatusChoice(statusChoiceBtn.getAttribute('data-status-choice'));
+  return;
+}
+  
   const navBtn = e.target.closest('button[data-nav-action]');
   if (navBtn) {
     const navAction = navBtn.getAttribute('data-nav-action');
