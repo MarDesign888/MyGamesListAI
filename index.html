@@ -624,6 +624,19 @@
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
       z-index: 2;
       pointer-events: none;
+    
+    }
+
+     .completed-badge.status-replay {
+      background: linear-gradient(90deg, #b86b00 0%, #e59400 100%);
+    }
+
+    .completed-badge.status-dropped {
+      background: linear-gradient(90deg, #8f2424 0%, #c93b3b 100%);
+    }
+
+    .completed-badge.status-planned {
+      background: linear-gradient(90deg, #3c4d63 0%, #587191 100%);
     }
 
     /* Полупрозрачная плашка заметки по низу обложки при наведении */
@@ -960,6 +973,10 @@
           <option value="all">Все игры</option>
           <option value="uncompleted">Непройденные</option>
           <option value="completed">Пройденные</option>
+          <option value="replay">Допройти</option>
+          <option value="dropped">Дропнуто</option>
+          <option value="planned">Не планируется</option>
+
           <option value="duplicates">Дубликаты (в разных списках)</option>
         </select>
         <select id="sortSelect">
@@ -999,6 +1016,25 @@
     </div>
   </div>
 
+  <div class="modal-backdrop" id="statusModal">
+    <div class="modal-box">
+      <h3 class="modal-title">🏷️ Статус прохождения игры</h3>
+      <p class="modal-desc">Выберите статус для игры <strong id="statusGameName" style="color:#fff;"></strong>:</p>
+      <select id="statusSelectInput" style="width: 100%;">
+        <option value="">Без статуса (в очереди)</option>
+        <option value="completed">✓ Пройдено</option>
+        <option value="replay">🔄 Допройти</option>
+        <option value="dropped">⛔ Дропнуто</option>
+        <option value="planned">🗓️ Не планируется</option>
+      </select>
+      <div class="modal-actions">
+        <button type="button" data-action="close-status-modal">Отмена</button>
+        <button type="button" class="primary-btn" data-action="confirm-status">Сохранить</button>
+      </div>
+    </div>
+  </div>
+
+  
   <button type="button" class="scroll-top-btn" id="scrollTopBtn" data-action="scroll-top" title="Наверх">↑</button>
 
   <script>
