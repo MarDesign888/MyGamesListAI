@@ -3480,7 +3480,7 @@
           "platform": "Batman",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": true
         },
         {
           "name": "Batman: The Telltale Series",
@@ -4563,7 +4563,7 @@
           "platform": "Joseph",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": true
         },
         {
           "name": "Batman: Arkham Knight",
