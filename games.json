@@ -4792,7 +4792,8 @@
           "platform": "Joseph",
           "comment": "",
           "link": "",
-          "completed": true
+          "completed": false,
+          "status": ""
         },
         {
           "name": "20XX",
