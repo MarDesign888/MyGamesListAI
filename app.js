@@ -665,7 +665,7 @@ function renderGrid() {
     card.innerHTML =
       '<div class="cover-wrap' + (hasGameplay ? ' has-gameplay' : '') + '">' +
         mediaInnerHtml +
-        (game.completed ? '<div class="completed-badge">✓ ПРОЙДЕНО</div>' : '') +
+        statusBadgeHtml +
         commentOverlay +
       '</div>' +
       '<div class="card-info">' +
@@ -937,6 +937,12 @@ document.addEventListener('click', (e) => {
     return;
   }
 
+    const statusBackdrop = document.getElementById('statusModal');
+  if (statusBackdrop && e.target === statusBackdrop) {
+    closeStatusModal();
+    return;
+  }
+  
   const adminTabBtn = e.target.closest('button[data-admin-tab]');
   if (adminTabBtn) {
     switchAdminTab(adminTabBtn.getAttribute('data-admin-tab'));
@@ -964,6 +970,8 @@ document.addEventListener('click', (e) => {
     else if (action === 'delete-tab') deleteCurrentTab();
     else if (action === 'scroll-top') scrollToTop();
     else if (action === 'close-duplicate-modal') closeDuplicateModal();
+    else if (action === 'close-status-modal') closeStatusModal();
+    else if (action === 'confirm-status') confirmGameStatus();
     else if (action === 'confirm-duplicate') confirmDuplicateGame();
     return;
   }
@@ -999,6 +1007,7 @@ document.addEventListener('click', (e) => {
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
     closeDuplicateModal();
+    closeStatusModal();
     closeNotepad();
   }
 });
@@ -1150,13 +1159,50 @@ async function addSingleGame() {
   addBtn.disabled = false;
 }
 
-async function toggleGame(tabId, idx) {
+function toggleGame(tabId, idx) {
   const tab = appData.tabs.find(t => t.id === tabId);
   if (!tab || !tab.games[idx]) return;
-  tab.games[idx].completed = !tab.games[idx].completed;
-  render();
-  await saveData('Toggle completion: ' + tab.games[idx].name);
+
+  const game = tab.games[idx];
+  const modal = document.getElementById('statusModal');
+  const nameEl = document.getElementById('statusGameName');
+  const selectEl = document.getElementById('statusSelectInput');
+
+  if (!modal || !selectEl) return;
+
+  statusContext = { tabId, idx };
+  if (nameEl) nameEl.textContent = game.name;
+  selectEl.value = getGameStatus(game);
+  modal.classList.add('open');
 }
+
+function closeStatusModal() {
+  const modal = document.getElementById('statusModal');
+  if (modal) modal.classList.remove('open');
+  statusContext = null;
+}
+
+async function confirmGameStatus() {
+  if (!statusContext) return;
+
+  const { tabId, idx } = statusContext;
+  const tab = appData.tabs.find(t => t.id === tabId);
+  if (!tab || !tab.games[idx]) {
+    closeStatusModal();
+    return;
+  }
+
+  const selectEl = document.getElementById('statusSelectInput');
+  const newStatus = selectEl ? selectEl.value : '';
+
+  tab.games[idx].status = newStatus;
+  tab.games[idx].completed = newStatus === 'completed';
+
+  closeStatusModal();
+  render();
+  await saveData('Update status: ' + tab.games[idx].name);
+}
+
 
 async function editGameName(tabId, idx) {
   const tab = appData.tabs.find(t => t.id === tabId);
