@@ -2558,7 +2558,8 @@
           "year": "2010",
           "platform": "Список M0lodec",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://img2.wtftime.ru/store/2013/04/21/O66Q3a73.jpg"
         },
         {
           "name": "Lego City Undercover",
@@ -3864,7 +3865,8 @@
           "year": "2015",
           "platform": "Семейная группа",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://newcdn.igromania.ru/editor/images/19/5759aff8-e299-4bab-bd21-43645390f86e.jpg"
         },
         {
           "name": "Fallout Tactics: Brotherhood of Steel",
