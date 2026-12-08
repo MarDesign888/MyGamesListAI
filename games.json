@@ -2682,7 +2682,8 @@
           "year": "2016",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/store/software/switch/70010000001284/cb781f204928f32fd59e3e8cd86dc1c80c894ae55ec1668153e1138cdc178701"
         },
         {
           "name": "Heart's Medicine - Time to Heal",
