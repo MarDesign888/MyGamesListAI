@@ -356,7 +356,8 @@
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "status": "replay"
+          "status": "replay",
+          "gameplay": "https://cubiq.ru/wp-content/uploads/2024/04/izobrazhenie-8-4.jpeg"
         },
         {
           "name": "MetalMech: Man & Machine",
