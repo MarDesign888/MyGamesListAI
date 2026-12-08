@@ -1032,7 +1032,8 @@
           "year": "2020",
           "platform": "Пк порты на андроид",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://newcdn.igromania.ru/mnt/game_screenshots_gallery/8/7/c/f/9/1030640/ee410870e30b0256_original.jpg"
         },
         {
           "name": "Beholder 2",
@@ -2979,7 +2980,8 @@
           "year": "2021",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://ru-files.vgtimes.ru/gallery/thumb/182955/1639336246_3973.webp"
         },
         {
           "name": "Dune: Spice Wars",
