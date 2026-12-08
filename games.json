@@ -2541,7 +2541,8 @@
           "year": "2020",
           "platform": "Список M0lodec",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://avatars.mds.yandex.net/get-mpic/16441222/2a0000019bec8b0572083fe05a865ffee4f7/orig"
         },
         {
           "name": "Heavy Rain",
@@ -3963,5 +3964,5 @@
   ],
   "heroBg": "",
   "heroOpacity": 0.85,
-  "heroHeight": 400
+  "heroHeight": 800
 }
