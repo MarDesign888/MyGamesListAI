@@ -558,7 +558,8 @@ function renderGrid() {
     if (filterVal === 'uncompleted' && st === 'completed') return false;
     if (filterVal === 'replay' && st !== 'replay') return false;
     if (filterVal === 'dropped' && st !== 'dropped') return false;
-    if (filterVal === 'planned' && st !== 'planned') return false;
+    if ((filterVal === 'planned' || filterVal === 'planned_no') && st !== 'planned' && st !== 'planned_no') return false;
+
 
     if (searchQuery) {
       const hay = [game.name, game.comment, game.platform, game.year].filter(Boolean).join(' ').toLowerCase();
@@ -599,7 +600,9 @@ function renderGrid() {
       completed: '<div class="completed-badge">✓ ПРОЙДЕНО</div>',
       replay: '<div class="completed-badge status-replay">🔄 ДОПРОЙТИ</div>',
       dropped: '<div class="completed-badge status-dropped">⛔ ДРОПНУТО</div>',
-      planned: '<div class="completed-badge status-planned">🗓️ НЕ ПЛАНИРУЕТСЯ</div>'
+      planned: '<div class="completed-badge status-planned">🚫 НЕ ПЛАНИРУЕТСЯ</div>',
+      planned_no: '<div class="completed-badge status-planned">🚫 НЕ ПЛАНИРУЕТСЯ</div>'
+
     };
     const statusBadgeHtml = statusBadgeMap[gameStatus] || '';
 
