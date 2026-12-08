@@ -4281,7 +4281,8 @@
           "year": "2016",
           "platform": "Список M0lodec",
           "comment": "",
-          "completed": true
+          "completed": true,
+          "gameplay": "https://avatars.mds.yandex.net/get-marketpic/8501310/pic2709d9c3281c77936ed2a86c6fd9dee0/orig"
         },
         {
           "name": "Prey (2017)",
@@ -4785,7 +4786,7 @@
         {
           "name": "Beyond: Two Souls",
           "cover": "https://cdn2.steamgriddb.com/grid/871a84d1202eb7690577cdadfee758d7.png",
-          "gameplay": "",
+          "gameplay": "https://images.stopgame.ru/uploads/images/533263/form/2025/10/19/r1694x948/ZeWCSptMLALTcKX3MMSXMw/22e2908c853e3bc07121a4715fe1a539.jpg",
           "year": "2013",
           "platform": "Joseph",
           "comment": "",
