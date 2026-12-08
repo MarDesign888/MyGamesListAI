@@ -1028,7 +1028,7 @@
         },
         {
           "name": "Streets of Rage 4",
-          "cover": "https://cdn2.steamgriddb.com/grid/b98f122bac123c993f4141ddc436c1cf.png",
+          "cover": "https://images.gog-statics.com/f5858805cdb9d5a5e01e055ea03cbcea0b02e98d2a11d6a6ac10bab0db8ffc08.jpg",
           "year": "2020",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -3038,7 +3038,8 @@
           "year": "2020",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://newcdn.igromania.ru/mnt/game_screenshots_gallery/8/7/c/f/9/1030640/ee410870e30b0256_original.jpg"
         },
         {
           "name": "Metal Slug Tactics",
