@@ -1310,11 +1310,12 @@
         },
         {
           "name": "Encodya",
-          "cover": "https://cdn2.steamgriddb.com/grid/3c1b2d611c4dd8bc8eb0b4915a0a86f9.png",
+          "cover": "https://images.gog-statics.com/b65a62abb2ca07a0bc0155e87e9944b5d19b6159f6931a592e26ffe63d0eac14.jpg",
           "year": "2020",
           "platform": "Пк порты на андроид",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://avatars.mds.yandex.net/get-mpic/18716369/2a0000019c99eb3e014a18a3dfaca167eefe/orig"
         },
         {
           "name": "Commandos 2 HD Remaster",
