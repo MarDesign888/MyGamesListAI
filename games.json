@@ -206,7 +206,8 @@
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "link": "https://mingame.ru/game/batman-returns-ru"
+          "link": "https://mingame.ru/game/batman-returns-ru",
+          "gameplay": "https://www.inverteddungeon.com/asteroidg/images/screenshots/batman_1992_nes_04.png"
         },
         {
           "name": "P.O.W.: Prisoners of War",
