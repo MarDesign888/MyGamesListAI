@@ -4782,6 +4782,15 @@
           "comment": "",
           "completed": false,
           "gameplay": "https://static.eldorado.ru/promo/src/atomic-heart-2/img/img1.webp"
+        },
+        {
+          "name": "Darksiders 4",
+          "cover": "https://store-images.s-microsoft.com/image/apps.9442.13914339522432240.fe0102f3-554e-4de9-a891-d012ada02f18.9c870ccc-bf63-4008-b58b-c3199c0b4f13?format=jpg&w=720&h=720",
+          "year": "",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false,
+          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203170/7bbc15c1299ae7367463ff6b8ac9bd8693bb4a5a/ss_7bbc15c1299ae7367463ff6b8ac9bd8693bb4a5a.1920x1080.jpg?t=1754915105"
         }
       ]
     }
