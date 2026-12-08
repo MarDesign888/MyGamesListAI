@@ -405,14 +405,12 @@ async function deleteNavLink(idx) {
   await saveData('Delete navigation link');
 }
 
-/* Статистика с дедупликацией игр по точному названию (без слова «уникальных» в подписи) */
+/* Статистика с дедупликацией игр и всплывающей подсказкой при наведении */
 function renderStats() {
   const uniqueGames = new Map();
-  let rawTotal = 0;
 
   appData.tabs.forEach(tab => {
     tab.games.forEach(g => {
-      rawTotal += 1;
       const key = (g.name || '').trim().toLowerCase();
       if (!key) return;
       const prev = uniqueGames.get(key) || false;
@@ -427,13 +425,19 @@ function renderStats() {
   });
 
   const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
+  const summaryText = 'Общий прогресс: ' + completed + ' из ' + total + ' игр';
+
+  const statsBar = document.getElementById('globalStatsBar');
   const textEl = document.getElementById('globalStatsText');
   const pctEl = document.getElementById('globalStatsPercent');
   const barEl = document.getElementById('globalProgressFill');
 
+  if (statsBar) {
+    statsBar.title = summaryText;
+  }
   if (textEl) {
-    textEl.textContent = 'Общий прогресс: ' + completed + ' из ' + total + ' игр';
-    textEl.title = 'Всего карточек во всех списках: ' + rawTotal;
+    textEl.textContent = summaryText;
+    textEl.removeAttribute('title');
   }
   if (pctEl) pctEl.textContent = percent + '%';
   if (barEl) barEl.style.width = percent + '%';

@@ -197,31 +197,59 @@
       border-color: #c93b3b;
     }
 
-    /* Компактная панель общего прогресса без заливки и обводки */
+    /* Компактная однострочная панель общего прогресса */
     .stats-bar {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 10px;
       background: transparent;
       border: none;
       padding: 0;
       margin: 0;
-      min-width: 245px;
-      max-width: 310px;
+      min-width: 190px;
+      max-width: 240px;
+      cursor: default;
     }
 
-    .stats-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
+    .stats-tooltip {
+      position: absolute;
+      left: 50%;
+      top: calc(100% + 8px);
+      transform: translateX(-50%) translateY(-4px);
+      background: rgba(14, 20, 27, 0.96);
+      border: 1px solid var(--steam-accent);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 6px 10px;
+      border-radius: 4px;
+      white-space: nowrap;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.65);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+      z-index: 20;
+    }
+
+    .stats-bar:hover .stats-tooltip {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .stats-percent {
       font-size: 13px;
-      margin-bottom: 5px;
+      font-weight: 600;
       color: #ffffff;
       text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
       white-space: nowrap;
     }
 
     .progress-track {
-      width: 100%;
-      height: 6px;
+      flex: 1;
+      height: 7px;
       background: rgba(14, 20, 27, 0.85);
       border-radius: 4px;
       overflow: hidden;
@@ -711,18 +739,15 @@
       min-width: 24px;
     }
 
-    /* Подсветка кнопок при наличии заполненных данных */
     .icon-btn.has-data {
       background: rgba(102, 192, 244, 0.28);
       border-color: rgba(102, 192, 244, 0.72);
       color: #ffffff;
-      box-shadow: inset 0 0 6px rgba(102, 192, 244, 0.25);
+      box-shadow: inset 0 0 6px rgba(102, 192, 244, 0.22);
     }
 
-    .icon-btn:hover,
-    .icon-btn.has-data:hover {
+    .icon-btn:hover {
       background: var(--steam-accent);
-      border-color: var(--steam-accent);
       color: #171a21;
     }
 
@@ -847,14 +872,12 @@
     <div class="header">
       <h1>🎮 Трекер прохождения игр</h1>
 
-      <div class="stats-bar">
-        <div class="stats-top">
-          <span id="globalStatsText">Общий прогресс: 0 из 0 игр</span>
-          <span id="globalStatsPercent">0%</span>
-        </div>
+      <div class="stats-bar" id="globalStatsBar" title="Общий прогресс: 0 из 0 игр">
         <div class="progress-track">
           <div class="progress-fill" id="globalProgressFill"></div>
         </div>
+        <span class="stats-percent" id="globalStatsPercent">0%</span>
+        <div class="stats-tooltip" id="globalStatsText">Общий прогресс: 0 из 0 игр</div>
       </div>
 
       <nav class="top-nav" id="topNav"></nav>
@@ -910,7 +933,7 @@
         <div class="admin-tab-pane" id="adminTabBg">
           <div class="hero-controls">
             <button type="button" class="primary-btn" data-action="edit-hero" title="Задать Hero-фон для текущей вкладки или общий">🖼️ Сменить фон</button>
-            <button type="button" class="action-btn" data-action="edit-global-hero" title="Общий фон по умолчанию для вкладок без своего фона">🌐 Общий фон</button>
+            <button type="button" data-action="edit-global-hero" title="Общий фон по умолчанию для вкладок без своего фона">🌐 Общий фон</button>
             <button type="button" class="danger-btn" data-action="clear-hero" title="Удалить фон текущей вкладки">✖ Сбросить фон вкладки</button>
             <div class="hero-control-group">
               <label for="heroOpacityRange">Яркость фона: <strong id="heroOpacityVal">42%</strong></label>
