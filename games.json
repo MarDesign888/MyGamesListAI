@@ -2993,7 +2993,8 @@
           "year": "2020",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://avatars.mds.yandex.net/get-mpic/18716369/2a0000019c99eb3e014a18a3dfaca167eefe/orig"
         },
         {
           "name": "CrossCode",
@@ -3241,7 +3242,8 @@
           "year": "2010",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://img2.wtftime.ru/store/2013/04/21/O66Q3a73.jpg"
         },
         {
           "name": "REANIMAL",
