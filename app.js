@@ -18,6 +18,13 @@ let fileSha = null;
 let gameplayTimers = {};
 let activeAdminTab = 'lists';
 let duplicateContext = null;
+let statusContext = null;
+
+function getGameStatus(game) {
+  if (game && game.status) return game.status;
+  if (game && game.completed) return 'completed';
+  return '';
+}
 
 function getToken() {
   return localStorage.getItem('gh_pat_token') || '';
@@ -414,7 +421,8 @@ function renderStats() {
       const key = (g.name || '').trim().toLowerCase();
       if (!key) return;
       const prev = uniqueGames.get(key) || false;
-      uniqueGames.set(key, prev || Boolean(g.completed));
+      uniqueGames.set(key, prev || getGameStatus(g) === 'completed');
+
     });
   });
 
@@ -483,7 +491,7 @@ function renderTabs() {
   container.innerHTML = '';
 
   appData.tabs.forEach(tab => {
-    const done = tab.games.filter(g => g.completed).length;
+    const done = tab.games.filter(g => getGameStatus(g) === 'completed').length;
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'tab' + (tab.id === currentTabId ? ' active' : '');
@@ -545,8 +553,13 @@ function renderGrid() {
   }
 
   items = items.filter(({ game }) => {
-    if (filterVal === 'completed' && !game.completed) return false;
-    if (filterVal === 'uncompleted' && game.completed) return false;
+       const st = getGameStatus(game);
+    if (filterVal === 'completed' && st !== 'completed') return false;
+    if (filterVal === 'uncompleted' && st === 'completed') return false;
+    if (filterVal === 'replay' && st !== 'replay') return false;
+    if (filterVal === 'dropped' && st !== 'dropped') return false;
+    if (filterVal === 'planned' && st !== 'planned') return false;
+
     if (searchQuery) {
       const hay = [game.name, game.comment, game.platform, game.year].filter(Boolean).join(' ').toLowerCase();
       if (!hay.includes(searchQuery)) return false;
@@ -576,9 +589,20 @@ function renderGrid() {
 
   items.forEach(({ game, tabId, tabName, originalIndex }) => {
     const card = document.createElement('div');
-    card.className = 'card' + (game.completed ? ' completed' : '');
+    const gameStatus = getGameStatus(game);
+    const isCompleted = gameStatus === 'completed';
+    card.className = 'card' + (isCompleted ? ' completed' : '');
 
-    const hasGameplay = Boolean(!game.completed && game.gameplay && game.gameplay.trim());
+    const hasGameplay = Boolean(!isCompleted && game.gameplay && game.gameplay.trim());
+
+    const statusBadgeMap = {
+      completed: '<div class="completed-badge">✓ ПРОЙДЕНО</div>',
+      replay: '<div class="completed-badge status-replay">🔄 ДОПРОЙТИ</div>',
+      dropped: '<div class="completed-badge status-dropped">⛔ ДРОПНУТО</div>',
+      planned: '<div class="completed-badge status-planned">🗓️ НЕ ПЛАНИРУЕТСЯ</div>'
+    };
+    const statusBadgeHtml = statusBadgeMap[gameStatus] || '';
+
     const cardKey = tabId + '_' + originalIndex;
 
     let metaHtml = '';
