@@ -452,6 +452,7 @@ function render() {
 
   if (adminPanel) adminPanel.classList.toggle('visible', admin);
   if (loginBtn) loginBtn.textContent = admin ? 'Выйти' : 'Вход для автора';
+  if (document.getElementById('downloadBackupBtn')) document.getElementById('downloadBackupBtn').style.display = admin ? 'inline-flex' : 'none';
   if (tabAdminControls) tabAdminControls.style.display = (admin && appData.tabs.length > 0) ? 'flex' : 'none';
 
   renderAdminPanelState();
