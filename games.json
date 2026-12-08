@@ -3847,7 +3847,8 @@
           "platform": "Ожидаемые игры",
           "comment": "",
           "link": "",
-          "completed": true
+          "completed": false,
+          "status": ""
         },
         {
           "name": "Destroyed Aperture",
