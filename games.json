@@ -2730,7 +2730,8 @@
           "year": "2021",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/store/software/switch/70010000021127/91ef6687e9ee1a25fa902770899ce3d60229057b35a4f98e5bb9a7dd1a60d32a"
         },
         {
           "name": "Чудо-мальчик: Аша в мире монстров",
