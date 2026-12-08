@@ -3595,6 +3595,86 @@
       ]
     },
     {
+      "id": "tab_1796720941480",
+      "name": "Ожидаемые игры",
+      "heroBg": "",
+      "games": [
+        {
+          "name": "Portal BAGLEY",
+          "cover": "https://cdn2.steamgriddb.com/grid/74d799dc9ac781f998408a92e7da5577.png",
+          "gameplay": "",
+          "year": "Ещё не объявлена",
+          "platform": "Ожидаемые игры",
+          "comment": "",
+          "link": "",
+          "completed": true
+        },
+        {
+          "name": "Destroyed Aperture",
+          "cover": "https://media.moddb.com/images/mods/1/28/27298/ModDB2020.png",
+          "year": "Ещё не объявлена",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false,
+          "gameplay": "https://yandex-images.clstorage.net/4PgjM9248/2c039b591/ztbGVEaScY_wD_qoKjEH5V6T1SHzowpl-9CY2BBDU_sr51kqTNNjFUw6tQVb1tQz-QBNHiRv9ka9lczfWWeXGJvLo1UniwiT8BurhAMBb9UexuVU__YCAevN_Og52uoa4jLph8Uir7XlH-RkC9PpEtQV7L8tEle-rYjMqz2GGuFGVtJIWubcU1yrD9hmBRetKubNtasijgDbqEm9QeaSysaiUYtRFh-h0SPs9DtzJDJIlRRicdqrlvlA0FsNemIB5q6mlAZSCIt815-A3g0ftQ5mzSVbwhIEQzzd_d3GjqLqfrnznbL_-clDWJQ3o9A6NG2k3hmaSyppAFCHrXIyBRIWxphGllRTDCenqNo5BznmJq2ls9qi-K8cxb2VzlpGShq1GxGaH9HZH2RI2yPgkswRjKYpFtvW2RTwS5H67nWuOvLkps7c-0wPgwiGdTddevrVHYNeXhzjoKXh7WKedtpmIffdEmf5UTNMEDvbJG4gldDO4SJHwuV0ABMhxnqZCmqeDG6yHA_U94-UAiEnWYq6-cm3bvqQU-yZeanqAgLukpkbGRaPTZk3sPTLQzROTB2MJknm01b1lPhDqcr-ARK-EjSaxoRz-NPTXBLVd8H-Fr35gyJqTL9QPQkdihou_grR41W2mwGdK9xIA5tQAjzhiGJhWldeZYTE85kaCgnGZqog2pr4Z1TD7wAKHas5fi7x3cd-9sxT8MkBOQoCiv5ufT_Nqgc98fPc4K9DpLow_dxaBV7bWu088O8ZPjJ1os7OXO72tH8Qf79cXgmPzeI6QdHDMt7wV2gp5bGqSrKicpEX6QI7xQ3r-ASPS8gOUCWI6qHyR9YpAKjrmUYm9e7mapBy5tzrCJunBI5Rh1niSmGxv6puABN8YcVd7sZOUvalX-kuB0E9O7A0e9dcOpBZBJoNpjvGKYgMr2k2JpVG7o7Ejk50o0CPJ4wOcZvxzsrdhTcioghboEnlbb7c"
+        },
+        {
+          "name": "Санаторий у Седой Трески",
+          "cover": "https://habrastorage.org/getpro/habr/upload_files/55d/c7d/da7/55dc7dda77061ae027ae6e68a1f2ffba.jpg",
+          "year": "Ещё не объявлена",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Atomic Heart 2",
+          "cover": "https://avatars.mds.yandex.net/i?id=77f9089047bd1ff9d2fddab6ff77065d_l-12011291-images-thumbs&n=13",
+          "year": "Atomic Heart 2",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false,
+          "gameplay": "https://static.eldorado.ru/promo/src/atomic-heart-2/img/img1.webp"
+        },
+        {
+          "name": "Darksiders 4",
+          "cover": "https://store-images.s-microsoft.com/image/apps.9442.13914339522432240.fe0102f3-554e-4de9-a891-d012ada02f18.9c870ccc-bf63-4008-b58b-c3199c0b4f13?format=jpg&w=720&h=720",
+          "year": "Darksiders 4",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false,
+          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203170/7bbc15c1299ae7367463ff6b8ac9bd8693bb4a5a/ss_7bbc15c1299ae7367463ff6b8ac9bd8693bb4a5a.1920x1080.jpg?t=1754915105"
+        },
+        {
+          "name": "Alien: Isolation 2",
+          "cover": "https://yastatic.net/naydex/yandex-search/1raR24J19/afdd6dnel3B/VOB83MAg3iEXkkdo4057K19oU_YxwJOU6oxMoeQGQ5wpm-jtujuh0i2ytGQwRGwWLAn1W5IcYFD2r2YVIT2JgtnqqB5LPJUoW84K5CqGsCbKq5EyI0dBVXyCwM",
+          "year": "Alien: Isolation 2",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false,
+          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4665290/2c1a0ac6455ca207667fe074b4bc886f27b8f21c/ss_2c1a0ac6455ca207667fe074b4bc886f27b8f21c.1920x1080.jpg?t=1782805186"
+        },
+        {
+          "name": "Little Nemo and the Nightmare Fiends",
+          "cover": "https://avatars.mds.yandex.net/i?id=de73dff32894e1ebbf8edb6177537c2fe11de661-5883346-images-thumbs&n=13",
+          "year": "Ещё не объявлена",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false,
+          "gameplay": "https://s3-b3bucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2021/03/02203615/lnatnf_NightSky-1024x574.jpg"
+        },
+        {
+          "name": "Tomb Raider: Legacy of Atlantis",
+          "cover": "https://cdn2.steamgriddb.com/grid/2437ae37be2104e7f4c1e0d468d2f588.png",
+          "gameplay": "",
+          "year": "2027",
+          "platform": "Ожидаемые игры",
+          "comment": "",
+          "link": "",
+          "completed": false
+        }
+      ]
+    },
+    {
       "id": "tab_1796551490039",
       "title": "Серия NFS",
       "games": [
@@ -4497,86 +4577,6 @@
       ],
       "name": "M0lodec",
       "heroBg": "https://i.pinimg.com/originals/21/5d/45/215d45e0018ceb9ef22cce0488a0c341.jpg?nii=t"
-    },
-    {
-      "id": "tab_1796720941480",
-      "name": "Ожидаемые игры",
-      "heroBg": "",
-      "games": [
-        {
-          "name": "Portal BAGLEY",
-          "cover": "https://cdn2.steamgriddb.com/grid/74d799dc9ac781f998408a92e7da5577.png",
-          "gameplay": "",
-          "year": "Ещё не объявлена",
-          "platform": "Ожидаемые игры",
-          "comment": "",
-          "link": "",
-          "completed": true
-        },
-        {
-          "name": "Destroyed Aperture",
-          "cover": "https://media.moddb.com/images/mods/1/28/27298/ModDB2020.png",
-          "year": "Ещё не объявлена",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false,
-          "gameplay": "https://yandex-images.clstorage.net/4PgjM9248/2c039b591/ztbGVEaScY_wD_qoKjEH5V6T1SHzowpl-9CY2BBDU_sr51kqTNNjFUw6tQVb1tQz-QBNHiRv9ka9lczfWWeXGJvLo1UniwiT8BurhAMBb9UexuVU__YCAevN_Og52uoa4jLph8Uir7XlH-RkC9PpEtQV7L8tEle-rYjMqz2GGuFGVtJIWubcU1yrD9hmBRetKubNtasijgDbqEm9QeaSysaiUYtRFh-h0SPs9DtzJDJIlRRicdqrlvlA0FsNemIB5q6mlAZSCIt815-A3g0ftQ5mzSVbwhIEQzzd_d3GjqLqfrnznbL_-clDWJQ3o9A6NG2k3hmaSyppAFCHrXIyBRIWxphGllRTDCenqNo5BznmJq2ls9qi-K8cxb2VzlpGShq1GxGaH9HZH2RI2yPgkswRjKYpFtvW2RTwS5H67nWuOvLkps7c-0wPgwiGdTddevrVHYNeXhzjoKXh7WKedtpmIffdEmf5UTNMEDvbJG4gldDO4SJHwuV0ABMhxnqZCmqeDG6yHA_U94-UAiEnWYq6-cm3bvqQU-yZeanqAgLukpkbGRaPTZk3sPTLQzROTB2MJknm01b1lPhDqcr-ARK-EjSaxoRz-NPTXBLVd8H-Fr35gyJqTL9QPQkdihou_grR41W2mwGdK9xIA5tQAjzhiGJhWldeZYTE85kaCgnGZqog2pr4Z1TD7wAKHas5fi7x3cd-9sxT8MkBOQoCiv5ufT_Nqgc98fPc4K9DpLow_dxaBV7bWu088O8ZPjJ1os7OXO72tH8Qf79cXgmPzeI6QdHDMt7wV2gp5bGqSrKicpEX6QI7xQ3r-ASPS8gOUCWI6qHyR9YpAKjrmUYm9e7mapBy5tzrCJunBI5Rh1niSmGxv6puABN8YcVd7sZOUvalX-kuB0E9O7A0e9dcOpBZBJoNpjvGKYgMr2k2JpVG7o7Ejk50o0CPJ4wOcZvxzsrdhTcioghboEnlbb7c"
-        },
-        {
-          "name": "Санаторий у Седой Трески",
-          "cover": "https://habrastorage.org/getpro/habr/upload_files/55d/c7d/da7/55dc7dda77061ae027ae6e68a1f2ffba.jpg",
-          "year": "Ещё не объявлена",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Atomic Heart 2",
-          "cover": "https://avatars.mds.yandex.net/i?id=77f9089047bd1ff9d2fddab6ff77065d_l-12011291-images-thumbs&n=13",
-          "year": "Atomic Heart 2",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false,
-          "gameplay": "https://static.eldorado.ru/promo/src/atomic-heart-2/img/img1.webp"
-        },
-        {
-          "name": "Darksiders 4",
-          "cover": "https://store-images.s-microsoft.com/image/apps.9442.13914339522432240.fe0102f3-554e-4de9-a891-d012ada02f18.9c870ccc-bf63-4008-b58b-c3199c0b4f13?format=jpg&w=720&h=720",
-          "year": "Darksiders 4",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false,
-          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203170/7bbc15c1299ae7367463ff6b8ac9bd8693bb4a5a/ss_7bbc15c1299ae7367463ff6b8ac9bd8693bb4a5a.1920x1080.jpg?t=1754915105"
-        },
-        {
-          "name": "Alien: Isolation 2",
-          "cover": "https://yastatic.net/naydex/yandex-search/1raR24J19/afdd6dnel3B/VOB83MAg3iEXkkdo4057K19oU_YxwJOU6oxMoeQGQ5wpm-jtujuh0i2ytGQwRGwWLAn1W5IcYFD2r2YVIT2JgtnqqB5LPJUoW84K5CqGsCbKq5EyI0dBVXyCwM",
-          "year": "Alien: Isolation 2",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false,
-          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4665290/2c1a0ac6455ca207667fe074b4bc886f27b8f21c/ss_2c1a0ac6455ca207667fe074b4bc886f27b8f21c.1920x1080.jpg?t=1782805186"
-        },
-        {
-          "name": "Little Nemo and the Nightmare Fiends",
-          "cover": "https://avatars.mds.yandex.net/i?id=de73dff32894e1ebbf8edb6177537c2fe11de661-5883346-images-thumbs&n=13",
-          "year": "Ещё не объявлена",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false,
-          "gameplay": "https://s3-b3bucket.s3.eu-west-2.amazonaws.com/wp-content/uploads/2021/03/02203615/lnatnf_NightSky-1024x574.jpg"
-        },
-        {
-          "name": "Tomb Raider: Legacy of Atlantis",
-          "cover": "https://cdn2.steamgriddb.com/grid/2437ae37be2104e7f4c1e0d468d2f588.png",
-          "gameplay": "",
-          "year": "2027",
-          "platform": "Ожидаемые игры",
-          "comment": "",
-          "link": "",
-          "completed": false
-        }
-      ]
     },
     {
       "id": "tab_1796719887168",
