@@ -806,7 +806,8 @@
           "year": "2014",
           "platform": "Пк порты на андроид",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://chameleon-games.ru/images/cms/data/img_product/this_war_of_mine/this_war_of_mine_screenshot_4.webp"
         },
         {
           "name": "GTA: Liberty City Stories",
@@ -3105,7 +3106,8 @@
           "year": "2022",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/store/software/switch/70010000062250/2a33cd15c67e1c80caae1b2c0762130a37a05df1fc361195b0958d4648680b4d"
         },
         {
           "name": "Bloomtown: A Different Story",
