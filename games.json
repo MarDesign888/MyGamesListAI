@@ -4361,6 +4361,16 @@
           "platform": "Список M0lodec",
           "comment": "",
           "completed": true
+        },
+        {
+          "name": "Dead Space",
+          "cover": "https://cdn2.steamgriddb.com/grid/26203c6ab63ff66fef12bbc3b8dad1c0.png",
+          "gameplay": "",
+          "year": "2008",
+          "platform": "M0lodec",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ],
       "name": "M0lodec",
