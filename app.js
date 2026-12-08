@@ -1,5 +1,5 @@
 const CONFIG = {
-  GITHUB_USER: 'MarDesign888',
+  GITHUB_USER: 'MarDesign888', 
   GITHUB_REPO: 'MyGamesListAI',
   FILE_PATH: 'games.json', 
   SGDB_PROXY_URL: 'https://mygameslistai.mario888.workers.dev'
@@ -981,11 +981,12 @@ if (statusBackdrop && e.target === statusBackdrop) {
   }
 
 
-const statusChoiceBtn = e.target.closest('button[data-status-choice]');
+const statusChoiceBtn = e.target.closest('button[data-set-status]');
 if (statusChoiceBtn) {
-  applyStatusChoice(statusChoiceBtn.getAttribute('data-status-choice'));
+  applyStatusChoice(statusChoiceBtn.getAttribute('data-set-status'));
   return;
 }
+
   
   const navBtn = e.target.closest('button[data-nav-action]');
   if (navBtn) {
@@ -1183,9 +1184,9 @@ function toggleGame(tabId, idx) {
   statusContext = { tabId, idx };
   if (nameEl) nameEl.textContent = game.name;
 
-  const currentStatus = getGameStatus(game);
-  modal.querySelectorAll('[data-status-choice]').forEach(btn => {
-    btn.classList.toggle('active', btn.getAttribute('data-status-choice') === currentStatus);
+ const currentStatus = getGameStatus(game) || 'none';
+  modal.querySelectorAll('[data-set-status]').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-set-status') === currentStatus);
   });
 
   modal.classList.add('open');
