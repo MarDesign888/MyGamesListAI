@@ -364,7 +364,7 @@ async function deleteNavLink(idx) {
   await saveData('Delete navigation link');
 }
 
-/* Статистика с дедупликацией игр по точному названию (без слова «уникальных» в подписи) */
+/* Статистика с дедупликацией игр по точному названию */
 function renderStats() {
   const uniqueGames = new Map();
   let rawTotal = 0;
@@ -560,14 +560,21 @@ function renderGrid() {
 
     let adminButtons = '';
     if (isAdmin()) {
+      const hasNameData = Boolean(game.name && game.name.trim());
+      const hasCoverData = Boolean(game.cover && game.cover.trim() && !game.cover.includes('placehold.co'));
+      const hasGameplayData = Boolean(game.gameplay && game.gameplay.trim());
+      const hasMetaData = Boolean((game.platform && game.platform.trim()) || (game.year && String(game.year).trim()));
+      const hasCommentData = Boolean(game.comment && game.comment.trim());
+      const hasLinkData = Boolean(game.link && game.link.trim());
+
       adminButtons =
         '<div class="actions">' +
-          '<button type="button" class="icon-btn" data-card-action="name" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Редактировать название">✏️</button>' +
-          '<button type="button" class="icon-btn" data-card-action="cover" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Заменить обложку">🖼️</button>' +
-          '<button type="button" class="icon-btn" data-card-action="gameplay" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Скриншот геймплея">🎮</button>' +
-          '<button type="button" class="icon-btn" data-card-action="meta" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Платформа и год">📅</button>' +
-          '<button type="button" class="icon-btn" data-card-action="comment" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Заметка">💬</button>' +
-          '<button type="button" class="icon-btn" data-card-action="link" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Ссылка">🔗</button>' +
+          '<button type="button" class="icon-btn' + (hasNameData ? ' has-data' : '') + '" data-card-action="name" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Редактировать название">✏️</button>' +
+          '<button type="button" class="icon-btn' + (hasCoverData ? ' has-data' : '') + '" data-card-action="cover" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Заменить обложку">🖼️</button>' +
+          '<button type="button" class="icon-btn' + (hasGameplayData ? ' has-data' : '') + '" data-card-action="gameplay" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Скриншот геймплея">🎮</button>' +
+          '<button type="button" class="icon-btn' + (hasMetaData ? ' has-data' : '') + '" data-card-action="meta" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Платформа и год">📅</button>' +
+          '<button type="button" class="icon-btn' + (hasCommentData ? ' has-data' : '') + '" data-card-action="comment" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Заметка">💬</button>' +
+          '<button type="button" class="icon-btn' + (hasLinkData ? ' has-data' : '') + '" data-card-action="link" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Ссылка">🔗</button>' +
           '<button type="button" class="icon-btn" data-card-action="duplicate" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Дублировать в другой список">📋</button>' +
           '<button type="button" class="icon-btn danger-btn" data-card-action="delete" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Удалить игру">🗑️</button>' +
           '<button type="button" class="icon-btn check-btn" data-card-action="toggle" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Отметить пройденной">✓</button>' +
