@@ -1,7 +1,7 @@
 const CONFIG = {
   GITHUB_USER: 'MarDesign888',
   GITHUB_REPO: 'MyGamesListAI',
-  FILE_PATH: 'games.json',
+  FILE_PATH: 'games.json', 
   SGDB_PROXY_URL: 'https://mygameslistai.mario888.workers.dev'
 };
 
@@ -945,12 +945,6 @@ if (statusBackdrop && e.target === statusBackdrop) {
   return;
 }
   
-  const statusBackdrop = document.getElementById('statusModal');
-  if (statusBackdrop && e.target === statusBackdrop) {
-    closeStatusModal();
-    return;
-  }
-  
   const adminTabBtn = e.target.closest('button[data-admin-tab]');
   if (adminTabBtn) {
     switchAdminTab(adminTabBtn.getAttribute('data-admin-tab'));
@@ -978,12 +972,11 @@ if (statusBackdrop && e.target === statusBackdrop) {
     else if (action === 'delete-tab') deleteCurrentTab();
     else if (action === 'scroll-top') scrollToTop();
     else if (action === 'close-duplicate-modal') closeDuplicateModal();
-    else if (action === 'close-status-modal') closeStatusModal();
-    else if (action === 'confirm-status') confirmGameStatus();
     else if (action === 'confirm-duplicate') confirmDuplicateGame();
-    lse if (action === 'close-status-modal') closeStatusModal();
+    else if (action === 'close-status-modal') closeStatusModal();
     return;
   }
+
 
 const statusChoiceBtn = e.target.closest('button[data-status-choice]');
 if (statusChoiceBtn) {
@@ -1181,13 +1174,17 @@ function toggleGame(tabId, idx) {
   const game = tab.games[idx];
   const modal = document.getElementById('statusModal');
   const nameEl = document.getElementById('statusGameName');
-  const selectEl = document.getElementById('statusSelectInput');
 
-  if (!modal || !selectEl) return;
+  if (!modal) return;
 
   statusContext = { tabId, idx };
   if (nameEl) nameEl.textContent = game.name;
-  selectEl.value = getGameStatus(game);
+
+  const currentStatus = getGameStatus(game);
+  modal.querySelectorAll('[data-status-choice]').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-status-choice') === currentStatus);
+  });
+
   modal.classList.add('open');
 }
 
@@ -1197,7 +1194,7 @@ function closeStatusModal() {
   statusContext = null;
 }
 
-async function confirmGameStatus() {
+async function applyStatusChoice(newStatus) {
   if (!statusContext) return;
 
   const { tabId, idx } = statusContext;
@@ -1207,16 +1204,15 @@ async function confirmGameStatus() {
     return;
   }
 
-  const selectEl = document.getElementById('statusSelectInput');
-  const newStatus = selectEl ? selectEl.value : '';
-
-  tab.games[idx].status = newStatus;
-  tab.games[idx].completed = newStatus === 'completed';
+  const normalized = newStatus === 'none' ? '' : (newStatus || '');
+  tab.games[idx].status = normalized;
+  tab.games[idx].completed = (normalized === 'completed');
 
   closeStatusModal();
   render();
   await saveData('Update status: ' + tab.games[idx].name);
 }
+
 
 
 async function editGameName(tabId, idx) {
