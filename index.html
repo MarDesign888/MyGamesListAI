@@ -711,16 +711,18 @@
       min-width: 24px;
     }
 
-    /* Подсветка кнопки светло-синим, если соответствующее поле заполнено */
+    /* Подсветка кнопок при наличии заполненных данных */
     .icon-btn.has-data {
-      background: rgba(102, 192, 244, 0.32);
-      border-color: rgba(102, 192, 244, 0.75);
+      background: rgba(102, 192, 244, 0.28);
+      border-color: rgba(102, 192, 244, 0.72);
       color: #ffffff;
-      box-shadow: 0 0 8px rgba(102, 192, 244, 0.25);
+      box-shadow: inset 0 0 6px rgba(102, 192, 244, 0.25);
     }
 
-    .icon-btn:hover {
+    .icon-btn:hover,
+    .icon-btn.has-data:hover {
       background: var(--steam-accent);
+      border-color: var(--steam-accent);
       color: #171a21;
     }
 
@@ -908,7 +910,7 @@
         <div class="admin-tab-pane" id="adminTabBg">
           <div class="hero-controls">
             <button type="button" class="primary-btn" data-action="edit-hero" title="Задать Hero-фон для текущей вкладки или общий">🖼️ Сменить фон</button>
-            <button type="button" data-action="edit-global-hero" title="Общий фон по умолчанию для вкладок без своего фона">🌐 Общий фон</button>
+            <button type="button" class="action-btn" data-action="edit-global-hero" title="Общий фон по умолчанию для вкладок без своего фона">🌐 Общий фон</button>
             <button type="button" class="danger-btn" data-action="clear-hero" title="Удалить фон текущей вкладки">✖ Сбросить фон вкладки</button>
             <div class="hero-control-group">
               <label for="heroOpacityRange">Яркость фона: <strong id="heroOpacityVal">42%</strong></label>
@@ -945,6 +947,7 @@
           <option value="year-asc">Год (сначала старые)</option>
         </select>
         <button type="button" class="icon-only-btn" id="copyTabLinkBtn" data-action="copy-tab-link" title="Скопировать ссылку на список">🔗</button>
+        <button type="button" class="icon-only-btn" id="downloadTabTxtBtn" data-action="download-tab-txt" title="Скачать список в TXT">📥</button>
       </div>
 
       <div class="toolbar-right" id="tabAdminControls" style="display: none;">

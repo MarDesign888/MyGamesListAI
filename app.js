@@ -125,6 +125,47 @@ function copyCurrentTabLink() {
   }
 }
 
+/* Скачивание текущего списка игр в формате .txt */
+function downloadCurrentTabTxt() {
+  const currentTab = appData.tabs.find(t => t.id === currentTabId);
+  if (!currentTab) {
+    alert('Сначала выберите список!');
+    return;
+  }
+
+  if (!Array.isArray(currentTab.games) || currentTab.games.length === 0) {
+    alert('В списке «' + currentTab.name + '» пока нет игр для скачивания.');
+    return;
+  }
+
+  try {
+    const lines = currentTab.games
+      .map(g => (g.name || '').trim())
+      .filter(Boolean);
+    const txtContent = lines.join('\r\n');
+
+    const safeFileName = (currentTab.name || 'games-list')
+      .replace(/[\\/:*?"<>|]/g, '_')
+      .trim() || 'games-list';
+
+    const blob = new Blob([txtContent], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.style.display = 'none';
+    a.href = url;
+    a.download = safeFileName + '.txt';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => {
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }, 1000);
+  } catch (err) {
+    console.error('Ошибка выгрузки списка в TXT:', err);
+    alert('Не удалось скачать список: ' + err.message);
+  }
+}
+
 async function loadData() {
   try {
     const url = 'https://api.github.com/repos/' + CONFIG.GITHUB_USER + '/' + CONFIG.GITHUB_REPO + '/contents/' + CONFIG.FILE_PATH + '?t=' + Date.now();
@@ -364,7 +405,7 @@ async function deleteNavLink(idx) {
   await saveData('Delete navigation link');
 }
 
-/* Статистика с дедупликацией игр по точному названию */
+/* Статистика с дедупликацией игр по точному названию (без слова «уникальных» в подписи) */
 function renderStats() {
   const uniqueGames = new Map();
   let rawTotal = 0;
@@ -560,21 +601,21 @@ function renderGrid() {
 
     let adminButtons = '';
     if (isAdmin()) {
-      const hasNameData = Boolean(game.name && game.name.trim());
-      const hasCoverData = Boolean(game.cover && game.cover.trim() && !game.cover.includes('placehold.co'));
+      const hasName = Boolean(game.name && game.name.trim());
+      const hasCover = Boolean(game.cover && game.cover.trim() && !game.cover.includes('placehold.co'));
       const hasGameplayData = Boolean(game.gameplay && game.gameplay.trim());
-      const hasMetaData = Boolean((game.platform && game.platform.trim()) || (game.year && String(game.year).trim()));
-      const hasCommentData = Boolean(game.comment && game.comment.trim());
-      const hasLinkData = Boolean(game.link && game.link.trim());
+      const hasMeta = Boolean((game.platform && game.platform.trim()) || (game.year && String(game.year).trim()));
+      const hasComment = Boolean(game.comment && game.comment.trim());
+      const hasLink = Boolean(game.link && game.link.trim());
 
       adminButtons =
         '<div class="actions">' +
-          '<button type="button" class="icon-btn' + (hasNameData ? ' has-data' : '') + '" data-card-action="name" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Редактировать название">✏️</button>' +
-          '<button type="button" class="icon-btn' + (hasCoverData ? ' has-data' : '') + '" data-card-action="cover" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Заменить обложку">🖼️</button>' +
+          '<button type="button" class="icon-btn' + (hasName ? ' has-data' : '') + '" data-card-action="name" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Редактировать название">✏️</button>' +
+          '<button type="button" class="icon-btn' + (hasCover ? ' has-data' : '') + '" data-card-action="cover" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Заменить обложку">🖼️</button>' +
           '<button type="button" class="icon-btn' + (hasGameplayData ? ' has-data' : '') + '" data-card-action="gameplay" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Скриншот геймплея">🎮</button>' +
-          '<button type="button" class="icon-btn' + (hasMetaData ? ' has-data' : '') + '" data-card-action="meta" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Платформа и год">📅</button>' +
-          '<button type="button" class="icon-btn' + (hasCommentData ? ' has-data' : '') + '" data-card-action="comment" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Заметка">💬</button>' +
-          '<button type="button" class="icon-btn' + (hasLinkData ? ' has-data' : '') + '" data-card-action="link" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Ссылка">🔗</button>' +
+          '<button type="button" class="icon-btn' + (hasMeta ? ' has-data' : '') + '" data-card-action="meta" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Платформа и год">📅</button>' +
+          '<button type="button" class="icon-btn' + (hasComment ? ' has-data' : '') + '" data-card-action="comment" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Заметка">💬</button>' +
+          '<button type="button" class="icon-btn' + (hasLink ? ' has-data' : '') + '" data-card-action="link" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Ссылка">🔗</button>' +
           '<button type="button" class="icon-btn" data-card-action="duplicate" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Дублировать в другой список">📋</button>' +
           '<button type="button" class="icon-btn danger-btn" data-card-action="delete" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Удалить игру">🗑️</button>' +
           '<button type="button" class="icon-btn check-btn" data-card-action="toggle" data-tab="' + escapeHtml(tabId) + '" data-idx="' + originalIndex + '" title="Отметить пройденной">✓</button>' +
@@ -887,6 +928,7 @@ document.addEventListener('click', (e) => {
     else if (action === 'edit-global-hero') editGlobalHeroBackground();
     else if (action === 'clear-hero') clearCurrentHeroBackground();
     else if (action === 'copy-tab-link') copyCurrentTabLink();
+    else if (action === 'download-tab-txt') downloadCurrentTabTxt();
     else if (action === 'move-tab-left') moveTab(-1);
     else if (action === 'move-tab-right') moveTab(1);
     else if (action === 'rename-tab') renameCurrentTab();
