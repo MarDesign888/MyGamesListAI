@@ -462,7 +462,8 @@
           "year": "1987",
           "platform": "Nes",
           "comment": "",
-          "completed": true
+          "completed": true,
+          "gameplay": "https://i.ytimg.com/vi/dNppLRtjgMg/hqdefault.jpg"
         },
         {
           "name": "Prince of Persia",
