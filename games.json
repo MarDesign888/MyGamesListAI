@@ -2941,7 +2941,8 @@
           "year": "2017",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/store/software/switch/70010000003813/9c009919d4f2db2b23b44728d5b29ca95726d006429da37483998632459a7815"
         },
         {
           "name": "Мальчик-монстр и Проклятое Королевство",
