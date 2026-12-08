@@ -4622,8 +4622,8 @@
           "platform": "Joseph",
           "comment": "Концовок пройдено 1/2 (осн)\r\n \r\nОсновная(каноничная) концовка.\r\nАльтернативная концовка",
           "link": "",
-          "completed": false,
-          "status": ""
+          "completed": true,
+          "status": "completed"
         },
         {
           "name": "Ori and the Will of the Wisps",
