@@ -353,7 +353,8 @@
           "year": "",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "status": "replay"
         },
         {
           "name": "MetalMech: Man & Machine",
