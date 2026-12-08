@@ -491,7 +491,8 @@
           "name": "Dune: The Battle for Arrakis",
           "cover": "https://cdn2.steamgriddb.com/grid/4774165006b1b56612265a02b527a12d.png",
           "completed": false,
-          "comment": "2 фракции оставались, синие вроде прошел"
+          "comment": "2 фракции оставались, синие вроде прошел",
+          "status": "replay"
         },
         {
           "name": "Road Rash 3",
