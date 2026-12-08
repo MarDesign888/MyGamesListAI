@@ -2958,7 +2958,8 @@
           "year": "2024",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://www.film.ru/sites/default/files/images/3(232).jpg"
         },
         {
           "name": "Nine Sols",
