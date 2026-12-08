@@ -2919,7 +2919,8 @@
           "year": "2014",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://chameleon-games.ru/images/cms/data/img_product/this_war_of_mine/this_war_of_mine_screenshot_4.webp"
         },
         {
           "name": "Toonstruck",
@@ -3957,7 +3958,8 @@
           "year": "2014",
           "platform": "Семейная группа",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://chameleon-games.ru/images/cms/data/img_product/this_war_of_mine/this_war_of_mine_screenshot_4.webp"
         },
         {
           "name": "Tom Clancy's Rainbow Six® Vegas",
