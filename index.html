@@ -837,17 +837,29 @@
       margin-top: 4px;
     }
 
-    .status-options-grid {
-      display: flex;
-      flex-direction: column;
+ .status-options-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
       gap: 8px;
+    }
+
+    .status-options-grid .status-choice-btn:nth-child(1),
+    .status-options-grid .status-choice-btn:nth-child(2) {
+      grid-column: span 3;
+    }
+
+    .status-options-grid .status-choice-btn:nth-child(3),
+    .status-options-grid .status-choice-btn:nth-child(4),
+    .status-options-grid .status-choice-btn:nth-child(5) {
+      grid-column: span 2;
     }
 
     .status-choice-btn {
       width: 100%;
-      justify-content: flex-start;
-      padding: 10px 14px;
-      font-size: 13.5px;
+      justify-content: center;
+      text-align: center;
+      padding: 10px 8px;
+      font-size: 13px;
       font-weight: 600;
       background: rgba(14, 20, 27, 0.85);
       border: 1px solid var(--steam-border);
