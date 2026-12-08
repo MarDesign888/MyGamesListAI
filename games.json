@@ -2799,7 +2799,8 @@
           "year": "2018",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "status": "replay"
         },
         {
           "name": "Серия Styx",
