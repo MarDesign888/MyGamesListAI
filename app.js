@@ -4,7 +4,7 @@ const CONFIG = {
   FILE_PATH: 'games.json', 
   SGDB_PROXY_URL: 'https://mygameslistai.mario888.workers.dev'
 };
-  
+   
 let appData = {
   tabs: [],
   navLinks: [],
@@ -592,7 +592,7 @@ function renderGrid() {
     const isCompleted = gameStatus === 'completed';
     card.className = 'card' + (isCompleted ? ' completed' : '');
 
-    const hasGameplay = Boolean(!isCompleted && game.gameplay && game.gameplay.trim());
+    const hasGameplay = Boolean(game.gameplay && game.gameplay.trim());
 
     const statusBadgeMap = {
       completed: '<div class="completed-badge">✓ ПРОЙДЕНО</div>',
