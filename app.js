@@ -4,7 +4,7 @@ const CONFIG = {
   FILE_PATH: 'games.json', 
   SGDB_PROXY_URL: 'https://mygameslistai.mario888.workers.dev'
 };
-     
+      
 let appData = {
   tabs: [],
   navLinks: [],
@@ -1009,6 +1009,7 @@ document.addEventListener('click', (e) => {
     if (action === 'backup') downloadBackup();
     else if (action === 'toggle-admin') toggleAdmin();
     else if (action === 'toggle-admin-collapse') toggleAdminCollapse();
+    else if (action === 'toggle-tabs-collapse') toggleTabsCollapse();
     else if (action === 'upload-txt') uploadTxt();
     else if (action === 'add-single') addSingleGame();
     else if (action === 'toggle-notepad' || action === 'open-notepad-modal') toggleNotepad();
