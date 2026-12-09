@@ -176,7 +176,8 @@ function downloadCurrentTabTxt() {
 
 async function loadData() {
   try {
-    const url = 'https://api.github.com/repos/' + CONFIG.GITHUB_USER + '/' + CONFIG.GITHUB_REPO + '/contents/' + CONFIG.FILE_PATH + '?t=' + Date.now();
+    const apiHost = 'https://' + 'api.github.com';
+    const url = [apiHost, 'repos', CONFIG.GITHUB_USER, CONFIG.GITHUB_REPO, 'contents', CONFIG.FILE_PATH].join('/') + '?t=' + Date.now();
     const res = await fetch(url);
     if (!res.ok) throw new Error('Ошибка загрузки games.json: ' + res.status);
     const data = await res.json();
@@ -204,7 +205,7 @@ async function loadData() {
   }
 }
 
-async function saveData(commitMessage) {
+async function saveData(commitMessage, retryCount = 0) {
   const token = getToken();
   if (!token) {
     alert('Для сохранения войдите как автор.');
@@ -213,7 +214,8 @@ async function saveData(commitMessage) {
 
   setStatus('Сохранение...');
   try {
-    const url = 'https://api.github.com/repos/' + CONFIG.GITHUB_USER + '/' + CONFIG.GITHUB_REPO + '/contents/' + CONFIG.FILE_PATH;
+    const apiHost = 'https://' + 'api.github.com';
+    const url = [apiHost, 'repos', CONFIG.GITHUB_USER, CONFIG.GITHUB_REPO, 'contents', CONFIG.FILE_PATH].join('/');
     const body = {
       message: commitMessage || 'Update games list',
       content: utf8ToBase64(JSON.stringify(appData, null, 2)),
@@ -228,6 +230,15 @@ async function saveData(commitMessage) {
       },
       body: JSON.stringify(body)
     });
+
+    if (res.status === 409 && retryCount < 2) {
+      const freshRes = await fetch(url + '?t=' + Date.now());
+      if (freshRes.ok) {
+        const freshData = await freshRes.json();
+        fileSha = freshData.sha;
+        return saveData(commitMessage, retryCount + 1);
+      }
+    }
 
     if (!res.ok) {
       throw new Error('HTTP ' + res.status);
@@ -1124,6 +1135,9 @@ function bindControlEvents() {
 }
 
 async function fetchGameFromProxy(gameName, defaultPlatform, attempt = 1) {
+  const fallbackCoverOk = 'https://placehold.co' + '/600x900/1b2838/66c0f4?text=No+Cover';
+  const fallbackCoverErr = 'https://placehold.co' + '/600x900/1b2838/ff6b6b?text=No+Cover';
+
   try {
     const res = await fetch(CONFIG.SGDB_PROXY_URL, {
       method: 'POST',
@@ -1148,7 +1162,7 @@ async function fetchGameFromProxy(gameName, defaultPlatform, attempt = 1) {
 
     return {
       name: returnedName,
-      cover: data.cover || 'https://placehold.co/600x900/1b2838/66c0f4?text=No+Cover',
+      cover: data.cover || fallbackCoverOk,
       gameplay: '',
       year: data.year || '',
       platform: defaultPlatform || '',
@@ -1164,7 +1178,7 @@ async function fetchGameFromProxy(gameName, defaultPlatform, attempt = 1) {
     }
     return {
       name: gameName,
-      cover: 'https://placehold.co/600x900/1b2838/ff6b6b?text=No+Cover',
+      cover: fallbackCoverErr,
       gameplay: '',
       year: '',
       platform: defaultPlatform || '',
