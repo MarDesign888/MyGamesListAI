@@ -4,7 +4,7 @@ const CONFIG = {
   FILE_PATH: 'games.json', 
   SGDB_PROXY_URL: 'https://mygameslistai.mario888.workers.dev'
 };
-   
+  
 let appData = {
   tabs: [],
   navLinks: [],
@@ -422,7 +422,6 @@ function renderStats() {
       if (!key) return;
       const prev = uniqueGames.get(key) || false;
       uniqueGames.set(key, prev || getGameStatus(g) === 'completed');
-
     });
   });
 
@@ -553,13 +552,12 @@ function renderGrid() {
   }
 
   items = items.filter(({ game }) => {
-       const st = getGameStatus(game);
+    const st = getGameStatus(game);
     if (filterVal === 'completed' && st !== 'completed') return false;
     if (filterVal === 'uncompleted' && st === 'completed') return false;
     if (filterVal === 'replay' && st !== 'replay') return false;
     if (filterVal === 'dropped' && st !== 'dropped') return false;
     if ((filterVal === 'planned' || filterVal === 'planned_no') && st !== 'planned' && st !== 'planned_no') return false;
-
 
     if (searchQuery) {
       const hay = [game.name, game.comment, game.platform, game.year].filter(Boolean).join(' ').toLowerCase();
@@ -602,7 +600,6 @@ function renderGrid() {
       dropped: '<div class="completed-badge status-dropped">⛔ ДРОПНУТО</div>',
       planned: '<div class="completed-badge status-planned">🚫 НЕ ПЛАНИРУЕТСЯ</div>',
       planned_no: '<div class="completed-badge status-planned">🚫 НЕ ПЛАНИРУЕТСЯ</div>'
-
     };
     const statusBadgeHtml = statusBadgeMap[gameStatus] || '';
 
@@ -781,7 +778,7 @@ async function createListFromNotepad() {
     return;
   }
 
- if (submitBtn) submitBtn.disabled = true;
+  if (submitBtn) submitBtn.disabled = true;
 
   try {
     const games = [];
@@ -793,7 +790,6 @@ async function createListFromNotepad() {
         await new Promise(resolve => setTimeout(resolve, 250));
       }
     }
-
 
     const newTab = {
       id: 'tab_' + Date.now(),
@@ -880,11 +876,10 @@ async function confirmDuplicateGame() {
   }
 
   const clonedGame = JSON.parse(JSON.stringify(sourceTab.games[idx]));
-if (resetCheck && resetCheck.checked) {
-  clonedGame.completed = false;
-  clonedGame.status = 'none';
-}
-
+  if (resetCheck && resetCheck.checked) {
+    clonedGame.completed = false;
+    clonedGame.status = 'none';
+  }
 
   targetTab.games.push(clonedGame);
   closeDuplicateModal();
@@ -946,11 +941,11 @@ document.addEventListener('click', (e) => {
     return;
   }
 
-const statusBackdrop = document.getElementById('statusModal');
-if (statusBackdrop && e.target === statusBackdrop) {
-  closeStatusModal();
-  return;
-}
+  const statusBackdrop = document.getElementById('statusModal');
+  if (statusBackdrop && e.target === statusBackdrop) {
+    closeStatusModal();
+    return;
+  }
   
   const adminTabBtn = e.target.closest('button[data-admin-tab]');
   if (adminTabBtn) {
@@ -984,13 +979,11 @@ if (statusBackdrop && e.target === statusBackdrop) {
     return;
   }
 
-
-const statusChoiceBtn = e.target.closest('button[data-set-status]');
-if (statusChoiceBtn) {
-  applyStatusChoice(statusChoiceBtn.getAttribute('data-set-status'));
-  return;
-}
-
+  const statusChoiceBtn = e.target.closest('button[data-set-status]');
+  if (statusChoiceBtn) {
+    applyStatusChoice(statusChoiceBtn.getAttribute('data-set-status'));
+    return;
+  }
   
   const navBtn = e.target.closest('button[data-nav-action]');
   if (navBtn) {
@@ -1088,7 +1081,7 @@ async function fetchGameFromProxy(gameName, defaultPlatform, attempt = 1) {
 
     return {
       name: returnedName,
-      cover: data.cover || 'https://placehold.co',
+      cover: data.cover || 'https://placehold.co/600x900/1b2838/66c0f4?text=No+Cover',
       gameplay: '',
       year: data.year || '',
       platform: defaultPlatform || '',
@@ -1104,7 +1097,7 @@ async function fetchGameFromProxy(gameName, defaultPlatform, attempt = 1) {
     }
     return {
       name: gameName,
-      cover: 'https://placehold.co',
+      cover: 'https://placehold.co/600x900/1b2838/ff6b6b?text=No+Cover',
       gameplay: '',
       year: '',
       platform: defaultPlatform || '',
@@ -1114,7 +1107,6 @@ async function fetchGameFromProxy(gameName, defaultPlatform, attempt = 1) {
     };
   }
 }
-
 
 async function uploadTxt() {
   const tabNameInput = document.getElementById('tabNameInput');
@@ -1143,7 +1135,6 @@ async function uploadTxt() {
       await new Promise(resolve => setTimeout(resolve, 250));
     }
   }
-
 
   const newTab = {
     id: 'tab_' + Date.now(),
@@ -1211,7 +1202,7 @@ function toggleGame(tabId, idx) {
   statusContext = { tabId, idx };
   if (nameEl) nameEl.textContent = game.name;
 
- const currentStatus = getGameStatus(game) || 'none';
+  const currentStatus = getGameStatus(game) || 'none';
   modal.querySelectorAll('[data-set-status]').forEach(btn => {
     btn.classList.toggle('active', btn.getAttribute('data-set-status') === currentStatus);
   });
@@ -1243,8 +1234,6 @@ async function applyStatusChoice(newStatus) {
   render();
   await saveData('Update status: ' + tab.games[idx].name);
 }
-
-
 
 async function editGameName(tabId, idx) {
   const tab = appData.tabs.find(t => t.id === tabId);
