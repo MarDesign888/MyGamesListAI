@@ -486,7 +486,8 @@
           "year": "1985",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://nesroms.ru/wp-content/uploads/2022/05/Choujikuu-Yousai-Macross-J-TRus1.0-PSCD-15.03.2017-screenshot.png"
         },
         {
           "name": "Hello Kitty World",
