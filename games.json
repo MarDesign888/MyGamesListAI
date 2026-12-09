@@ -1672,7 +1672,8 @@
           "platform": "PS4",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": true,
+          "status": "completed"
         }
       ],
       "name": "Экс PS",
