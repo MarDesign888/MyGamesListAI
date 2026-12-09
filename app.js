@@ -4,7 +4,7 @@ const CONFIG = {
   FILE_PATH: 'games.json', 
   SGDB_PROXY_URL: 'https://mygameslistai.mario888.workers.dev'
 };
-
+ 
 let appData = {
   tabs: [],
   navLinks: [],
@@ -1059,7 +1059,7 @@ function bindControlEvents() {
   window.addEventListener('scroll', handleScrollTopVisibility, { passive: true });
 }
 
-async function fetchGameFromProxy(gameName, defaultPlatform) {
+async function fetchGameFromProxy(gameName, defaultPlatform, attempt = 1) {
   try {
     const res = await fetch(CONFIG.SGDB_PROXY_URL, {
       method: 'POST',
@@ -1067,10 +1067,24 @@ async function fetchGameFromProxy(gameName, defaultPlatform) {
       body: JSON.stringify({ gameName })
     });
     if (!res.ok) throw new Error('Proxy HTTP ' + res.status);
-    const data = await res.json();
+
+    const rawText = await res.text();
+    if (!rawText || !rawText.trim()) throw new Error('Empty worker response');
+
+    const data = JSON.parse(rawText);
+    const returnedName = (data.name || '').trim();
+    const isWorkerError =
+      !returnedName ||
+      returnedName.toLowerCase().startsWith('ошибка:') ||
+      (data.cover && data.cover.includes('Worker+Error'));
+
+    if (isWorkerError) {
+      throw new Error(returnedName || 'Worker returned error payload');
+    }
+
     return {
-      name: data.name || gameName,
-      cover: data.cover || 'https://placehold.co/600x900/1b2838/66c0f4?text=No+Cover',
+      name: returnedName,
+      cover: data.cover || 'https://placehold.co',
       gameplay: '',
       year: data.year || '',
       platform: defaultPlatform || '',
@@ -1079,10 +1093,14 @@ async function fetchGameFromProxy(gameName, defaultPlatform) {
       completed: false
     };
   } catch (err) {
-    console.error(err);
+    console.warn('Попытка ' + attempt + ' не удалась для «' + gameName + '»:', err.message);
+    if (attempt < 2) {
+      await new Promise(resolve => setTimeout(resolve, 600));
+      return fetchGameFromProxy(gameName, defaultPlatform, attempt + 1);
+    }
     return {
       name: gameName,
-      cover: 'https://placehold.co/600x900/1b2838/ff6b6b?text=Error',
+      cover: 'https://placehold.co',
       gameplay: '',
       year: '',
       platform: defaultPlatform || '',
@@ -1092,6 +1110,7 @@ async function fetchGameFromProxy(gameName, defaultPlatform) {
     };
   }
 }
+
 
 async function uploadTxt() {
   const tabNameInput = document.getElementById('tabNameInput');
