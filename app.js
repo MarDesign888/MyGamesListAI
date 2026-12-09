@@ -4,7 +4,7 @@ const CONFIG = {
   FILE_PATH: 'games.json', 
   SGDB_PROXY_URL: 'https://mygameslistai.mario888.workers.dev'
 };
-  
+   
 let appData = {
   tabs: [],
   navLinks: [],
@@ -1038,6 +1038,7 @@ document.addEventListener('click', (e) => {
     else if (action === 'move-tab-right') moveTab(1);
     else if (action === 'rename-tab') renameCurrentTab();
     else if (action === 'delete-tab') deleteCurrentTab();
+    else if (action === 'sync-tab-images' && typeof syncCurrentTabImages === 'function') syncCurrentTabImages();
     else if (action === 'scroll-top') scrollToTop();
     else if (action === 'close-duplicate-modal') closeDuplicateModal();
     else if (action === 'confirm-duplicate') confirmDuplicateGame();
