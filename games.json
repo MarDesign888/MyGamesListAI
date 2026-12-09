@@ -296,7 +296,8 @@
           "year": "1992",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://i.ytimg.com/vi/uTbUyYS0zvc/maxresdefault.jpg"
         },
         {
           "name": "Metroid",
