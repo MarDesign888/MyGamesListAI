@@ -1624,7 +1624,8 @@
           "year": "2001",
           "platform": "Only PS",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://avatars.mds.yandex.net/i?id=7d51580b8317f981b105e724d6ac0bd6f80de381-9147032-images-thumbs&n=13"
         },
         {
           "name": "Batman & Robin PS1",
