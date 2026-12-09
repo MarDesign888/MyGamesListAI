@@ -1592,7 +1592,8 @@
           "year": "2004",
           "platform": "Only PS",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://i.ytimg.com/vi/A-dEtT9K4HY/maxresdefault.jpg"
         },
         {
           "name": "Kingdom Hearts II PS2",
