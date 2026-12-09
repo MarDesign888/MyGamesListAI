@@ -1735,7 +1735,7 @@
         {
           "name": "Paper Mario: The Origami King",
           "cover": "img/cover/paper-mario-the-origami-king-dca7a3.webp",
-          "gameplay": "https://i.ytimg.com/vi/vgcNbf3tAjM/maxresdefault.jpg",
+          "gameplay": "img/gameplay/paper-mario-the-origami-king-a19e33.webp",
           "year": "2020",
           "platform": "NS",
           "comment": "",
@@ -1754,7 +1754,7 @@
         },
         {
           "name": "Donkey Kong Bananza",
-          "cover": "https://avatars.mds.yandex.net/get-mpic/11375416/2a00000199dd447f6ac100bd5a93b8f3b8c9/orig",
+          "cover": "img/cover/donkey-kong-bananza-c201ed.webp",
           "gameplay": "img/gameplay/donkey-kong-bananza-470886.webp",
           "year": "2025",
           "platform": "NS",
