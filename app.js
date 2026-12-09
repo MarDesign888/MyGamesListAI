@@ -973,6 +973,7 @@ document.addEventListener('click', (e) => {
     const action = actionBtn.getAttribute('data-action');
     if (action === 'backup') downloadBackup();
     else if (action === 'toggle-admin') toggleAdmin();
+    else if (action === 'toggle-admin-collapse') toggleAdminCollapse();
     else if (action === 'upload-txt') uploadTxt();
     else if (action === 'add-single') addSingleGame();
     else if (action === 'toggle-notepad' || action === 'open-notepad-modal') toggleNotepad();
