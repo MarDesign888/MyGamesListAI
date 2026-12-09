@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="ru">  
-<head>
+<head> 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MY LIST TRACKER</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>">
   <style>
-    :root {
+   :root { 
       --steam-bg: #1b2838;
       --steam-bg-dark: #171a21;
       --steam-card: #16202d;
@@ -1092,12 +1092,14 @@
         <button type="button" class="icon-only-btn" id="downloadTabTxtBtn" data-action="download-tab-txt" title="Скачать список в TXT">📥</button>
       </div>
 
-      <div class="toolbar-right" id="tabAdminControls" style="display: none;">
-        <button type="button" class="icon-only-btn" data-action="move-tab-left" title="Переместить список влево">◀</button>
-        <button type="button" class="icon-only-btn" data-action="move-tab-right" title="Переместить список вправо">▶</button>
-        <button type="button" data-action="rename-tab">✏️ Переименовать список</button>
-        <button type="button" class="danger-btn" data-action="delete-tab">🗑️ Удалить список</button>
-      </div>
+   <div class="toolbar-right" id="tabAdminControls" style="display: none;">
+     <button type="button" class="primary-btn" id="syncTabImagesBtn" data-action="sync-tab-images" title="Скачать обложки, геймплей и фон текущего списка в репозиторий (WebP)">📥 На сервер</button>
+     <button type="button" class="icon-only-btn" data-action="move-tab-left" title="Переместить список влево">◀</button>
+     <button type="button" class="icon-only-btn" data-action="move-tab-right" title="Переместить список вправо">▶</button>
+     <button type="button" data-action="rename-tab">✏️ Переименовать список</button>
+     <button type="button" class="danger-btn" data-action="delete-tab">🗑️ Удалить список</button>
+   </div>
+
     </div>
 
     <div class="grid" id="gamesGrid"></div>
