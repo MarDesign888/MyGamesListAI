@@ -12,7 +12,7 @@ let appData = {
   heroOpacity: 0.42,
   heroHeight: 480
 };
-
+ 
 let currentTabId = null;
 let fileSha = null;
 let gameplayTimers = {};
@@ -440,7 +440,7 @@ function renderStats() {
   const barEl = document.getElementById('globalProgressFill');
 
   if (statsBar) {
-    statsBar.title = summaryText;
+    statsBar.removeAttribute('title');
   }
   if (textEl) {
     textEl.textContent = summaryText;
