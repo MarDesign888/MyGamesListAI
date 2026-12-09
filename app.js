@@ -4,7 +4,7 @@ const CONFIG = {
   FILE_PATH: 'games.json', 
   SGDB_PROXY_URL: 'https://mygameslistai.mario888.workers.dev'
 };
-    
+     
 let appData = {
   tabs: [],
   navLinks: [],
@@ -499,6 +499,30 @@ function ensureTabsContainer() {
   return container;
 }
 
+function isTabsCollapsed() {
+  return localStorage.getItem('tabs_bar_collapsed') === '1';
+}
+
+function toggleTabsCollapse() {
+  const nextState = !isTabsCollapsed();
+  localStorage.setItem('tabs_bar_collapsed', nextState ? '1' : '0');
+  renderTabsCollapseState();
+}
+
+function renderTabsCollapseState() {
+  const container = document.getElementById('tabsContainer');
+  const btn = document.getElementById('tabsCollapseBtn');
+  if (!container) return;
+
+  const collapsed = isTabsCollapsed();
+  container.classList.toggle('collapsed', collapsed);
+
+  if (btn) {
+    btn.textContent = collapsed ? '▼' : '▲';
+    btn.title = collapsed ? 'Показать все списки' : 'Свернуть списки в одну строку';
+  }
+}
+
 function renderTabs() {
   const container = ensureTabsContainer();
   if (!container) return;
@@ -517,7 +541,18 @@ function renderTabs() {
     });
     container.appendChild(btn);
   });
+
+  if (appData.tabs.length > 0) {
+    const collapseBtn = document.createElement('button');
+    collapseBtn.type = 'button';
+    collapseBtn.id = 'tabsCollapseBtn';
+    collapseBtn.className = 'tabs-collapse-btn';
+    collapseBtn.setAttribute('data-action', 'toggle-tabs-collapse');
+    container.appendChild(collapseBtn);
+    renderTabsCollapseState();
+  }
 }
+
 
 function renderGrid() {
   const grid = document.getElementById('gamesGrid');
