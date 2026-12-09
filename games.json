@@ -3981,8 +3981,8 @@
           "platform": "Ожидаемые игры",
           "comment": "",
           "link": "",
-          "completed": true,
-          "status": "completed"
+          "completed": false,
+          "status": ""
         },
         {
           "name": "Destroyed Aperture",
