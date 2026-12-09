@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">  
-<head> 
+<head>  
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MY LIST TRACKER</title>
@@ -278,6 +278,16 @@
     }
 
     .admin-panel.visible { display: flex; }
+
+.admin-panel.collapsed .admin-body {
+  display: none;
+}
+
+.admin-panel.collapsed .admin-header {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
 
     .admin-header {
       display: flex;
@@ -952,7 +962,9 @@
         </div>
         <div class="admin-header-right">
           <span class="status-text" id="statusMsg"></span>
-          <a href="https://www.steamgriddb.com/" target="_blank" rel="noopener noreferrer" class="btn">🖼️ Открыть SteamGridDB</a>
+               <a href="https://steamgriddb.com" target="_blank" rel="noopener noreferrer" class="btn">🖼️ Открыть SteamGridDB</a>
+               <button type="button" id="toggleAdminCollapseBtn" data-action="toggle-admin-collapse" title="Свернуть / развернуть настройки">▲ Свернуть</button>
+
         </div>
       </div>
 
