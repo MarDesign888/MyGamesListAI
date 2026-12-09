@@ -1663,6 +1663,16 @@
           "comment": "",
           "completed": false,
           "gameplay": "img/gameplay/skullmonkeys-61d501.webp"
+        },
+        {
+          "name": "Bloodborne",
+          "cover": "https://cdn2.steamgriddb.com/grid/021399af062379408df9c358a1a83cdb.png",
+          "gameplay": "",
+          "year": "2015",
+          "platform": "PS4",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ],
       "name": "Экс PS",
