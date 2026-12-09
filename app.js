@@ -4,7 +4,7 @@ const CONFIG = {
   FILE_PATH: 'games.json', 
   SGDB_PROXY_URL: 'https://mygameslistai.mario888.workers.dev'
 };
-   
+    
 let appData = {
   tabs: [],
   navLinks: [],
@@ -17,6 +17,7 @@ let currentTabId = null;
 let fileSha = null;
 let gameplayTimers = {};
 let activeAdminTab = 'lists';
+let isAdminCollapsed = false;
 let duplicateContext = null;
 let statusContext = null;
 
@@ -244,6 +245,20 @@ async function saveData(commitMessage) {
     return false;
   }
 }
+
+function toggleAdminCollapse() {
+  isAdminCollapsed = !isAdminCollapsed;
+  const adminPanel = document.getElementById('adminPanel');
+  const btn = document.getElementById('toggleAdminCollapseBtn');
+  if (adminPanel) {
+    adminPanel.classList.toggle('collapsed', isAdminCollapsed);
+  }
+  if (btn) {
+    btn.textContent = isAdminCollapsed ? '▼ Развернуть' : '▲ Свернуть';
+  }
+}
+
+
 
 /* Управление табами панели настроек */
 function switchAdminTab(tabName) {
