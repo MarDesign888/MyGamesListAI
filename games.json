@@ -1632,7 +1632,8 @@
           "year": "1998",
           "platform": "Only PS",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://i.ytimg.com/vi/jKmq0Uzs20U/maxresdefault.jpg"
         },
         {
           "name": "Batman: Gotham City Racer",
