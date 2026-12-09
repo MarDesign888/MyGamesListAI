@@ -545,21 +545,66 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
+      gap: 8px;
+      flex-wrap: nowrap;
       background: rgba(23, 26, 33, 0.75);
-      padding: 10px 14px;
+      padding: 8px 10px;
       border-radius: 6px;
       border: 1px solid var(--steam-border);
       margin-bottom: 20px;
     }
 
-    .toolbar-left, .toolbar-right {
+    .toolbar-left {
       display: flex;
       align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
+      gap: 6px;
+      flex-wrap: nowrap;
+      flex: 1;
+      min-width: 0;
     }
+
+    .toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: nowrap;
+      flex-shrink: 0;
+    }
+
+    #searchInput {
+      flex: 1 1 130px;
+      min-width: 110px;
+      max-width: 240px;
+    }
+
+    .toolbar .checkbox-label {
+      white-space: nowrap;
+      font-size: 12.5px;
+    }
+
+    .toolbar select,
+    .toolbar button {
+      padding: 6px 9px;
+      font-size: 12.5px;
+      white-space: nowrap;
+    }
+
+    .toolbar .icon-only-btn {
+      padding: 6px 8px;
+      min-width: 30px;
+    }
+
+    @media (max-width: 1180px) {
+      .toolbar,
+      .toolbar-left,
+      .toolbar-right {
+        flex-wrap: wrap;
+      }
+      #searchInput {
+        max-width: none;
+      }
+    }
+
 
     .icon-only-btn {
       padding: 7px 10px;
@@ -1068,7 +1113,8 @@
 
     <div class="toolbar">
       <div class="toolbar-left">
-        <input type="text" id="searchInput" placeholder="🔍 Поиск по названию, заметке, платформе..." style="width: 280px;">
+                <input type="text" id="searchInput" placeholder="🔍 Поиск по названию, заметке, платформе...">
+
         <label class="checkbox-label">
           <input type="checkbox" id="globalSearchCheck"> По всем спискам
         </label>
