@@ -4961,6 +4961,14 @@
           "comment": "",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Alien: Isolation",
+          "cover": "https://cdn2.steamgriddb.com/grid/f6e41e22343d0c35855db09b72beb515.png",
+          "year": "2014",
+          "platform": "Список M0lodec",
+          "comment": "",
+          "completed": true
         }
       ]
     }
