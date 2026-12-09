@@ -1754,8 +1754,8 @@
         },
         {
           "name": "Super Mario Bros. Wonder",
-          "cover": "https://avatars.mds.yandex.net/get-mpic/1865278/2a0000018bb09f6dbcba69edb608d0aebde2/orig",
-          "gameplay": "https://avatars.mds.yandex.net/i?id=9c37badf22f3ea56c946b822954fd9fc_l-5340221-images-thumbs&n=13",
+          "cover": "img/cover/super-mario-bros-wonder-d9f7f3.webp",
+          "gameplay": "img/gameplay/super-mario-bros-wonder-1f2f80.webp",
           "year": "2023",
           "platform": "NS",
           "comment": "",
@@ -1764,8 +1764,8 @@
         },
         {
           "name": "Donkey Kong Bananza",
-          "cover": "https://ir.ozone.ru/s3/multimedia-1-0/9817138584.jpg",
-          "gameplay": "https://ru5-files.vgtimes.ru/gallery/thumb/206681/7178837097_nintendoswitch2_donkeykongbananza_scrn_0.webp",
+          "cover": "img/cover/donkey-kong-bananza-a484ce.webp",
+          "gameplay": "img/gameplay/donkey-kong-bananza-470886.webp",
           "year": "2025",
           "platform": "NS",
           "comment": "",
