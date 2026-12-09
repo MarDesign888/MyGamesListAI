@@ -1640,7 +1640,8 @@
           "year": "",
           "platform": "Only PS",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://i.ytimg.com/vi/VjB4W7f2_2Y/maxresdefault.jpg"
         },
         {
           "name": "Twisted Metal III",
