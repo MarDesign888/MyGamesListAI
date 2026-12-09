@@ -46,37 +46,50 @@ function isRemoteConvertibleUrl(url) {
 }
 
 async function fetchImageBlobUrlViaProxy(imageUrl) {
-  // 1. Основной способ: через наш Cloudflare Worker
-  try {
-    const res = await fetch(CONFIG.SGDB_PROXY_URL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ imageUrl: imageUrl })
-    });
-    if (res.ok) {
-      const contentType = res.headers.get('Content-Type') || '';
-      if (!contentType.includes('application/json')) {
-        const blob = await res.blob();
-        if (blob && blob.size > 0) {
-          return URL.createObjectURL(blob);
-        }
+  const candidates = [
+    // 1. Основной: через наш Cloudflare Worker
+    async () => {
+      const res = await fetch(CONFIG.SGDB_PROXY_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ imageUrl: imageUrl })
+      });
+      if (!res.ok) throw new Error('Worker HTTP ' + res.status);
+      const ct = res.headers.get('Content-Type') || '';
+      if (ct.includes('application/json')) {
+        const errData = await res.json();
+        throw new Error(errData.error || 'Worker JSON error');
       }
+      return await res.blob();
+    },
+    // 2. Запасной 1: CodeTabs Proxy (бесплатный, без ключа)
+    async () => {
+      const proxyUrl = 'https://api.codetabs.com/v1/proxy/?quest=' + encodeURIComponent(imageUrl);
+      const res = await fetch(proxyUrl);
+      if (!res.ok) throw new Error('CodeTabs HTTP ' + res.status);
+      return await res.blob();
+    },
+    // 3. Запасной 2: AllOrigins Raw (бесплатный, без ключа)
+    async () => {
+      const proxyUrl = 'https://api.allorigins.win/raw?url=' + encodeURIComponent(imageUrl);
+      const res = await fetch(proxyUrl);
+      if (!res.ok) throw new Error('AllOrigins HTTP ' + res.status);
+      return await res.blob();
     }
-  } catch (e) {
-    // Переходим к запасному каналу
-  }
+  ];
 
-  // 2. Запасной способ: через публичный CORS-прокси (если сайт вернул 502 на IP Cloudflare)
-  const fallbackProxyUrl = 'https://corsproxy.io/?url=' + encodeURIComponent(imageUrl);
-  const fallbackRes = await fetch(fallbackProxyUrl);
-  if (!fallbackRes.ok) {
-    throw new Error('HTTP ' + fallbackRes.status);
+  let lastErr = new Error('Не удалось скачать изображение');
+  for (let i = 0; i < candidates.length; i++) {
+    try {
+      const blob = await candidates[i]();
+      if (blob && blob.size > 0 && !blob.type.includes('text/html')) {
+        return URL.createObjectURL(blob);
+      }
+    } catch (err) {
+      lastErr = err;
+    }
   }
-  const fallbackBlob = await fallbackRes.blob();
-  if (!fallbackBlob || fallbackBlob.size === 0) {
-    throw new Error('Пустой файл изображения');
-  }
-  return URL.createObjectURL(fallbackBlob);
+  throw lastErr;
 }
 
 function convertObjectUrlToWebpBase64(objectUrl, targetWidth, targetHeight, quality = 0.85) {
@@ -187,6 +200,18 @@ async function syncCurrentTabImages() {
       height: 620,
       targetPath: 'img/hero/' + slugifyMediaName(currentTab.name) + '-' + shortMediaHash(currentTab.id + currentTab.heroBg) + '.webp',
       apply: (newPath) => { currentTab.heroBg = newPath; }
+    });
+  }
+
+  if (isRemoteConvertibleUrl(appData.heroBg)) {
+    tasks.push({
+      type: 'hero',
+      label: 'Общий Hero-фон сайта',
+      sourceUrl: appData.heroBg.trim(),
+      width: 1920,
+      height: 620,
+      targetPath: 'img/hero/global-hero-' + shortMediaHash(appData.heroBg) + '.webp',
+      apply: (newPath) => { appData.heroBg = newPath; }
     });
   }
 
