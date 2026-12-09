@@ -4,7 +4,7 @@ const CONFIG = {
   FILE_PATH: 'games.json', 
   SGDB_PROXY_URL: 'https://mygameslistai.mario888.workers.dev'
 };
-      
+       
 let appData = {
   tabs: [],
   navLinks: [],
@@ -1106,6 +1106,17 @@ function bindControlEvents() {
   if (heightRange) heightRange.addEventListener('input', updateHeroSettings);
 
   window.addEventListener('scroll', handleScrollTopVisibility, { passive: true });
+  
+    const tabsContainer = document.getElementById('tabsContainer');
+  if (tabsContainer) {
+    tabsContainer.addEventListener('wheel', (e) => {
+      if (isTabsCollapsed && Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+        e.preventDefault();
+        tabsContainer.scrollLeft += e.deltaY;
+      }
+    }, { passive: false });
+  }
+
 }
 
 async function fetchGameFromProxy(gameName, defaultPlatform, attempt = 1) {
