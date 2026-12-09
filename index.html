@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MY LIST TRACKER</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>">
-  <style>
+  <style> 
     :root {
       --steam-bg: #1b2838;
       --steam-bg-dark: #171a21;
@@ -457,14 +457,50 @@
     }
 
     /* Вкладки списков */
+    /* Вкладки списков */
     .tabs {
+      position: relative;
       display: flex;
+      align-items: center;
       gap: 6px;
       flex-wrap: wrap;
       margin-bottom: 14px;
       border-bottom: 2px solid var(--steam-border);
       padding-bottom: 8px;
+      padding-right: 32px;
     }
+
+    .tabs.collapsed {
+      flex-wrap: nowrap;
+      overflow: hidden;
+    }
+
+    .tabs.collapsed .tab {
+      flex-shrink: 0;
+    }
+
+    .tabs-collapse-btn {
+      position: absolute;
+      right: 0;
+      top: 4px;
+      background: transparent;
+      border: none;
+      color: var(--steam-accent);
+      padding: 4px 6px;
+      font-size: 13px;
+      line-height: 1;
+      cursor: pointer;
+      opacity: 0.8;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+
+    .tabs-collapse-btn:hover {
+      background: transparent;
+      border: none;
+      color: #ffffff;
+      opacity: 1;
+    }
+
 
     .tab {
       background: rgba(42, 71, 94, 0.45);
