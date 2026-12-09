@@ -1093,7 +1093,8 @@
           "year": "1992",
           "platform": "Пк порты на андроид",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://images.stopgame.ru/screenshots/20624/final_fantasy_v-1.jpg"
         },
         {
           "name": "FINAL FANTASY VIII Remastered",
