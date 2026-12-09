@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MY LIST TRACKER</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>">
-  <style> 
+  <style>  
     :root {
       --steam-bg: #1b2838;
       --steam-bg-dark: #171a21;
@@ -1072,7 +1072,11 @@
       </div>
     </div>
 
-    <div class="tabs" id="tabsContainer"></div>
+   <div class="tabs-bar" id="tabsBar">
+  <div class="tabs" id="tabsContainer"></div>
+  <button type="button" class="tabs-collapse-btn" id="tabsCollapseBtn" data-action="toggle-tabs-collapse" title="Свернуть / развернуть списки">▲</button>
+</div>
+
 
     <div class="toolbar">
       <div class="toolbar-left">
