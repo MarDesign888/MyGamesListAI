@@ -513,7 +513,8 @@
           "year": "2008",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://img.gamepix.com/games/prince-of-persia/cover/prince-of-persia.png?w=1200&amp;ar=16:10"
         }
       ],
       "name": "NES",
