@@ -1154,18 +1154,15 @@
       }
     }
 
-    function updateNotepadLineCount() {
+       function updateNotepadLineCount() {
       var area = document.getElementById('notepadTextarea');
       var counter = document.getElementById('notepadLineCount');
       if (!area || !counter) return;
-      var lines = area.value.split('
-').map(function(l) { return l.trim(); }).filter(function(l) { return l.length > 0; });
+      var lines = area.value.split('\n').map(function(l) { return l.trim(); }).filter(function(l) { return l.length > 0; });
       counter.textContent = 'Строк: ' + lines.length;
     }
   </script>
   <script src="app.js"></script>
-<script src="sync-images.js"></script>
-</body>
-  
+  <script src="sync-images.js"></script>
 </body>
 </html>
