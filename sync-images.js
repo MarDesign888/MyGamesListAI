@@ -45,26 +45,28 @@ function isRemoteConvertibleUrl(url) {
   return true;
 }
 
-async function fetchImageDataUrlViaProxy(imageUrl) {
+async function fetchImageBlobUrlViaProxy(imageUrl) {
   const res = await fetch(CONFIG.SGDB_PROXY_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      action: 'fetchImage',
-      imageUrl: imageUrl
-    })
+    body: JSON.stringify({ imageUrl: imageUrl })
   });
   if (!res.ok) {
     throw new Error('Proxy HTTP ' + res.status);
   }
-  const data = await res.json();
-  if (!data.dataUrl) {
-    throw new Error(data.error || 'Не удалось получить изображение через воркер');
+  const contentType = res.headers.get('Content-Type') || '';
+  if (contentType.includes('application/json')) {
+    const errData = await res.json();
+    throw new Error(errData.error || 'Воркер вернул ошибку вместо картинки');
   }
-  return data.dataUrl;
+  const blob = await res.blob();
+  if (!blob || blob.size === 0) {
+    throw new Error('Получен пустой файл изображения');
+  }
+  return URL.createObjectURL(blob);
 }
 
-function convertDataUrlToWebpBase64(dataUrl, targetWidth, targetHeight, quality = 0.85) {
+function convertObjectUrlToWebpBase64(objectUrl, targetWidth, targetHeight, quality = 0.85) {
   return new Promise((resolve, reject) => {
     const img = new Image();
     img.onload = () => {
@@ -74,7 +76,6 @@ function convertDataUrlToWebpBase64(dataUrl, targetWidth, targetHeight, quality 
         canvas.height = targetHeight;
         const ctx = canvas.getContext('2d');
 
-        // Кроп по центру с сохранением пропорций (analog object-fit: cover)
         const srcRatio = img.width / img.height;
         const dstRatio = targetWidth / targetHeight;
         let sx = 0, sy = 0, sw = img.width, sh = img.height;
@@ -92,17 +93,23 @@ function convertDataUrlToWebpBase64(dataUrl, targetWidth, targetHeight, quality 
         ctx.drawImage(img, sx, sy, sw, sh, 0, 0, targetWidth, targetHeight);
 
         const webpDataUrl = canvas.toDataURL('image/webp', quality);
+        URL.revokeObjectURL(objectUrl);
+
         const commaIdx = webpDataUrl.indexOf(',');
         if (commaIdx === -1) {
           return reject(new Error('Ошибка кодирования WebP'));
         }
         resolve(webpDataUrl.slice(commaIdx + 1));
       } catch (err) {
+        URL.revokeObjectURL(objectUrl);
         reject(err);
       }
     };
-    img.onerror = () => reject(new Error('Не удалось декодировать изображение'));
-    img.src = dataUrl;
+    img.onerror = () => {
+      URL.revokeObjectURL(objectUrl);
+      reject(new Error('Не удалось декодировать изображение'));
+    };
+    img.src = objectUrl;
   });
 }
 
@@ -110,9 +117,8 @@ async function uploadMediaFileToGitHub(repoPath, base64Content, commitMessage) {
   const token = getToken();
   if (!token) throw new Error('Нет GitHub токена');
 
-  const apiUrl = 'https://api.github.com/repos/' + CONFIG.GITHUB_USER + '/' + CONFIG.GITHUB_REPO + '/contents/' + repoPath;
+  const apiUrl = 'https://github.com' + CONFIG.GITHUB_USER + '/' + CONFIG.GITHUB_REPO + '/contents/' + repoPath;
 
-  // Проверяем, существует ли уже файл, чтобы получить его sha при перезаписи
   let existingSha = null;
   const checkRes = await fetch(apiUrl + '?t=' + Date.now(), {
     headers: { 'Authorization': 'Bearer ' + token }
@@ -144,7 +150,7 @@ async function uploadMediaFileToGitHub(repoPath, base64Content, commitMessage) {
   }
 }
 
-async function syncCurrentTabMedia() {
+async function syncCurrentTabImages() {
   if (!isAdmin()) {
     alert('Войдите в режим автора, чтобы загружать картинки в репозиторий.');
     return;
@@ -156,7 +162,6 @@ async function syncCurrentTabMedia() {
     return;
   }
 
-  // Собираем очередь задач только для внешних ссылок текущего списка
   const tasks = [];
 
   if (isRemoteConvertibleUrl(currentTab.heroBg)) {
@@ -213,7 +218,7 @@ async function syncCurrentTabMedia() {
   );
   if (!ok) return;
 
-  const btn = document.getElementById('syncTabMediaBtn');
+  const btn = document.getElementById('syncTabImagesBtn');
   if (btn) btn.disabled = true;
 
   let successCount = 0;
@@ -225,8 +230,8 @@ async function syncCurrentTabMedia() {
       setStatus('☁️ Медиа (' + (i + 1) + '/' + tasks.length + '): ' + task.label + '...');
 
       try {
-        const dataUrl = await fetchImageDataUrlViaProxy(task.sourceUrl);
-        const webpBase64 = await convertDataUrlToWebpBase64(dataUrl, task.width, task.height, 0.85);
+        const blobUrl = await fetchImageBlobUrlViaProxy(task.sourceUrl);
+        const webpBase64 = await convertObjectUrlToWebpBase64(blobUrl, task.width, task.height, 0.85);
         await uploadMediaFileToGitHub(task.targetPath, webpBase64, 'Upload ' + task.targetPath);
         task.apply(task.targetPath);
         successCount++;
