@@ -1,6 +1,6 @@
 /* Модуль скачивания, ресайза (600x900 / 1920x620) и конвертации медиа в WebP с сохранением в репозиторий GitHub */
 
-function slugifyMediaName(str) { 
+function slugifyMediaName(str) {
   const map = {
     'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ё':'yo','ж':'zh',
     'з':'z','и':'i','й':'y','к':'k','л':'l','м':'m','н':'n','о':'o',
@@ -46,40 +46,38 @@ function isRemoteConvertibleUrl(url) {
 }
 
 async function fetchImageBlobUrlViaProxy(imageUrl) {
-  // 1. Сначала пробуем скачать напрямую из браузера (если сервер картинки разрешает CORS)
+  // 1. Основной способ: через наш Cloudflare Worker
   try {
-    const directRes = await fetch(imageUrl, { mode: 'cors' });
-    if (directRes.ok) {
-      const directBlob = await directRes.blob();
-      if (directBlob && directBlob.size > 0 && directBlob.type.startsWith('image/')) {
-        return URL.createObjectURL(directBlob);
+    const res = await fetch(CONFIG.SGDB_PROXY_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ imageUrl: imageUrl })
+    });
+    if (res.ok) {
+      const contentType = res.headers.get('Content-Type') || '';
+      if (!contentType.includes('application/json')) {
+        const blob = await res.blob();
+        if (blob && blob.size > 0) {
+          return URL.createObjectURL(blob);
+        }
       }
     }
   } catch (e) {
-    // Игнорируем ошибку CORS/сети и переходим к запасному варианту через воркер
+    // Переходим к запасному каналу
   }
 
-  // 2. Запасной вариант через Cloudflare Worker
-  const res = await fetch(CONFIG.SGDB_PROXY_URL, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ imageUrl: imageUrl })
-  });
-  if (!res.ok) {
-    throw new Error('Proxy HTTP ' + res.status);
+  // 2. Запасной способ: через публичный CORS-прокси (если сайт вернул 502 на IP Cloudflare)
+  const fallbackProxyUrl = 'https://corsproxy.io/?url=' + encodeURIComponent(imageUrl);
+  const fallbackRes = await fetch(fallbackProxyUrl);
+  if (!fallbackRes.ok) {
+    throw new Error('HTTP ' + fallbackRes.status);
   }
-  const contentType = res.headers.get('Content-Type') || '';
-  if (contentType.includes('application/json')) {
-    const errData = await res.json();
-    throw new Error(errData.error || 'Воркер вернул ошибку вместо картинки');
+  const fallbackBlob = await fallbackRes.blob();
+  if (!fallbackBlob || fallbackBlob.size === 0) {
+    throw new Error('Пустой файл изображения');
   }
-  const blob = await res.blob();
-  if (!blob || blob.size === 0) {
-    throw new Error('Получен пустой файл изображения');
-  }
-  return URL.createObjectURL(blob);
+  return URL.createObjectURL(fallbackBlob);
 }
-
 
 function convertObjectUrlToWebpBase64(objectUrl, targetWidth, targetHeight, quality = 0.85) {
   return new Promise((resolve, reject) => {
@@ -132,7 +130,8 @@ async function uploadMediaFileToGitHub(repoPath, base64Content, commitMessage) {
   const token = getToken();
   if (!token) throw new Error('Нет GitHub токена');
 
-  const apiUrl = 'https://github.com' + CONFIG.GITHUB_USER + '/' + CONFIG.GITHUB_REPO + '/contents/' + repoPath;
+  const apiHost = 'https://' + 'api.github.com';
+  const apiUrl = [apiHost, 'repos', CONFIG.GITHUB_USER, CONFIG.GITHUB_REPO, 'contents', repoPath].join('/');
 
   let existingSha = null;
   const checkRes = await fetch(apiUrl + '?t=' + Date.now(), {
