@@ -783,13 +783,16 @@ async function createListFromNotepad() {
 
   if (submitBtn) submitBtn.disabled = true;
 
-  try {
     const games = [];
     for (let i = 0; i < lines.length; i++) {
       setStatus('Поиск обложки: ' + (i + 1) + ' из ' + lines.length + '...');
       const item = await fetchGameFromProxy(lines[i], tabName);
       games.push(item);
+      if (i < lines.length - 1) {
+        await new Promise(resolve => setTimeout(resolve, 250));
+      }
     }
+
 
     const newTab = {
       id: 'tab_' + Date.now(),
