@@ -332,7 +332,8 @@
           "year": "",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nes_5/H2x1_NES_GhostNGoblins.jpg"
         },
         {
           "name": "Lunar Pool",
