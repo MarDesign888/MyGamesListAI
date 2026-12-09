@@ -1743,16 +1743,6 @@
           "completed": false
         },
         {
-          "name": "Super Mario Bros. Wonder",
-          "cover": "https://www.mirf.ru/backend/wp-content/uploads/2024/09/YoS3HFdB1f9ZGv11z3YCuXoJd5zodSudxbCa1AzR.jpg",
-          "gameplay": "img/gameplay/super-mario-bros-wonder-1f2f80.webp",
-          "year": "2023",
-          "platform": "NS",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
           "name": "The Legend of Zelda: Ocarina of Time 2026",
           "cover": "img/cover/the-legend-of-zelda-ocarina-of-time-2026-05c097.webp",
           "gameplay": "img/gameplay/the-legend-of-zelda-ocarina-of-time-2026-d95d51.webp",
