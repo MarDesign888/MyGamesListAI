@@ -1468,160 +1468,160 @@
       "games": [
         {
           "name": "Bloodborne PS4",
-          "cover": "https://yandex-images.clstorage.net/9f9A3UH85/ed3f3fI6V/N5toVxEd4fWYhQ0VYhGC8mPdNERj1W2u90bOj1YMEjDdHhlNf1HOsU7z1O09GLUIwz2ndZsEu8mezAeyspiG7HKeLUJwAOn5iKFEMRJYjrJX6Dh0OpxVv8oO5o9OBb7USN_Rvcb5Z23_E6GNDFXFYKYQl513UAMEX5lmJn65W2mHd_jPNckMqQiJeJ0-XdqKa9wUpFtkiYcbhofOE41SgCgbjVHmCQOxx3t5RRDR-dW-zF-1Ojiv7D9ZCrJ2fbcFtweEvwmNzKWkzVyF4lESQutkUNwzAGWTRzLT_pfdVpR0E1HxEq0LQQcn9YHs2ZlRyhArbWKY95SbrWqKBkmPIROPMFcJsXxBjL3gsZIJ2irv7Ii4I5RxmytOZ8pfCe4keB_BoUJRR02To6UxcGEZFV5Mb9FqkJPYj90yOhI5bx1vm1RbDR0EBQAtzJ1WQfLSE-BQuG-UWZO3PpPaO1HeeIz7QQHmFdtR-_vJpWBdcYnafIcpMnQX8NcRekaKQdMVi3fk1_VdDF2YKWwNqtniWh8YkGQzoAWbK6JXdruRRniQ--UJbjnLRUNrUTUw5RWltvQjecZ4q5gTpUYO_oEbbX9_iD-hscyp4IEcPT65hton3Og009BBo0eKc_JT9ZJAfHfFcaY5T1UT-9XtkOENzcZ0a3U6kLNU91kCPortjwU3D0Ar2VnsBZCRTPmy0eZKl-ho6PsI7WuX7rfy112ipPCX8WVGlfPpe5N9ASBhYVWCZEspaoCn6BuVdjb6hTf9dx_4Yz19lPXo_Ui9Zg2e3segiCBjqJ0np35z8jsN4nRkM4V5Gr3L_ZuvVaEw3c0txkTjIc4A51yXtUra6qETjQvzvBfNAcSd6MHMiW6tckbLuLj0O4xxG2Num6bDaY4cSL854T6BfzXfZ22ZfOUxNaaI98naRD98d-kScna9L8Hn8_hHpXW4FXAp7BEqCYYGz7DovPOk5bsnbs_2v10c",
+          "cover": "img/cover/bloodborne-ps4-d517f5.webp",
           "year": "2022",
           "platform": "Only PS",
           "comment": "",
           "completed": true,
-          "gameplay": "https://disgustingmen.com/wp-content/uploads/2015/03/Bloodborne---_20150323010628.jpg"
+          "gameplay": "img/gameplay/bloodborne-ps4-5b561d.webp"
         },
         {
           "name": "Ratchet & Clank (2016) PS4",
-          "cover": "https://avatars.mds.yandex.net/i?id=7a84495010f5bcb8a40c1c4305f7c4ff_l-5101230-images-thumbs&n=13",
+          "cover": "img/cover/ratchet-clank-2016-ps4-116c37.webp",
           "year": "2007",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/a7v7uPEbbK8/maxresdefault.jpg"
+          "gameplay": "img/gameplay/ratchet-clank-2016-ps4-f78f4e.webp"
         },
         {
           "name": "Until Dawn: Rush of Blood PS4",
-          "cover": "https://20.img.avito.st/image/1/1.UBdvEba4_P5ZuD77QwhoX0mw_vjRsH72GbX-_N-49PTZ.TGZclbIjfPMXPmAQjQXmcOkqWfetP1UJbfjWMvJZdhs",
+          "cover": "img/cover/until-dawn-rush-of-blood-ps4-baea18.webp",
           "year": "2016",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://images.stopgame.ru/news/logos/26397.jpg"
+          "gameplay": "img/gameplay/until-dawn-rush-of-blood-ps4-574f5c.webp"
         },
         {
           "name": "Uncharted: The Nathan Drake Collection PS4",
-          "cover": "https://image.api.playstation.com/cdn/HP9000/CUSA03270_00/09sy01WQIpYQ4cqlbwHeO7cSDjzwCevVyEIiIvABq08fH5LD7u0cVuIbB9pYkDzh.png",
+          "cover": "img/cover/uncharted-the-nathan-drake-collection-ps4-da1814.webp",
           "year": "2015",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/fFlaO7mnGcE/maxresdefault.jpg"
+          "gameplay": "img/gameplay/uncharted-the-nathan-drake-collection-ps4-de3765.webp"
         },
         {
           "name": "The Order: 1886 PS4",
-          "cover": "https://igroray.ru/upload/iblock/0ec/igra_the_order_1886_orden_1886_ps4_russkaya_versiya.jpg",
+          "cover": "img/cover/the-order-1886-ps4-299c43.webp",
           "year": "",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://yandex-images.clstorage.net/RjVH53130/6b3190XsAHiF/v8EHx2lPzUo1ljBpq6HFcMOHQbWxUPbtQj3kMu2PFsOHwzT6uX_bRwpcbMRtVQVMqvfawM2ldN6hQdfVzaVckKvkM2KNP80bcSaUqAtgxCQCU3DhkMC2mNL4guRPuAFlNQUWfZuob8Ka-bnlyaFhHzw2r0PqIxbr41AXM9pTCVVe43f0HD2_mTJH4zkI0aaUwgcB4wE3VJ3WTXC1_woAd6a09s8byu5DKkl5Jy1QUs3fcg6wegBF-IJxVIJ60QtXnDBX9I-dvmuRx8KL-xDGBUE3ACIBJgUt9TyiVsy5MSR1BXRtinivcqp7i4aOYvIuTsJ-48uAJcrCY1dyeMIqpY6jtmbNv34rYmUgiVsAB4dwVaGSE0Z1XFV_YZecKZJkhJSkHSn7vWJLW1nWbuFzz4yALrHoExbbcGCF8eii-QcsA_RE_c9_SiJlIpmJ82XVs1VD49F31D5UzMC2vZjBpcdXZp2KGp1Dm1ibpi9yIQ7-4Z5CKyIGufIxNBHLUIt2zsGFl23OLdpxR4CL6aNGhqJ0c2JR5lT8BQ8AF21rcGZ1xnTe-pr-YShLuYZv0pCMb7CdYGoSFcshQOVjuWApFr8SBpcfTb24Q7VT6HjytGVQZhKTUuX2b4UOkkWPCTBUtpZ0rTnbzgDKmQi3DlNgL50D3LIocEf7YYJXclhBWVSvIcaXDP-d6YHkwrs7wSSk48YToaE1lf-XvIG1zriiFvVXd08am5yxiXu618xR4AwPcd9RunAUaIOjB4GKE2mFD-MGpI_dzTlyRuFbW1Hn1FIUcOGw1pSeR9whNc3o0ASlB0av-eguQxjoq1QcElDv_zPckMiTlfnwApdQOsBJp94QthVcz54aMzfiu3uh5jZjlaCjEwfU7oV9cQePCEA1lmUlnbhYPjH7KzsE7TJQDr2BvMEYM7f4YHAUU-rDK2S9gSXkbT9sKcGkAJoaQvals8Wg4EGUNg5lXYBEM"
+          "gameplay": "img/gameplay/the-order-1886-ps4-e38f1c.webp"
         },
         {
           "name": "The Last Guardian PS4",
-          "cover": "https://avatars.mds.yandex.net/i?id=71dca3de7ecb0be72cb0b59a9a7d1cd0_l-9381177-images-thumbs&n=13",
+          "cover": "img/cover/the-last-guardian-ps4-9008ae.webp",
           "year": "",
           "platform": "Only PS",
           "comment": "",
           "completed": true,
-          "gameplay": "https://wog-nsk.ru/image/catalog/PhotoGame/PS4/The%20last%20guardian%201.jpg"
+          "gameplay": "img/gameplay/the-last-guardian-ps4-9d8b68.webp"
         },
         {
           "name": "The Last of Us Remastered PS4",
-          "cover": "https://znaemigraem.ru/upload/iblock/9f5/w6kvynjatasejk23zc2aadpo7sd5otbt/1613035925_mv5bzjexn2jimzatzgrini00m2q5lwezyjityzrkywe0zmrhn2e5xkeyxkfqcgdeqxvyntayodkwoq_v1_.jpg",
+          "cover": "img/cover/the-last-of-us-remastered-ps4-937997.webp",
           "year": "2024",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/mbFMxVp4pzk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gVygfMA8=&amp;rs=AOn4CLCTfkiHqqMnsr88fvpfgSF_1it79w"
+          "gameplay": "img/gameplay/the-last-of-us-remastered-ps4-e48021.webp"
         },
         {
           "name": "Ratchet & Clank: A Crack in Time PS3",
-          "cover": "https://avatars.mds.yandex.net/i?id=6d980436c280d1ab99fbec920abd13f2_l-5192743-images-thumbs&n=13",
+          "cover": "img/cover/ratchet-clank-a-crack-in-time-ps3-5da956.webp",
           "year": "2009",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/XV0fIcc1kaU/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEkgWChlMA8=&amp;rs=AOn4CLBjZLSgxmCoRrErf16yERIwhMdTtg"
+          "gameplay": "img/gameplay/ratchet-clank-a-crack-in-time-ps3-1275f9.webp"
         },
         {
           "name": "Ratchet & Clank: All 4 One PS3",
-          "cover": "https://vashaigra.ru/image/cache/catalog/ps3disk/ratchet-900x900.jpg",
+          "cover": "img/cover/ratchet-clank-all-4-one-ps3-e73b8b.webp",
           "year": "2011",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=4e33f6f37f50651a958ed78a84607321_l-5843587-images-thumbs&n=13"
+          "gameplay": "img/gameplay/ratchet-clank-all-4-one-ps3-458815.webp"
         },
         {
           "name": "Ratchet & Clank: Nexus PS3",
-          "cover": "https://piterplay.com/image/magictoolbox_cache/8c95d73fec130487c102a73bf1ab42ce/1/8/182_product/thumb1400x800/1364400146/Kupit_Ratchet-Clank_Nexus_PS3-1.jpg",
+          "cover": "img/cover/ratchet-clank-nexus-ps3-3c367e.webp",
           "year": "2013",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=d9bc2e6fe13897c0ae459720590c1bc7_l-4577841-images-thumbs&n=13"
+          "gameplay": "img/gameplay/ratchet-clank-nexus-ps3-7af604.webp"
         },
         {
           "name": "Ratchet & Clank: Quest for Booty PS3",
-          "cover": "https://kiosensey.ru/img/covers/ps3/Ratchet_Clank_Quest_for_Booty.jpg",
+          "cover": "img/cover/ratchet-clank-quest-for-booty-ps3-423e07.webp",
           "year": "2008",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://ru3-files.vgtimes.ru/gallery/thumb/134177/771149-950926_20080910_screen001.webp"
+          "gameplay": "img/gameplay/ratchet-clank-quest-for-booty-ps3-fe837f.webp"
         },
         {
           "name": "Ratchet & Clank: Tools of Destruction PS3",
-          "cover": "https://avatars.mds.yandex.net/i?id=83bcd495829dc222f3e594c047450bc5_l-8194355-images-thumbs&n=13",
+          "cover": "img/cover/ratchet-clank-tools-of-destruction-ps3-8553d2.webp",
           "year": "2007",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://yandex-images.clstorage.net/RjVH53130/6b3190GZsSjk/myXiFkzPDEsQVpSZm6CgFbN38LEQQeadVqlBZ-zuw5fHZgAajA_rF89snUFtVUVJyseq9R3lQe6EJ7KEnYVZgN6UQ4NNz1gelPLwGS7BgaDTljBhMjb0bxXOQ-SfOGHUJmYkD6lrCrOrSgpATeMiz-2yjbK4gvY4obLXc3niKHcMEyXWHu9eOzMXQRla89QGcYfBUYBnRN0U3NBVf4rhtqfnlL9pqe5CmJjpBOwQsuy-oeyT-zNWuqOwFaBZ4rvXDeGGVj9drfpThsIpWzLUFyA34iBShHduJY8D5P0ocATm1hSNmwhNcDh7eLScQwNs3pOsgfjDVKmCQgczuHD59c2hdfTdXw3qkgTzS_qCxndQRkJjkUUn_obP8nUtWNOH9Mb1rUlYrfO5mrr2zBEg_-2CHoIqQMTJUeClk_pSyYXMwDX030_fGfBWMEsY8wRG8SRD0DBkBk_VDrG279hwZtTnJa6LKOxg61vIl3zi48794JzTm6DnOyORR1GLgVmEnlBm1n1dv0nTBSFqKHKE13HmEhPwxda8ZM0DJ_2bAOa3xZa9qQiswFrZWcZ_wKL-7pJPokrSlQuB8TaCCIErBw4yVCSuPi4YIebTeEmDh9TTdZISYpc03iT_wHf96MOnh6R0bxg5zUGqeqt1PhLgnLyiD2D4w3Qq8bMmsciBOLUuY5Z1P21tK7EnYNhIsXQEsOWAoHFndW-2vYO2_grg59UVN42qWQ9DKlk5Bz3xcpzvMe1BqDCmeMFihnMIsruXfrNl1xyNDbtyV9EKK_Fl57GEUMDR53Y_xK_T5s_qA5Rn56Yeu9rfAJq6yUU-MAB_bqCe4DjhFqvhQFeAuANohS2QJKYfbS1Lc7Xgi_uzxjbx9JJhgdU031Se4ISs2EIkd5VF3SuKLiCaW4v3XmHQ30yhDpK74saog4M0ESvyWXXfo9Y1_UxMqGMmMNv78JSlExRyQXCWh-2mfsOF0"
+          "gameplay": "img/gameplay/ratchet-clank-tools-of-destruction-ps3-50c0d8.webp"
         },
         {
           "name": "Ratchet & Clank (2002) PS2",
-          "cover": "https://avatars.mds.yandex.net/get-mpic/21018444/picab2b736c2b9f69640de351467cbefdd4/orig",
+          "cover": "img/cover/ratchet-clank-2002-ps2-831549.webp",
           "year": "2007",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://ru2-files.vgtimes.ru/gallery/thumb/134173/186233-ratchet_n_clank_ps2_08_.webp"
+          "gameplay": "img/gameplay/ratchet-clank-2002-ps2-68f408.webp"
         },
         {
           "name": "Ratchet & Clank: Going Commando PS2",
-          "cover": "https://avatars.mds.yandex.net/i?id=049cd075a02d74831fef8dccebeeb45d_l-9181338-images-thumbs&n=13",
+          "cover": "img/cover/ratchet-clank-going-commando-ps2-96cc6c.webp",
           "year": "2003",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://cdn.ag.ru/media/screenshots/799/79930c2d7af1d89077144ff058b92ffd.jpg"
+          "gameplay": "img/gameplay/ratchet-clank-going-commando-ps2-af7e65.webp"
         },
         {
           "name": "Ratchet & Clank: Up Your Arsenal PS2",
-          "cover": "https://avatars.mds.yandex.net/get-mpic/21683896/pic926c8091a5c7569ecb7991e9911a7a28/orig",
+          "cover": "img/cover/ratchet-clank-up-your-arsenal-ps2-3be23d.webp",
           "year": "2004",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/A-dEtT9K4HY/maxresdefault.jpg"
+          "gameplay": "img/gameplay/ratchet-clank-up-your-arsenal-ps2-50151f.webp"
         },
         {
           "name": "Kingdom Hearts II PS2",
-          "cover": "https://avatars.mds.yandex.net/i?id=b69ba3dac1b2decc0c9db9dc844d1588_l-4570132-images-thumbs&n=13",
+          "cover": "img/cover/kingdom-hearts-ii-ps2-f783b9.webp",
           "year": "2005",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://files.vgtimes.ru/gallery/thumb/133112/918430-32.webp"
+          "gameplay": "img/gameplay/kingdom-hearts-ii-ps2-e66ce7.webp"
         },
         {
           "name": "Klonoa 2: Lunatea’s Veil PS2",
-          "cover": "https://yandex-images.clstorage.net/RjVH53130/6b3190XsAHiF/v8EHx2lPzUo1ljBpq6HFcMOHQbWxUPbtQj3kB6j6RgOSg1F_vD_ed49ciZHYVcU86lc_hb2FZNvUgdfVzaVM8JukI5KNP80bcSaUqAtgxCQCU3DhkMC2mNL4guRPuAFlNQUWfZuob8Ka-bnlyaFhHzw2r0PqIxbr41AXM9pTCVVe43f0HD2_mTJH4zkI0aaUwgcB4wE3VJ3WTXC1_woAd6a09s8byu5DKkl5Jy1QUs3fcg6wegBF-IJxVIJ60QtXnDBX9I-dvmuRx8KL-xDGBUE3ACIBJgUt9TyiVsy5MSR1BXRtinivcqp7i4aOYvIuTsJ-48uAJcrCY1dyeMIqpY6jtmbNv34rYmUgiVsAB4dwVaGSE0Z1XFV_YZecKZJkhJSkHSn7vWJLW1nWbuFzz4yALrHoExbbcGCF8eii-QcsA_RE_c9_SiJlIpmJ82XVs1VD49F31D5UzMC2vZjBpcdXZp2KGp1Dm1ibpi9yIQ7-4Z5CKyIGufIxNBHLUIt2zsGFl23OLdpxR4CL6aNGhqJ0c2JR5lT8BQ8AF21rcGZ1xnTe-pr-YShLuYZv0pCMb7CdYGoSFcshQOVjuWApFr8SBpcfTb24Q7VT6HjytGVQZhKTUuX2b4UOkkWPCTBUtpZ0rTnbzgDKmQi3DlNgL50D3LIocEf7YYJXclhBWVSvIcaXDP-d6YHkwrs7wSSk48YToaE1lf-XvIG1zriiFvVXd08am5yxiXu618xR4AwPcd9RunAUaIOjB4GKE2mFD-MGpI_dzTlyRuFbW1Hn1FIUcOGw1pSeR9whNc3o0ASlB0av-eguQxjoq1QcElDv_zPckMiTlfnwApdQOsBJp94QthVcz54aMzfiu3uh5jZjlaCjEwfU7oV9cQePCEA1lmUlnbhYPjH7KzsE7TJQDr2BvMEYM7f4YHAUU-rDK2S9gSXkbT9sKcGkAJoaQvals8Wg4EGUNg5lXYBEM",
+          "cover": "img/cover/klonoa-2-lunatea-s-veil-ps2-bc57f6.webp",
           "year": "2001",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://yandex-images.clstorage.net/RjVH53130/6b3190XsAHiF/v8EHx2lPzUo1ljBpq6HFcMOHQbWxUPbtQjjxMv2_dkOypnGqrD-eZ_-J7MRoZWBpr5LqwK0gdN6UcdfVzaVccKsUU-KNP80bcSaUqAtgxCQCU3DhkMC2mNL4guRPuAFlNQUWfZuob8Ka-bnlyaFhHzw2r0PqIxbr41AXM9pTCVVe43f0HD2_mTJH4zkI0aaUwgcB4wE3VJ3WTXC1_woAd6a09s8byu5DKkl5Jy1QUs3fcg6wegBF-IJxVIJ60QtXnDBX9I-dvmuRx8KL-xDGBUE3ACIBJgUt9TyiVsy5MSR1BXRtinivcqp7i4aOYvIuTsJ-48uAJcrCY1dyeMIqpY6jtmbNv34rYmUgiVsAB4dwVaGSE0Z1XFV_YZecKZJkhJSkHSn7vWJLW1nWbuFzz4yALrHoExbbcGCF8eii-QcsA_RE_c9_SiJlIpmJ82XVs1VD49F31D5UzMC2vZjBpcdXZp2KGp1Dm1ibpi9yIQ7-4Z5CKyIGufIxNBHLUIt2zsGFl23OLdpxR4CL6aNGhqJ0c2JR5lT8BQ8AF21rcGZ1xnTe-pr-YShLuYZv0pCMb7CdYGoSFcshQOVjuWApFr8SBpcfTb24Q7VT6HjytGVQZhKTUuX2b4UOkkWPCTBUtpZ0rTnbzgDKmQi3DlNgL50D3LIocEf7YYJXclhBWVSvIcaXDP-d6YHkwrs7wSSk48YToaE1lf-XvIG1zriiFvVXd08am5yxiXu618xR4AwPcd9RunAUaIOjB4GKE2mFD-MGpI_dzTlyRuFbW1Hn1FIUcOGw1pSeR9whNc3o0ASlB0av-eguQxjoq1QcElDv_zPckMiTlfnwApdQOsBJp94QthVcz54aMzfiu3uh5jZjlaCjEwfU7oV9cQePCEA1lmUlnbhYPjH7KzsE7TJQDr2BvMEYM7f4YHAUU-rDK2S9gSXkbT9sKcGkAJoaQvals8Wg4EGUNg5lXYBEM"
+          "gameplay": "img/gameplay/klonoa-2-lunatea-s-veil-ps2-05a8c2.webp"
         },
         {
           "name": "Jackie Chan Adventures PS2",
-          "cover": "https://avatars.mds.yandex.net/i?id=63e47021fb1232ce380cbe411815b2be_l-5355267-images-thumbs&n=13",
+          "cover": "img/cover/jackie-chan-adventures-ps2-f950fd.webp",
           "year": "2004",
           "platform": "Only PS",
           "comment": "",
@@ -1630,52 +1630,52 @@
         },
         {
           "name": "Half-Life: Decay PS2",
-          "cover": "https://yandex-images.clstorage.net/RjVH53130/6b3190XsAHiF/v8EHx2lPzUo1ljBpq6HFcMOHQbWxUPbtQjihB4jvhlb3tgHv3FrOYr9ZqZF9BSUpivfaxeiQcdukEdfVzaUMoOsUU4KNP80bcSaUqAtgxCQCU3DhkMC2mNL4guRPuAFlNQUWfZuob8Ka-bnlyaFhHzw2r0PqIxbr41AXM9pTCVVe43f0HD2_mTJH4zkI0aaUwgcB4wE3VJ3WTXC1_woAd6a09s8byu5DKkl5Jy1QUs3fcg6wegBF-IJxVIJ60QtXnDBX9I-dvmuRx8KL-xDGBUE3ACIBJgUt9TyiVsy5MSR1BXRtinivcqp7i4aOYvIuTsJ-48uAJcrCY1dyeMIqpY6jtmbNv34rYmUgiVsAB4dwVaGSE0Z1XFV_YZecKZJkhJSkHSn7vWJLW1nWbuFzz4yALrHoExbbcGCF8eii-QcsA_RE_c9_SiJlIpmJ82XVs1VD49F31D5UzMC2vZjBpcdXZp2KGp1Dm1ibpi9yIQ7-4Z5CKyIGufIxNBHLUIt2zsGFl23OLdpxR4CL6aNGhqJ0c2JR5lT8BQ8AF21rcGZ1xnTe-pr-YShLuYZv0pCMb7CdYGoSFcshQOVjuWApFr8SBpcfTb24Q7VT6HjytGVQZhKTUuX2b4UOkkWPCTBUtpZ0rTnbzgDKmQi3DlNgL50D3LIocEf7YYJXclhBWVSvIcaXDP-d6YHkwrs7wSSk48YToaE1lf-XvIG1zriiFvVXd08am5yxiXu618xR4AwPcd9RunAUaIOjB4GKE2mFD-MGpI_dzTlyRuFbW1Hn1FIUcOGw1pSeR9whNc3o0ASlB0av-eguQxjoq1QcElDv_zPckMiTlfnwApdQOsBJp94QthVcz54aMzfiu3uh5jZjlaCjEwfU7oV9cQePCEA1lmUlnbhYPjH7KzsE7TJQDr2BvMEYM7f4YHAUU-rDK2S9gSXkbT9sKcGkAJoaQvals8Wg4EGUNg5lXYBEM",
+          "cover": "img/cover/half-life-decay-ps2-3f835b.webp",
           "year": "2001",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=7d51580b8317f981b105e724d6ac0bd6f80de381-9147032-images-thumbs&n=13"
+          "gameplay": "img/gameplay/half-life-decay-ps2-5b36f8.webp"
         },
         {
           "name": "Batman & Robin PS1",
-          "cover": "https://upload.wikimedia.org/wikipedia/ru/thumb/c/c3/Batman_%26_Robin_%28video_game%29.jpg/960px-Batman_%26_Robin_%28video_game%29.jpg?20220213170139",
+          "cover": "img/cover/batman-robin-ps1-802525.webp",
           "year": "1998",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/jKmq0Uzs20U/maxresdefault.jpg"
+          "gameplay": "img/gameplay/batman-robin-ps1-5e5aaf.webp"
         },
         {
           "name": "Batman: Gotham City Racer",
-          "cover": "https://yandex-images.clstorage.net/RjVH53130/6b3190XsAHiF/v8EHx2lPzUo1ljBpq6HFcMOHQbWxUPbtQjiEB-jaBnNXkwGPuVqbUt8pnOFNEGAp_5fqgO3QUQuEkdYgPCX8kKuEA4M5f43bEQfxTZqhFaTzRiSRURQDzeI4pCROWAFU5ATHzXtIHLMaCRn0HMShbZwxW-Arwre5sSB1IToyyoUecXSHT-6PqZNEkDoLoqTGQ4Zw4FOF9C_nPBHWH-izVfaXdi3JyH4ym7mpNN4gUF5O0h9B2FKU6qJBVGKLkkiHHLOnp099L6hh5xAbuVFlptIFQOGSheV-Vx9gBPzbAGSlRMeva1nMc6o5m8Z_g2L-rUOvMYvjFIqQAUZhe5Bbpu6hNEbdPw1oIRSy-bvxdWdQNCJAIpeFDia_I8c9i5DH5bVWfxv6T2G62LsUL2Phf0yB7WHZwIe5gbNFs_gAO3VMA5QE_w99aUBUsvurI4YFAvciolNVtK9EvpBmHKohlCT2lb2bWa5Bmwi41l8ici2N84zRKgO2qeMxFAIYI8kHPeFWdSyffDvQB5BZuUPWJlHmA5LS1SUvhu9Tpr160iXnRASv2CkuIrm7q_R_YtKcD2Ld0ghChrqR4mXTalH5pV2QhfYs7f-rsjViitrSh9SyFBHzI9YmjRVvUjTvmLBl1YdUr6vqbxLYWXlFTgNTbKyQbpPaAOTooaKnYXuw2NUfgLY2LP5Ni-P3MxuJkbREc6ex8hEl9u6FfeAnH9kB95fElaxJyS9AaRqb9y7BUeyPAhyQOZLkuzJAhjGIYorlziB09h99b9szBJE4afEkhwMWY5FRNBXv5K2Ah5_aUYWFlMWdqSpc8puLCOatERJcbPJek_jgBzqjMyehWdJZxezxh0aurn2IEEXgO4nR1IbhJ-JBE5fEr5RvIdetmLEVtKen_ptr7OLpaMt2_eAyXI2w7POpMKcYoqNVIloCWqcvkhbVX5-NeiO3c9mosDeWcveyQVDFV010jwEm4",
+          "cover": "img/cover/batman-gotham-city-racer-2e8345.webp",
           "year": "",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/VjB4W7f2_2Y/maxresdefault.jpg"
+          "gameplay": "img/gameplay/batman-gotham-city-racer-838163.webp"
         },
         {
           "name": "Twisted Metal III",
-          "cover": "https://avatars.mds.yandex.net/i?id=3c789534400d0d8deb4cda1c13cb0837_l-5234706-images-thumbs&n=13",
+          "cover": "img/cover/twisted-metal-iii-1bb72e.webp",
           "year": "1998",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/rTD1GBza1oY/maxresdefault.jpg"
+          "gameplay": "img/gameplay/twisted-metal-iii-24b2fe.webp"
         },
         {
           "name": "Skullmonkeys",
-          "cover": "https://avatars.mds.yandex.net/i?id=6e344d7d028b8cbf927bd281860ae9a2_l-3752796-images-thumbs&n=13",
+          "cover": "img/cover/skullmonkeys-2e4601.webp",
           "year": "1998",
           "platform": "Only PS",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/9CTnhYNUf68/maxresdefault.jpg"
+          "gameplay": "img/gameplay/skullmonkeys-61d501.webp"
         }
       ],
       "name": "Экс PS",
-      "heroBg": "https://avatars.mds.yandex.net/i?id=b74221827a2acd82d09eb3de29518d0f_l-4092686-images-thumbs&n=13"
+      "heroBg": "img/hero/eks-ps-1809e3.webp"
     },
     {
       "id": "tab_1796662056767",
