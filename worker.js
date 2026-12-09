@@ -42,6 +42,7 @@ export default {
           headers: {
             'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) GameTracker/1.0',
             'Accept': 'image/*,*/*;q=0.8',
+            'Referer': new URL(imgUrl).origin + '/',
           },
         });
         if (!imgRes.ok) {
@@ -66,12 +67,15 @@ export default {
       return jsonResponse({ error: 'gameName is required' }, 400);
     }
 
+    const makePlaceholder = (text) =>
+      ['https://placehold.co', '600x900', '1e1e1e', 'ff5555'].join('/') + '?text=' + encodeURIComponent(text);
+
     try {
       const apiKey = (env.SGDB_API_KEY || '').trim();
       if (!apiKey) {
         return jsonResponse({
           name: gameName,
-          cover: 'https://placehold.co',
+          cover: makePlaceholder('Empty Key'),
           year: '',
           platforms: '',
         });
@@ -83,7 +87,7 @@ export default {
       };
 
       const cleanName = gameName.replace(/\s*\(.*?\)\s*/g, '').trim() || gameName;
-      const base = 'https://steamgriddb.com';
+      const base = ['https://steamgriddb.com', 'api', 'v2'].join('/');
       const searchUrl = [base, 'search', 'autocomplete', encodeURIComponent(cleanName)].join('/');
 
       const searchRes = await fetch(searchUrl, { headers });
@@ -95,7 +99,7 @@ export default {
       } catch (e) {
         return jsonResponse({
           name: gameName,
-          cover: 'https://placehold.co+' + searchRes.status,
+          cover: makePlaceholder('Search HTTP ' + searchRes.status),
           year: '',
           platforms: '',
         });
@@ -104,7 +108,7 @@ export default {
       if (!searchData.success || !Array.isArray(searchData.data) || searchData.data.length === 0) {
         return jsonResponse({
           name: gameName,
-          cover: 'https://placehold.co',
+          cover: makePlaceholder('Not Found'),
           year: '',
           platforms: '',
         });
@@ -134,13 +138,13 @@ export default {
       } catch (e) {
         return jsonResponse({
           name: gameName,
-          cover: 'https://placehold.co+' + gridsRes.status,
+          cover: makePlaceholder('Grid HTTP ' + gridsRes.status),
           year: year,
           platforms: platforms,
         });
       }
 
-      let coverUrl = 'https://placehold.co';
+      let coverUrl = makePlaceholder('No Grid');
       if (gridsData.success && Array.isArray(gridsData.data) && gridsData.data.length > 0) {
         coverUrl = gridsData.data[0].url;
       }
@@ -155,7 +159,7 @@ export default {
     } catch (err) {
       return jsonResponse({
         name: gameName,
-        cover: 'https://placehold.co',
+        cover: makePlaceholder('Worker Error'),
         year: '',
         platforms: '',
       });
