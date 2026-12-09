@@ -4953,16 +4953,6 @@
       "heroBg": "",
       "games": [
         {
-          "name": "Portal 2",
-          "cover": "https://placehold.co+404",
-          "gameplay": "",
-          "year": "",
-          "platform": "Тест",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
           "name": "Alien: Isolation",
           "cover": "https://cdn2.steamgriddb.com/grid/f6e41e22343d0c35855db09b72beb515.png",
           "year": "2014",
