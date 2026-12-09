@@ -71,7 +71,8 @@
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "link": "https://mingame.ru/game/tom-jerry-ru"
+          "link": "https://mingame.ru/game/tom-jerry-ru",
+          "gameplay": "https://ss.emu-land.net/nes_pict/tomj.png"
         },
         {
           "name": "RoboCop 3",
