@@ -4946,51 +4946,6 @@
           "completed": false
         }
       ]
-    },
-    {
-      "id": "tab_1796837710938",
-      "name": "Тест",
-      "heroBg": "",
-      "games": [
-        {
-          "name": "Alien: Isolation",
-          "cover": "img/cover/alien-isolation-4b92bd.webp",
-          "year": "2014",
-          "platform": "Список M0lodec",
-          "comment": "",
-          "completed": true
-        },
-        {
-          "name": "Batman: Arkham Knight",
-          "cover": "img/cover/batman-arkham-knight-739252.webp",
-          "gameplay": "img/gameplay/batman-arkham-knight-5fd904.webp",
-          "year": "2015",
-          "platform": "Joseph",
-          "comment": "",
-          "link": "",
-          "completed": true
-        },
-        {
-          "name": "Portal 2",
-          "cover": "img/cover/portal-2-f0ca90.webp",
-          "gameplay": "",
-          "year": "2011",
-          "platform": "Тест",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Sunset Riders",
-          "cover": "img/cover/sunset-riders-2d538e.webp",
-          "gameplay": "",
-          "year": "",
-          "platform": "Тест",
-          "comment": "",
-          "link": "",
-          "completed": false
-        }
-      ]
     }
   ],
   "navLinks": [
