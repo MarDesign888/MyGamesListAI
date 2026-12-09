@@ -4969,6 +4969,16 @@
           "comment": "",
           "link": "",
           "completed": true
+        },
+        {
+          "name": "Batman: Arkham Knight",
+          "cover": "https://placehold.co/600x900/1b2838/ff6b6b?text=No+Cover",
+          "gameplay": "",
+          "year": "",
+          "platform": "Тест",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
