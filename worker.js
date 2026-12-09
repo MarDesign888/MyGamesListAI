@@ -20,18 +20,48 @@ export default {
       return jsonResponse({ error: 'Method Not Allowed' }, 405);
     }
 
-    let gameName = '';
+    let parsedBody = {};
     try {
       const rawBody = await request.text();
       if (!rawBody || !rawBody.trim()) {
         return jsonResponse({ error: 'Empty request body' }, 400);
       }
-      const parsedBody = JSON.parse(rawBody);
-      gameName = (parsedBody.gameName || '').trim();
+      parsedBody = JSON.parse(rawBody);
     } catch (e) {
       return jsonResponse({ error: 'Invalid JSON in request' }, 400);
     }
 
+    // Режим проксирования картинки для обхода CORS и блокировок
+    if (parsedBody.imageUrl) {
+      try {
+        const imgUrl = String(parsedBody.imageUrl).trim();
+        if (!imgUrl.startsWith('http://') && !imgUrl.startsWith('https://')) {
+          return jsonResponse({ error: 'Invalid imageUrl' }, 400);
+        }
+        const imgRes = await fetch(imgUrl, {
+          headers: {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) GameTracker/1.0',
+            'Accept': 'image/*,*/*;q=0.8',
+          },
+        });
+        if (!imgRes.ok) {
+          return jsonResponse({ error: 'Image fetch HTTP ' + imgRes.status }, 502);
+        }
+        const contentType = imgRes.headers.get('Content-Type') || 'application/octet-stream';
+        return new Response(imgRes.body, {
+          status: 200,
+          headers: {
+            ...corsHeaders,
+            'Content-Type': contentType,
+            'Cache-Control': 'public, max-age=86400',
+          },
+        });
+      } catch (err) {
+        return jsonResponse({ error: 'Image proxy error: ' + err.message }, 502);
+      }
+    }
+
+    const gameName = (parsedBody.gameName || '').trim();
     if (!gameName) {
       return jsonResponse({ error: 'gameName is required' }, 400);
     }
