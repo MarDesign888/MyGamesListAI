@@ -781,8 +781,9 @@ async function createListFromNotepad() {
     return;
   }
 
-  if (submitBtn) submitBtn.disabled = true;
+ if (submitBtn) submitBtn.disabled = true;
 
+  try {
     const games = [];
     for (let i = 0; i < lines.length; i++) {
       setStatus('Поиск обложки: ' + (i + 1) + ' из ' + lines.length + '...');
