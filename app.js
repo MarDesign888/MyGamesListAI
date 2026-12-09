@@ -12,7 +12,7 @@ let appData = {
   heroOpacity: 0.42,
   heroHeight: 480
 };
- 
+  
 let currentTabId = null;
 let fileSha = null;
 let gameplayTimers = {};
