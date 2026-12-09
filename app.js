@@ -4,7 +4,7 @@ const CONFIG = {
   FILE_PATH: 'games.json', 
   SGDB_PROXY_URL: 'https://mygameslistai.mario888.workers.dev'
 };
-       
+  
 let appData = {
   tabs: [],
   navLinks: [],
@@ -12,7 +12,7 @@ let appData = {
   heroOpacity: 0.42,
   heroHeight: 480
 };
-  
+
 let currentTabId = null;
 let fileSha = null;
 let gameplayTimers = {};
@@ -246,6 +246,7 @@ async function saveData(commitMessage) {
   }
 }
 
+/* Управление табами панели настроек */
 function toggleAdminCollapse() {
   isAdminCollapsed = !isAdminCollapsed;
   const adminPanel = document.getElementById('adminPanel');
@@ -258,9 +259,6 @@ function toggleAdminCollapse() {
   }
 }
 
-
-
-/* Управление табами панели настроек */
 function switchAdminTab(tabName) {
   activeAdminTab = tabName === 'bg' ? 'bg' : 'lists';
   renderAdminPanelState();
@@ -528,6 +526,9 @@ function renderTabs() {
   if (!container) return;
   container.innerHTML = '';
 
+  const listWrap = document.createElement('div');
+  listWrap.className = 'tabs-list';
+
   appData.tabs.forEach(tab => {
     const done = tab.games.filter(g => getGameStatus(g) === 'completed').length;
     const btn = document.createElement('button');
@@ -539,8 +540,17 @@ function renderTabs() {
       syncUrlWithCurrentTab();
       render();
     });
-    container.appendChild(btn);
+    listWrap.appendChild(btn);
   });
+
+  listWrap.addEventListener('wheel', (e) => {
+    if (container.classList.contains('collapsed') && e.deltaY !== 0) {
+      e.preventDefault();
+      listWrap.scrollLeft += e.deltaY;
+    }
+  }, { passive: false });
+
+  container.appendChild(listWrap);
 
   if (appData.tabs.length > 0) {
     const collapseBtn = document.createElement('button');
@@ -551,8 +561,12 @@ function renderTabs() {
     container.appendChild(collapseBtn);
     renderTabsCollapseState();
   }
-}
 
+  const activeBtn = listWrap.querySelector('.tab.active');
+  if (activeBtn && isTabsCollapsed()) {
+    activeBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
+  }
+}
 
 function renderGrid() {
   const grid = document.getElementById('gamesGrid');
@@ -1106,17 +1120,6 @@ function bindControlEvents() {
   if (heightRange) heightRange.addEventListener('input', updateHeroSettings);
 
   window.addEventListener('scroll', handleScrollTopVisibility, { passive: true });
-  
-    const tabsContainer = document.getElementById('tabsContainer');
-  if (tabsContainer) {
-    tabsContainer.addEventListener('wheel', (e) => {
-      if (isTabsCollapsed && Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
-        e.preventDefault();
-        tabsContainer.scrollLeft += e.deltaY;
-      }
-    }, { passive: false });
-  }
-
 }
 
 async function fetchGameFromProxy(gameName, defaultPlatform, attempt = 1) {
