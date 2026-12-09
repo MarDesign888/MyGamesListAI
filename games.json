@@ -1490,7 +1490,8 @@
           "year": "2016",
           "platform": "Only PS",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://images.stopgame.ru/news/logos/26397.jpg"
         },
         {
           "name": "Uncharted: The Nathan Drake Collection PS4",
