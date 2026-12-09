@@ -4962,8 +4962,8 @@
         },
         {
           "name": "Batman: Arkham Knight",
-          "cover": "https://cdn2.steamgriddb.com/grid/f84188cb2659a5c8c875d7f0e9fc847c.jpg",
-          "gameplay": "https://i.ytimg.com/vi/fBwRQXsiB7w/maxresdefault.jpg",
+          "cover": "img/cover/batman-arkham-knight-739252.webp",
+          "gameplay": "img/gameplay/batman-arkham-knight-5fd904.webp",
           "year": "2015",
           "platform": "Joseph",
           "comment": "",
@@ -4984,7 +4984,7 @@
       "url": "https://mardesign888.github.io/MyGamesListAI/"
     }
   ],
-  "heroBg": "https://afk-arena.com/wp-content/uploads/2024/09/buy-steam-games-in2.5uhomiqizxvm.jpg",
+  "heroBg": "img/hero/global-hero-45c127.webp",
   "heroOpacity": 0.85,
   "heroHeight": 780
 }
