@@ -1467,15 +1467,6 @@
       "title": "Only PS",
       "games": [
         {
-          "name": "Bloodborne PS4",
-          "cover": "img/cover/bloodborne-ps4-d517f5.webp",
-          "year": "2022",
-          "platform": "Only PS",
-          "comment": "",
-          "completed": true,
-          "gameplay": "img/gameplay/bloodborne-ps4-5b561d.webp"
-        },
-        {
           "name": "Ratchet & Clank (2016) PS4",
           "cover": "img/cover/ratchet-clank-2016-ps4-116c37.webp",
           "year": "2007",
