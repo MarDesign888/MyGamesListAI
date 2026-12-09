@@ -46,6 +46,20 @@ function isRemoteConvertibleUrl(url) {
 }
 
 async function fetchImageBlobUrlViaProxy(imageUrl) {
+  // 1. Сначала пробуем скачать напрямую из браузера (если сервер картинки разрешает CORS)
+  try {
+    const directRes = await fetch(imageUrl, { mode: 'cors' });
+    if (directRes.ok) {
+      const directBlob = await directRes.blob();
+      if (directBlob && directBlob.size > 0 && directBlob.type.startsWith('image/')) {
+        return URL.createObjectURL(directBlob);
+      }
+    }
+  } catch (e) {
+    // Игнорируем ошибку CORS/сети и переходим к запасному варианту через воркер
+  }
+
+  // 2. Запасной вариант через Cloudflare Worker
   const res = await fetch(CONFIG.SGDB_PROXY_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -65,6 +79,7 @@ async function fetchImageBlobUrlViaProxy(imageUrl) {
   }
   return URL.createObjectURL(blob);
 }
+
 
 function convertObjectUrlToWebpBase64(objectUrl, targetWidth, targetHeight, quality = 0.85) {
   return new Promise((resolve, reject) => {
