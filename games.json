@@ -4946,6 +4946,23 @@
           "completed": false
         }
       ]
+    },
+    {
+      "id": "tab_1796837710938",
+      "name": "Тест",
+      "heroBg": "",
+      "games": [
+        {
+          "name": "Portal 2",
+          "cover": "https://placehold.co+404",
+          "gameplay": "",
+          "year": "",
+          "platform": "Тест",
+          "comment": "",
+          "link": "",
+          "completed": false
+        }
+      ]
     }
   ],
   "navLinks": [
