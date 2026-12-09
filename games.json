@@ -350,7 +350,8 @@
           "year": "1987",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://i.ytimg.com/vi/nq_O9qCftyM/maxresdefault.jpg"
         },
         {
           "name": "Bram Stoker's Dracula",
