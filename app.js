@@ -4,7 +4,7 @@ const CONFIG = {
   FILE_PATH: 'games.json', 
   SGDB_PROXY_URL: 'https://mygameslistai.mario888.workers.dev'
 };
- 
+  
 let appData = {
   tabs: [],
   navLinks: [],
@@ -1138,7 +1138,11 @@ async function uploadTxt() {
     setStatus('Поиск обложки: ' + (i + 1) + ' из ' + lines.length + '...');
     const item = await fetchGameFromProxy(lines[i], tabName);
     games.push(item);
+    if (i < lines.length - 1) {
+      await new Promise(resolve => setTimeout(resolve, 250));
+    }
   }
+
 
   const newTab = {
     id: 'tab_' + Date.now(),
