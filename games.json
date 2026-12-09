@@ -450,7 +450,8 @@
           "year": "1993",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://emula.org/images/romsgallery/10497_6bfb3ba0c9e6a4e510c50c39aeb97b9_400.png"
         },
         {
           "name": "Karateka",
