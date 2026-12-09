@@ -6,29 +6,54 @@ export default {
       'Access-Control-Allow-Headers': 'Content-Type',
     };
 
+    const jsonResponse = (payload, status = 200) =>
+      new Response(JSON.stringify(payload), {
+        status,
+        headers: { ...corsHeaders, 'Content-Type': 'application/json' },
+      });
+
     if (request.method === 'OPTIONS') {
       return new Response(null, { headers: corsHeaders });
+    }
+
+    if (request.method !== 'POST') {
+      return jsonResponse({ error: 'Method Not Allowed' }, 405);
+    }
+
+    let gameName = '';
+    try {
+      const rawBody = await request.text();
+      if (!rawBody || !rawBody.trim()) {
+        return jsonResponse({ error: 'Empty request body' }, 400);
+      }
+      const parsedBody = JSON.parse(rawBody);
+      gameName = (parsedBody.gameName || '').trim();
+    } catch (e) {
+      return jsonResponse({ error: 'Invalid JSON in request' }, 400);
+    }
+
+    if (!gameName) {
+      return jsonResponse({ error: 'gameName is required' }, 400);
     }
 
     try {
       const apiKey = (env.SGDB_API_KEY || '').trim();
       if (!apiKey) {
-        return new Response(JSON.stringify({
-          name: 'Ошибка: пустой SGDB_API_KEY в Cloudflare',
-          cover: 'https://placehold.co/600x900/1e1e1e/ff5555?text=Empty+Key',
+        return jsonResponse({
+          name: gameName,
+          cover: 'https://placehold.co',
           year: '',
-          platforms: ''
-        }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+          platforms: '',
+        });
       }
 
-      const { gameName } = await request.json();
       const headers = {
         'Authorization': 'Bearer ' + apiKey,
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) GameTracker/1.0'
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) GameTracker/1.0',
       };
 
-      const cleanName = gameName.replace(/\s*\(.*?\)\s*/g, '').trim();
-      const base = 'https://www.steamgriddb.com/api/v2';
+      const cleanName = gameName.replace(/\s*\(.*?\)\s*/g, '').trim() || gameName;
+      const base = 'https://steamgriddb.com';
       const searchUrl = [base, 'search', 'autocomplete', encodeURIComponent(cleanName)].join('/');
 
       const searchRes = await fetch(searchUrl, { headers });
@@ -38,21 +63,21 @@ export default {
       try {
         searchData = JSON.parse(searchText);
       } catch (e) {
-        return new Response(JSON.stringify({
+        return jsonResponse({
           name: gameName,
-          cover: 'https://placehold.co/600x900/1e1e1e/ff5555?text=HTTP+' + searchRes.status,
+          cover: 'https://placehold.co+' + searchRes.status,
           year: '',
-          platforms: ''
-        }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+          platforms: '',
+        });
       }
 
-      if (!searchData.success || !searchData.data || searchData.data.length === 0) {
-        return new Response(JSON.stringify({
+      if (!searchData.success || !Array.isArray(searchData.data) || searchData.data.length === 0) {
+        return jsonResponse({
           name: gameName,
-          cover: 'https://placehold.co/600x900/1e1e1e/aaaaaa?text=Not+Found',
+          cover: 'https://placehold.co',
           year: '',
-          platforms: ''
-        }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+          platforms: '',
+        });
       }
 
       const game = searchData.data[0];
@@ -71,29 +96,39 @@ export default {
 
       const gridsUrl = [base, 'grids', 'game', game.id].join('/') + '?dimensions=600x900';
       const gridsRes = await fetch(gridsUrl, { headers });
-      const gridsData = await gridsRes.json();
+      const gridsText = await gridsRes.text();
 
-      let coverUrl = 'https://placehold.co/600x900/1e1e1e/aaaaaa?text=No+Grid';
-      if (gridsData.success && gridsData.data && gridsData.data.length > 0) {
+      let gridsData;
+      try {
+        gridsData = JSON.parse(gridsText);
+      } catch (e) {
+        return jsonResponse({
+          name: gameName,
+          cover: 'https://placehold.co+' + gridsRes.status,
+          year: year,
+          platforms: platforms,
+        });
+      }
+
+      let coverUrl = 'https://placehold.co';
+      if (gridsData.success && Array.isArray(gridsData.data) && gridsData.data.length > 0) {
         coverUrl = gridsData.data[0].url;
       }
 
-      return new Response(JSON.stringify({
+      return jsonResponse({
         name: gameName,
         cover: coverUrl,
         year: year,
-        platforms: platforms
-      }), {
-        headers: { ...corsHeaders, 'Content-Type': 'application/json' },
+        platforms: platforms,
       });
 
     } catch (err) {
-      return new Response(JSON.stringify({
-        name: 'Ошибка: ' + err.message,
-        cover: 'https://placehold.co/600x900/1e1e1e/ff5555?text=Worker+Error',
+      return jsonResponse({
+        name: gameName,
+        cover: 'https://placehold.co',
         year: '',
-        platforms: ''
-      }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+        platforms: '',
+      });
     }
   },
 };
