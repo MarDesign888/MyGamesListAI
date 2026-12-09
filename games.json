@@ -1616,7 +1616,8 @@
           "year": "2004",
           "platform": "Only PS",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://www.gamepark.ru/upload/iblock/7c5/screen_ps2_jackiechanadventures-12.jpg"
         },
         {
           "name": "Half-Life: Decay PS2",
