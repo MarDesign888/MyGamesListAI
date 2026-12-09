@@ -269,7 +269,8 @@
           "year": "1992",
           "platform": "Nes",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://gamebomb.ru/files/galleries/001/b/bd/138789.jpg"
         },
         {
           "name": "Blaster Master",
