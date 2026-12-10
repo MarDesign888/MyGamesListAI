@@ -36,7 +36,7 @@
         },
         {
           "name": "Battletoads",
-          "cover": "https://howlongtobeat.com/games/Battletoads_Coverart.png?width=250",
+          "cover": "img/cover/battletoads-4abce4.webp",
           "year": "1991",
           "platform": "Nes",
           "comment": "",
@@ -56,7 +56,7 @@
         },
         {
           "name": "Teenage Mutant Ninja Turtles II: The Arcade Game",
-          "cover": "https://howlongtobeat.com/games/9651_Teenage_Mutant_Ninja_Turtles_II_The_Arcade_Game.jpg?width=250",
+          "cover": "img/cover/teenage-mutant-ninja-turtles-ii-the-arcade-game-6b6734.webp",
           "year": "1990",
           "platform": "Nes",
           "comment": "",
@@ -315,7 +315,7 @@
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://emula.org/images/romsgallery/11237_9f14addb0238f595d3369a0b9d05de83_800.png"
+          "gameplay": "img/gameplay/blades-of-steel-a8c1ca.webp"
         },
         {
           "name": "Rockin' Kats",
@@ -451,11 +451,11 @@
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/19SJ3KnGbnY/maxresdefault.jpg"
+          "gameplay": "img/gameplay/cliffhanger-a5e88b.webp"
         },
         {
           "name": "Karateka",
-          "cover": "https://avatars.mds.yandex.net/i?id=47bf4a7d0c938b130a3d818dfa55c4de_l-5427576-images-thumbs&n=13",
+          "cover": "img/cover/karateka-2a2404.webp",
           "year": "2012",
           "platform": "Nes",
           "comment": "",
@@ -505,7 +505,7 @@
           "platform": "Nes",
           "comment": "",
           "completed": true,
-          "gameplay": "https://cdn.lifehacker.ru/wp-content/uploads/2014/11/mega-man-640x426-c.jpg"
+          "gameplay": "img/gameplay/mega-man-1-6-780302.webp"
         },
         {
           "name": "Prince of Persia",
