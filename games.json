@@ -533,7 +533,8 @@
         {
           "name": "Sonic The Hedgehog 2",
           "cover": "img/cover/sonic-the-hedgehog-2-657b0d.webp",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://avatars.mds.yandex.net/i?id=b5b7540877d1a79db86fa95302f8e67f_l-6961846-images-thumbs&n=13"
         },
         {
           "name": "Dune: The Battle for Arrakis",
