@@ -547,7 +547,8 @@
         {
           "name": "Road Rash 3",
           "cover": "img/cover/road-rash-3-31c3dc.webp",
-          "completed": false
+          "completed": false,
+          "gameplay": "https://cubiq.ru/wp-content/uploads/2023/11/road-rash-3_1.jpg"
         },
         {
           "name": "Streets of Rage 2-3",
