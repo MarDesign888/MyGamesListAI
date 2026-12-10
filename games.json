@@ -3699,7 +3699,8 @@
           "platform": "GTA",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": true,
+          "status": "completed"
         },
         {
           "name": "Grand Theft Auto: Liberty City Stories 2005 PSP",
