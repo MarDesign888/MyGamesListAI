@@ -3679,7 +3679,8 @@
           "platform": "GTA",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": true,
+          "status": "completed"
         },
         {
           "name": "Grand Theft Auto: Advance 2004 GBA",
