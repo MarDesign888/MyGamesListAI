@@ -541,7 +541,8 @@
           "cover": "img/cover/dune-the-battle-for-arrakis-ad7561.webp",
           "completed": false,
           "comment": "2 фракции оставались, синие вроде прошел",
-          "status": "replay"
+          "status": "replay",
+          "gameplay": "https://newgame.ru/image/catalog/stat/velikiudrakon/n22drakon/dune2.jpg"
         },
         {
           "name": "Road Rash 3",
