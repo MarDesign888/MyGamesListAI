@@ -3867,88 +3867,6 @@
       "heroBg": "https://i.pinimg.com/originals/de/72/49/de724935baf96b822907f07f76729098.jpg"
     },
     {
-      "id": "tab_1796720941480",
-      "name": "Ожидаемые игры",
-      "heroBg": "",
-      "games": [
-        {
-          "name": "Portal BAGLEY",
-          "cover": "img/cover/portal-bagley-666c2e.webp",
-          "gameplay": "img/gameplay/portal-bagley-5195e5.webp",
-          "year": "Ещё не объявлена",
-          "platform": "Ожидаемые игры",
-          "comment": "",
-          "link": "",
-          "completed": false,
-          "status": ""
-        },
-        {
-          "name": "Destroyed Aperture",
-          "cover": "img/cover/destroyed-aperture-bb1485.webp",
-          "year": "Ещё не объявлена",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false,
-          "gameplay": "img/gameplay/destroyed-aperture-443a8e.webp"
-        },
-        {
-          "name": "Санаторий у Седой Трески",
-          "cover": "img/cover/sanatoriy-u-sedoy-treski-113eb1.webp",
-          "year": "Ещё не объявлена",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false,
-          "gameplay": "img/gameplay/sanatoriy-u-sedoy-treski-22784e.webp"
-        },
-        {
-          "name": "Atomic Heart 2",
-          "cover": "img/cover/atomic-heart-2-ad7de1.webp",
-          "year": "Atomic Heart 2",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false,
-          "gameplay": "img/gameplay/atomic-heart-2-767115.webp"
-        },
-        {
-          "name": "Darksiders 4",
-          "cover": "img/cover/darksiders-4-9908a7.webp",
-          "year": "Darksiders 4",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false,
-          "gameplay": "img/gameplay/darksiders-4-f8d8ca.webp"
-        },
-        {
-          "name": "Alien: Isolation 2",
-          "cover": "img/cover/alien-isolation-2-185c12.webp",
-          "year": "Alien: Isolation 2",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false,
-          "gameplay": "img/gameplay/alien-isolation-2-33fa84.webp"
-        },
-        {
-          "name": "Little Nemo and the Nightmare Fiends",
-          "cover": "img/cover/little-nemo-and-the-nightmare-fiends-0e6fc1.webp",
-          "year": "Ещё не объявлена",
-          "platform": "Желаемое стим",
-          "comment": "",
-          "completed": false,
-          "gameplay": "img/gameplay/little-nemo-and-the-nightmare-fiends-f13bf0.webp"
-        },
-        {
-          "name": "Tomb Raider: Legacy of Atlantis",
-          "cover": "img/cover/tomb-raider-legacy-of-atlantis-276879.webp",
-          "gameplay": "img/gameplay/tomb-raider-legacy-of-atlantis-a5873f.webp",
-          "year": "2027",
-          "platform": "Ожидаемые игры",
-          "comment": "",
-          "link": "",
-          "completed": false
-        }
-      ]
-    },
-    {
       "id": "tab_1796892664487",
       "name": "GTA",
       "heroBg": "",
@@ -4079,6 +3997,88 @@
           "gameplay": "img/gameplay/grand-theft-auto-vi-2026-ps6-3c2d03.webp",
           "year": "1997",
           "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "tab_1796720941480",
+      "name": "Ожидаемые игры",
+      "heroBg": "",
+      "games": [
+        {
+          "name": "Portal BAGLEY",
+          "cover": "img/cover/portal-bagley-666c2e.webp",
+          "gameplay": "img/gameplay/portal-bagley-5195e5.webp",
+          "year": "Ещё не объявлена",
+          "platform": "Ожидаемые игры",
+          "comment": "",
+          "link": "",
+          "completed": false,
+          "status": ""
+        },
+        {
+          "name": "Destroyed Aperture",
+          "cover": "img/cover/destroyed-aperture-bb1485.webp",
+          "year": "Ещё не объявлена",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false,
+          "gameplay": "img/gameplay/destroyed-aperture-443a8e.webp"
+        },
+        {
+          "name": "Санаторий у Седой Трески",
+          "cover": "img/cover/sanatoriy-u-sedoy-treski-113eb1.webp",
+          "year": "Ещё не объявлена",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false,
+          "gameplay": "img/gameplay/sanatoriy-u-sedoy-treski-22784e.webp"
+        },
+        {
+          "name": "Atomic Heart 2",
+          "cover": "img/cover/atomic-heart-2-ad7de1.webp",
+          "year": "Atomic Heart 2",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false,
+          "gameplay": "img/gameplay/atomic-heart-2-767115.webp"
+        },
+        {
+          "name": "Darksiders 4",
+          "cover": "img/cover/darksiders-4-9908a7.webp",
+          "year": "Darksiders 4",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false,
+          "gameplay": "img/gameplay/darksiders-4-f8d8ca.webp"
+        },
+        {
+          "name": "Alien: Isolation 2",
+          "cover": "img/cover/alien-isolation-2-185c12.webp",
+          "year": "Alien: Isolation 2",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false,
+          "gameplay": "img/gameplay/alien-isolation-2-33fa84.webp"
+        },
+        {
+          "name": "Little Nemo and the Nightmare Fiends",
+          "cover": "img/cover/little-nemo-and-the-nightmare-fiends-0e6fc1.webp",
+          "year": "Ещё не объявлена",
+          "platform": "Желаемое стим",
+          "comment": "",
+          "completed": false,
+          "gameplay": "img/gameplay/little-nemo-and-the-nightmare-fiends-f13bf0.webp"
+        },
+        {
+          "name": "Tomb Raider: Legacy of Atlantis",
+          "cover": "img/cover/tomb-raider-legacy-of-atlantis-276879.webp",
+          "gameplay": "img/gameplay/tomb-raider-legacy-of-atlantis-a5873f.webp",
+          "year": "2027",
+          "platform": "Ожидаемые игры",
           "comment": "",
           "link": "",
           "completed": false
