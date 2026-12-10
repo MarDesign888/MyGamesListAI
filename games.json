@@ -3627,6 +3627,143 @@
       "heroBg": "https://cdn2.steamgriddb.com/hero_thumb/1accdd0ee4cf7775f311ee228d73d074.jpg"
     },
     {
+      "id": "tab_1796892664487",
+      "name": "GTA",
+      "heroBg": "",
+      "games": [
+        {
+          "name": "Grand Theft Auto 1997",
+          "cover": "img/cover/grand-theft-auto-1997-e318b4.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-1997-7f86c6.webp",
+          "year": "1997",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto: London 1969 / 1961 1999",
+          "cover": "img/cover/grand-theft-auto-london-1969-1961-1999-805cd1.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-london-1969-1961-1999-112b4a.webp",
+          "year": "1999",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto 2",
+          "cover": "img/cover/grand-theft-auto-2-26df54.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-2-04adbd.webp",
+          "year": "1999",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto 3 2001",
+          "cover": "img/cover/grand-theft-auto-3-2001-e62f64.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-3-2001-e3a256.webp",
+          "year": "2001",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto: Vice City 2002",
+          "cover": "img/cover/grand-theft-auto-vice-city-2002-a0bdb9.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-vice-city-2002-d8ca1d.webp",
+          "year": "2002",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto: Advance 2004 GBA",
+          "cover": "img/cover/grand-theft-auto-advance-2004-gba-7aa69a.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-advance-2004-gba-08c202.webp",
+          "year": "1997",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto: San Andreas 2004",
+          "cover": "img/cover/grand-theft-auto-san-andreas-2004-62f0a5.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-san-andreas-2004-cd0da7.webp",
+          "year": "2005",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto: Liberty City Stories 2005 PSP",
+          "cover": "img/cover/grand-theft-auto-liberty-city-stories-2005-psp-8f67c4.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-liberty-city-stories-2005-psp-06ff74.webp",
+          "year": "2005",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto: Vice City Stories 2006  PSP",
+          "cover": "img/cover/grand-theft-auto-vice-city-stories-2006-psp-9817b0.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-vice-city-stories-2006-psp-301186.webp",
+          "year": "2002",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto IV 2008",
+          "cover": "img/cover/grand-theft-auto-iv-2008-ae6d29.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-iv-2008-ee8328.webp",
+          "year": "2008",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto: Chinatown Wars 2009",
+          "cover": "img/cover/grand-theft-auto-chinatown-wars-2009-d1bd21.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-chinatown-wars-2009-c5d447.webp",
+          "year": "2009",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto V 2013",
+          "cover": "img/cover/grand-theft-auto-v-2013-83f486.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-v-2013-86fe9b.webp",
+          "year": "2013",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Grand Theft Auto VI 2026 PS6",
+          "cover": "img/cover/grand-theft-auto-vi-2026-ps6-6e97db.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-vi-2026-ps6-3c2d03.webp",
+          "year": "1997",
+          "platform": "GTA",
+          "comment": "",
+          "link": "",
+          "completed": false
+        }
+      ]
+    },
+    {
       "id": "tab_1796551490039",
       "title": "Серия NFS",
       "games": [
@@ -3865,143 +4002,6 @@
       ],
       "name": "NFS",
       "heroBg": "https://i.pinimg.com/originals/de/72/49/de724935baf96b822907f07f76729098.jpg"
-    },
-    {
-      "id": "tab_1796892664487",
-      "name": "GTA",
-      "heroBg": "",
-      "games": [
-        {
-          "name": "Grand Theft Auto 1997",
-          "cover": "img/cover/grand-theft-auto-1997-e318b4.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-1997-7f86c6.webp",
-          "year": "1997",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Grand Theft Auto: London 1969 / 1961 1999",
-          "cover": "img/cover/grand-theft-auto-london-1969-1961-1999-805cd1.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-london-1969-1961-1999-112b4a.webp",
-          "year": "1999",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Grand Theft Auto 2",
-          "cover": "img/cover/grand-theft-auto-2-26df54.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-2-04adbd.webp",
-          "year": "1999",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Grand Theft Auto 3 2001",
-          "cover": "img/cover/grand-theft-auto-3-2001-e62f64.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-3-2001-e3a256.webp",
-          "year": "2001",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Grand Theft Auto: Vice City 2002",
-          "cover": "img/cover/grand-theft-auto-vice-city-2002-a0bdb9.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-vice-city-2002-d8ca1d.webp",
-          "year": "2002",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Grand Theft Auto: Advance 2004 GBA",
-          "cover": "img/cover/grand-theft-auto-advance-2004-gba-7aa69a.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-advance-2004-gba-08c202.webp",
-          "year": "1997",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Grand Theft Auto: San Andreas 2004",
-          "cover": "img/cover/grand-theft-auto-san-andreas-2004-62f0a5.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-san-andreas-2004-cd0da7.webp",
-          "year": "2005",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Grand Theft Auto: Liberty City Stories 2005 PSP",
-          "cover": "img/cover/grand-theft-auto-liberty-city-stories-2005-psp-8f67c4.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-liberty-city-stories-2005-psp-06ff74.webp",
-          "year": "2005",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Grand Theft Auto: Vice City Stories 2006  PSP",
-          "cover": "img/cover/grand-theft-auto-vice-city-stories-2006-psp-9817b0.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-vice-city-stories-2006-psp-301186.webp",
-          "year": "2002",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Grand Theft Auto IV 2008",
-          "cover": "img/cover/grand-theft-auto-iv-2008-ae6d29.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-iv-2008-ee8328.webp",
-          "year": "2008",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Grand Theft Auto: Chinatown Wars 2009",
-          "cover": "img/cover/grand-theft-auto-chinatown-wars-2009-d1bd21.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-chinatown-wars-2009-c5d447.webp",
-          "year": "2009",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Grand Theft Auto V 2013",
-          "cover": "img/cover/grand-theft-auto-v-2013-83f486.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-v-2013-86fe9b.webp",
-          "year": "2013",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Grand Theft Auto VI 2026 PS6",
-          "cover": "img/cover/grand-theft-auto-vi-2026-ps6-6e97db.webp",
-          "gameplay": "img/gameplay/grand-theft-auto-vi-2026-ps6-3c2d03.webp",
-          "year": "1997",
-          "platform": "GTA",
-          "comment": "",
-          "link": "",
-          "completed": false
-        }
-      ]
     },
     {
       "id": "tab_1796720941480",
