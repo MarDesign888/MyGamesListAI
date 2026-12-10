@@ -4326,7 +4326,7 @@
       "games": [
         {
           "name": "Alan Wake",
-          "cover": "https://cdn2.steamgriddb.com/grid/ef95b846b1e8469e32e7831643ca00ef.png",
+          "cover": "img/cover/alan-wake-234a70.webp",
           "gameplay": "",
           "year": "2010",
           "platform": "M0lodex",
@@ -4336,7 +4336,7 @@
         },
         {
           "name": "Alien: Isolation",
-          "cover": "https://cdn2.steamgriddb.com/grid/f6e41e22343d0c35855db09b72beb515.png",
+          "cover": "img/cover/alien-isolation-5bf300.webp",
           "gameplay": "",
           "year": "2014",
           "platform": "M0lodex",
@@ -4346,7 +4346,7 @@
         },
         {
           "name": "Alone in the Dark 2008",
-          "cover": "https://cdn2.steamgriddb.com/grid/08dcbc02933024170c61476fafc195a7.png",
+          "cover": "img/cover/alone-in-the-dark-2008-5b15ac.webp",
           "gameplay": "",
           "year": "2008",
           "platform": "M0lodex",
@@ -4356,7 +4356,7 @@
         },
         {
           "name": "Atomic Heart",
-          "cover": "https://cdn2.steamgriddb.com/grid/d667282afbb5f942498fdfc512b93d1f.png",
+          "cover": "img/cover/atomic-heart-ab6dba.webp",
           "gameplay": "",
           "year": "2023",
           "platform": "M0lodex",
@@ -4366,7 +4366,7 @@
         },
         {
           "name": "Bayonetta",
-          "cover": "https://cdn2.steamgriddb.com/grid/8cbebba5ae8eb3cb276021b630e21fbb.jpg",
+          "cover": "img/cover/bayonetta-9a78f5.webp",
           "gameplay": "",
           "year": "2009",
           "platform": "M0lodex",
@@ -4376,7 +4376,7 @@
         },
         {
           "name": "Bayonetta 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/db76ba9f1aadf1434c1d08a590f41fde.png",
+          "cover": "img/cover/bayonetta-2-e0677f.webp",
           "gameplay": "",
           "year": "2014",
           "platform": "M0lodex",
@@ -4386,7 +4386,7 @@
         },
         {
           "name": "Bayonetta 3",
-          "cover": "https://cdn2.steamgriddb.com/grid/886995438c8f55ae8934ba6b86d8ca5d.jpg",
+          "cover": "img/cover/bayonetta-3-10a9f8.webp",
           "gameplay": "",
           "year": "2022",
           "platform": "M0lodex",
@@ -4396,7 +4396,7 @@
         },
         {
           "name": "BioShock 2 Remastered",
-          "cover": "https://cdn2.steamgriddb.com/grid/6944d6e4078d4103781501c552ed8971.png",
+          "cover": "img/cover/bioshock-2-remastered-c8754a.webp",
           "gameplay": "",
           "year": "2016",
           "platform": "M0lodex",
@@ -4406,7 +4406,7 @@
         },
         {
           "name": "BioShock Infinite",
-          "cover": "https://cdn2.steamgriddb.com/grid/b937a56ac2082006f7b0a40ab60fe958.png",
+          "cover": "img/cover/bioshock-infinite-aab279.webp",
           "gameplay": "",
           "year": "2013",
           "platform": "M0lodex",
@@ -4416,7 +4416,7 @@
         },
         {
           "name": "BioShock Remastered",
-          "cover": "https://cdn2.steamgriddb.com/grid/a131d2c50f69d09b10a8bd38b387f8af.png",
+          "cover": "img/cover/bioshock-remastered-fd7e71.webp",
           "gameplay": "",
           "year": "2016",
           "platform": "M0lodex",
@@ -4426,7 +4426,7 @@
         },
         {
           "name": "Call of Duty: Advanced Warfare",
-          "cover": "https://cdn2.steamgriddb.com/grid/ff365cf2694d71ef4672f36c57ea8530.jpg",
+          "cover": "img/cover/call-of-duty-advanced-warfare-1b96df.webp",
           "gameplay": "",
           "year": "2014",
           "platform": "M0lodex",
@@ -4436,7 +4436,7 @@
         },
         {
           "name": "Control: Ultimate Edition",
-          "cover": "https://cdn2.steamgriddb.com/grid/2afc4cb06d0995aded2820397864a475.png",
+          "cover": "img/cover/control-ultimate-edition-02cc65.webp",
           "gameplay": "",
           "year": "2020",
           "platform": "M0lodex",
@@ -4446,7 +4446,7 @@
         },
         {
           "name": "Crash Bandicoot N. Sane Trilogy",
-          "cover": "https://cdn2.steamgriddb.com/grid/833a23c4071baf5389549ef117331bf3.png",
+          "cover": "img/cover/crash-bandicoot-n-sane-trilogy-313637.webp",
           "gameplay": "",
           "year": "2018",
           "platform": "M0lodex",
@@ -4456,7 +4456,7 @@
         },
         {
           "name": "Cuphead + The Delicious Last Course",
-          "cover": "https://cdn2.steamgriddb.com/grid/ba631584f59176d98b1c50ee297f42d2.png",
+          "cover": "img/cover/cuphead-the-delicious-last-course-9bc7bd.webp",
           "gameplay": "",
           "year": "2022",
           "platform": "M0lodex",
@@ -4466,7 +4466,7 @@
         },
         {
           "name": "Days Gone",
-          "cover": "https://cdn2.steamgriddb.com/grid/d60a556b10d7313b7e4026b4b9a19f32.png",
+          "cover": "img/cover/days-gone-3b9cc2.webp",
           "gameplay": "",
           "year": "2019",
           "platform": "M0lodex",
@@ -4476,7 +4476,7 @@
         },
         {
           "name": "DARK SOULS: REMASTERED",
-          "cover": "https://cdn2.steamgriddb.com/grid/fa09649961c5c38096ee815c1084b2f0.png",
+          "cover": "img/cover/dark-souls-remastered-4e71f9.webp",
           "gameplay": "",
           "year": "2018",
           "platform": "M0lodex",
@@ -4486,7 +4486,7 @@
         },
         {
           "name": "DARK SOULS II: Scholar of the First Sin",
-          "cover": "https://cdn2.steamgriddb.com/grid/221fec1d54a07a65c1ff500bcf1bc062.png",
+          "cover": "img/cover/dark-souls-ii-scholar-of-the-first-sin-9fab00.webp",
           "gameplay": "",
           "year": "2015",
           "platform": "M0lodex",
@@ -4496,7 +4496,7 @@
         },
         {
           "name": "DARK SOULS III",
-          "cover": "https://cdn2.steamgriddb.com/grid/9085f5ef67f2f7f0f38e869ffb5016a1.png",
+          "cover": "img/cover/dark-souls-iii-aaa0bb.webp",
           "gameplay": "",
           "year": "2016",
           "platform": "M0lodex",
@@ -4506,7 +4506,7 @@
         },
         {
           "name": "DOOM (2016)",
-          "cover": "https://cdn2.steamgriddb.com/grid/ef58f7ffe086514aa0164c7fc4f6cea8.png",
+          "cover": "img/cover/doom-2016-cd7d9c.webp",
           "gameplay": "",
           "year": "1993",
           "platform": "M0lodex",
@@ -4516,7 +4516,7 @@
         },
         {
           "name": "Dead Space 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/f5d589ab486178e83c95283826899b5f.png",
+          "cover": "img/cover/dead-space-2-2ee8bf.webp",
           "gameplay": "",
           "year": "2011",
           "platform": "M0lodex",
@@ -4526,7 +4526,7 @@
         },
         {
           "name": "Dead Space 3",
-          "cover": "https://cdn2.steamgriddb.com/grid/932d27a31541a871b167f05e3f411366.png",
+          "cover": "img/cover/dead-space-3-c9c67e.webp",
           "gameplay": "",
           "year": "2013",
           "platform": "M0lodex",
@@ -4536,7 +4536,7 @@
         },
         {
           "name": "Devil May Cry 4 Special Edition",
-          "cover": "https://cdn2.steamgriddb.com/grid/de4f29f26066e58bcb22da33eadd69bb.jpg",
+          "cover": "img/cover/devil-may-cry-4-special-edition-382d10.webp",
           "gameplay": "",
           "year": "2015",
           "platform": "M0lodex",
@@ -4546,7 +4546,7 @@
         },
         {
           "name": "Devil May Cry HD Collection",
-          "cover": "https://cdn2.steamgriddb.com/grid/ed42309c46d35a08997ff7aec56f7972.png",
+          "cover": "img/cover/devil-may-cry-hd-collection-4f7475.webp",
           "gameplay": "",
           "year": "2018",
           "platform": "M0lodex",
@@ -4556,7 +4556,7 @@
         },
         {
           "name": "DmC Devil May Cry",
-          "cover": "https://cdn2.steamgriddb.com/grid/8f9b3e314e064139921b5c1789d73f50.jpg",
+          "cover": "img/cover/dmc-devil-may-cry-b14ca3.webp",
           "gameplay": "",
           "year": "2013",
           "platform": "M0lodex",
@@ -4566,7 +4566,7 @@
         },
         {
           "name": "DmC Devil May Cry 5",
-          "cover": "https://cdn2.steamgriddb.com/grid/8f9b3e314e064139921b5c1789d73f50.jpg",
+          "cover": "img/cover/dmc-devil-may-cry-5-e4d711.webp",
           "gameplay": "",
           "year": "2013",
           "platform": "M0lodex",
@@ -4576,7 +4576,7 @@
         },
         {
           "name": "Far Cry 3",
-          "cover": "https://cdn2.steamgriddb.com/grid/00c9157a614a13927382c42cc26dbfd4.png",
+          "cover": "img/cover/far-cry-3-b95706.webp",
           "gameplay": "",
           "year": "2012",
           "platform": "M0lodex",
@@ -4586,7 +4586,7 @@
         },
         {
           "name": "Far Cry 3: Blood Dragon",
-          "cover": "https://cdn2.steamgriddb.com/grid/84aaa84129e365590aeb86b57697edb9.png",
+          "cover": "img/cover/far-cry-3-blood-dragon-7e6229.webp",
           "gameplay": "",
           "year": "2013",
           "platform": "M0lodex",
@@ -4596,7 +4596,7 @@
         },
         {
           "name": "Far Cry 5",
-          "cover": "https://cdn2.steamgriddb.com/grid/c60b6031ae9ebbef03aa963a21ab7ef9.png",
+          "cover": "img/cover/far-cry-5-e69858.webp",
           "gameplay": "",
           "year": "2018",
           "platform": "M0lodex",
@@ -4606,7 +4606,7 @@
         },
         {
           "name": "Far Cry New Dawn",
-          "cover": "https://cdn2.steamgriddb.com/grid/4608cc95c91a636d1ad8eff5b0f93666.jpg",
+          "cover": "img/cover/far-cry-new-dawn-765175.webp",
           "gameplay": "",
           "year": "2019",
           "platform": "M0lodex",
@@ -4616,7 +4616,7 @@
         },
         {
           "name": "Fallout 4",
-          "cover": "https://cdn2.steamgriddb.com/grid/2d92b989deeb771206e2f924073f81cd.png",
+          "cover": "img/cover/fallout-4-a601f8.webp",
           "gameplay": "",
           "year": "2015",
           "platform": "M0lodex",
@@ -4626,7 +4626,7 @@
         },
         {
           "name": "Grand Theft Auto V",
-          "cover": "https://cdn2.steamgriddb.com/grid/af0a25e27510f77d97634a6bbe653b13.jpg",
+          "cover": "img/cover/grand-theft-auto-v-1e99e0.webp",
           "gameplay": "",
           "year": "2013",
           "platform": "M0lodex",
@@ -4636,7 +4636,7 @@
         },
         {
           "name": "Hellblade: Senua’s Sacrifice",
-          "cover": "https://cdn2.steamgriddb.com/grid/e26c3e20ad7c46dbb43e2b08fdeb48bd.png",
+          "cover": "img/cover/hellblade-senua-s-sacrifice-344026.webp",
           "gameplay": "",
           "year": "2017",
           "platform": "M0lodex",
@@ -4646,7 +4646,7 @@
         },
         {
           "name": "Horizon Zero Dawn: Complete Edition",
-          "cover": "https://cdn2.steamgriddb.com/grid/eb607421d94ea054d3cf191ae493867a.png",
+          "cover": "img/cover/horizon-zero-dawn-complete-edition-e5f9a5.webp",
           "gameplay": "",
           "year": "2017",
           "platform": "M0lodex",
@@ -4656,7 +4656,7 @@
         },
         {
           "name": "Kingdom Come: Deliverance",
-          "cover": "https://cdn2.steamgriddb.com/grid/107e5674373e2e3e4b1a0fc42b7bb190.png",
+          "cover": "img/cover/kingdom-come-deliverance-df0e98.webp",
           "gameplay": "",
           "year": "2018",
           "platform": "M0lodex",
@@ -4666,7 +4666,7 @@
         },
         {
           "name": "Little Nemo: The Dream Master",
-          "cover": "https://cdn2.steamgriddb.com/grid/310cd2902ab455ac4b91125e051481b6.png",
+          "cover": "img/cover/little-nemo-the-dream-master-9813a4.webp",
           "gameplay": "",
           "year": "1990",
           "platform": "M0lodex",
@@ -4676,7 +4676,7 @@
         },
         {
           "name": "Mafia III: Definitive Edition",
-          "cover": "https://cdn2.steamgriddb.com/grid/44a7012302d104133c5c28386e21b3bf.png",
+          "cover": "img/cover/mafia-iii-definitive-edition-0d46aa.webp",
           "gameplay": "",
           "year": "2016",
           "platform": "M0lodex",
@@ -4686,7 +4686,7 @@
         },
         {
           "name": "Mirror's Edge Catalyst",
-          "cover": "https://cdn2.steamgriddb.com/grid/de7253fe8c9508d52b2d38a1ddb4b5f3.png",
+          "cover": "img/cover/mirror-s-edge-catalyst-e63d03.webp",
           "gameplay": "",
           "year": "2016",
           "platform": "M0lodex",
@@ -4696,7 +4696,7 @@
         },
         {
           "name": "Prey (2017)",
-          "cover": "https://cdn2.steamgriddb.com/grid/d166d6ef19f213edeece16fd1f0db8be.png",
+          "cover": "img/cover/prey-2017-6ea9af.webp",
           "gameplay": "",
           "year": "2006",
           "platform": "M0lodex",
@@ -4706,7 +4706,7 @@
         },
         {
           "name": "Psychonauts",
-          "cover": "https://cdn2.steamgriddb.com/grid/3ef66143a4e5311332f23b364425643e.png",
+          "cover": "img/cover/psychonauts-c81f11.webp",
           "gameplay": "",
           "year": "2005",
           "platform": "M0lodex",
@@ -4716,7 +4716,7 @@
         },
         {
           "name": "Psychonauts 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/68e065a0cb554618661c6272c0344eed.png",
+          "cover": "img/cover/psychonauts-2-6abf36.webp",
           "gameplay": "",
           "year": "2021",
           "platform": "M0lodex",
@@ -4726,7 +4726,7 @@
         },
         {
           "name": "Rise of the Tomb Raider",
-          "cover": "https://cdn2.steamgriddb.com/grid/1980515e2a40690448065e854fe5f6d6.png",
+          "cover": "img/cover/rise-of-the-tomb-raider-0f0a50.webp",
           "gameplay": "",
           "year": "2016",
           "platform": "M0lodex",
@@ -4736,7 +4736,7 @@
         },
         {
           "name": "S.T.A.L.K.E.R.: Зов Припяти",
-          "cover": "https://cdn2.steamgriddb.com/grid/e7c7f26e208f2cd121779b810d9e9096.jpg",
+          "cover": "img/cover/s-t-a-l-k-e-r-zov-pripyati-f3410c.webp",
           "gameplay": "",
           "year": "2008",
           "platform": "M0lodex",
@@ -4746,7 +4746,7 @@
         },
         {
           "name": "S.T.A.L.K.E.R.: Тень Чернобыля",
-          "cover": "https://cdn2.steamgriddb.com/grid/e7c7f26e208f2cd121779b810d9e9096.jpg",
+          "cover": "img/cover/s-t-a-l-k-e-r-ten-chernobylya-ff6a7b.webp",
           "gameplay": "",
           "year": "2008",
           "platform": "M0lodex",
@@ -4756,7 +4756,7 @@
         },
         {
           "name": "S.T.A.L.K.E.R.: Чистое небо",
-          "cover": "https://cdn2.steamgriddb.com/grid/e7c7f26e208f2cd121779b810d9e9096.jpg",
+          "cover": "img/cover/s-t-a-l-k-e-r-chistoe-nebo-40e3bc.webp",
           "gameplay": "",
           "year": "2008",
           "platform": "M0lodex",
@@ -4766,7 +4766,7 @@
         },
         {
           "name": "Sekiro: Shadows Die Twice",
-          "cover": "https://cdn2.steamgriddb.com/grid/97771715c7dd7daf009feeb60c49915a.png",
+          "cover": "img/cover/sekiro-shadows-die-twice-bd9955.webp",
           "gameplay": "",
           "year": "2019",
           "platform": "M0lodex",
@@ -4776,7 +4776,7 @@
         },
         {
           "name": "Shadow of the Tomb Raider",
-          "cover": "https://cdn2.steamgriddb.com/grid/97b0724d4dc613ce5bde0fcbe9267b71.png",
+          "cover": "img/cover/shadow-of-the-tomb-raider-a88d6a.webp",
           "gameplay": "",
           "year": "2018",
           "platform": "M0lodex",
@@ -4786,7 +4786,7 @@
         },
         {
           "name": "Sifu",
-          "cover": "https://cdn2.steamgriddb.com/grid/e24ff8d0d57d1bf2b1315673b2b896c1.jpg",
+          "cover": "img/cover/sifu-3f1b1e.webp",
           "gameplay": "",
           "year": "2022",
           "platform": "M0lodex",
@@ -4796,7 +4796,7 @@
         },
         {
           "name": "Star Wars Jedi: Fallen Order",
-          "cover": "https://cdn2.steamgriddb.com/grid/669aee218851553304392c2497857c4d.png",
+          "cover": "img/cover/star-wars-jedi-fallen-order-7d1786.webp",
           "gameplay": "",
           "year": "2019",
           "platform": "M0lodex",
@@ -4806,7 +4806,7 @@
         },
         {
           "name": "Stray",
-          "cover": "https://cdn2.steamgriddb.com/grid/5792570eae5e9fd09de1927180ff513c.png",
+          "cover": "img/cover/stray-23abb3.webp",
           "gameplay": "",
           "year": "2022",
           "platform": "M0lodex",
@@ -4816,7 +4816,7 @@
         },
         {
           "name": "Super Mario Odyssey",
-          "cover": "https://cdn2.steamgriddb.com/grid/505870c8848f2d550944bf64008c9472.png",
+          "cover": "img/cover/super-mario-odyssey-886939.webp",
           "gameplay": "",
           "year": "2017",
           "platform": "M0lodex",
@@ -4826,7 +4826,7 @@
         },
         {
           "name": "Spyro Reignited Trilogy",
-          "cover": "https://cdn2.steamgriddb.com/grid/2ec787605253160259e75efc0000e727.png",
+          "cover": "img/cover/spyro-reignited-trilogy-2f5497.webp",
           "gameplay": "",
           "year": "2019",
           "platform": "M0lodex",
@@ -4836,7 +4836,7 @@
         },
         {
           "name": "The Elder Scrolls V: Skyrim Special Edition",
-          "cover": "https://cdn2.steamgriddb.com/grid/17703b87394a1de22d7f2e8309443960.png",
+          "cover": "img/cover/the-elder-scrolls-v-skyrim-special-edition-ebf97b.webp",
           "gameplay": "",
           "year": "2016",
           "platform": "M0lodex",
@@ -4846,7 +4846,7 @@
         },
         {
           "name": "The Legend of Zelda: Link's Awakening",
-          "cover": "https://cdn2.steamgriddb.com/grid/0ec360c243d4a23244accb3d04851604.png",
+          "cover": "img/cover/the-legend-of-zelda-link-s-awakening-6a1c62.webp",
           "gameplay": "",
           "year": "1993",
           "platform": "M0lodex",
@@ -4856,7 +4856,7 @@
         },
         {
           "name": "The Legend of Zelda: Skyward Sword HD",
-          "cover": "https://cdn2.steamgriddb.com/grid/3c2033624959422ce2b7306217be6f84.png",
+          "cover": "img/cover/the-legend-of-zelda-skyward-sword-hd-21e598.webp",
           "gameplay": "",
           "year": "2021",
           "platform": "M0lodex",
@@ -4866,7 +4866,7 @@
         },
         {
           "name": "The Witcher",
-          "cover": "https://cdn2.steamgriddb.com/grid/063d72de79b4062205365e338f753b47.png",
+          "cover": "img/cover/the-witcher-c1fc5f.webp",
           "gameplay": "",
           "year": "2007",
           "platform": "M0lodex",
@@ -4876,7 +4876,7 @@
         },
         {
           "name": "The Witcher 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/df5042d2f18eae9df7a0d41857d87627.png",
+          "cover": "img/cover/the-witcher-2-a1b156.webp",
           "gameplay": "",
           "year": "2011",
           "platform": "M0lodex",
@@ -4886,7 +4886,7 @@
         },
         {
           "name": "The Witcher 3: Wild Hunt",
-          "cover": "https://cdn2.steamgriddb.com/grid/4904f82c12cecf6ec070fe77d7e913ce.png",
+          "cover": "img/cover/the-witcher-3-wild-hunt-9f3991.webp",
           "gameplay": "",
           "year": "2015",
           "platform": "M0lodex",
@@ -4896,7 +4896,7 @@
         },
         {
           "name": "Wolfenstein II: The New Colossus",
-          "cover": "https://cdn2.steamgriddb.com/grid/fab68d941875c19041a374166a67a8eb.jpg",
+          "cover": "img/cover/wolfenstein-ii-the-new-colossus-bbb4b0.webp",
           "gameplay": "",
           "year": "2017",
           "platform": "M0lodex",
@@ -4906,7 +4906,7 @@
         },
         {
           "name": "Wolfenstein: The New Order",
-          "cover": "https://cdn2.steamgriddb.com/grid/1c183ec2bf2e0b7cb725c5d2127d250b.png",
+          "cover": "img/cover/wolfenstein-the-new-order-fac59f.webp",
           "gameplay": "",
           "year": "2014",
           "platform": "M0lodex",
@@ -4916,7 +4916,7 @@
         },
         {
           "name": "Outlast",
-          "cover": "https://cdn2.steamgriddb.com/grid/25644b95de790aea9e0cb3d19b17a945.png",
+          "cover": "img/cover/outlast-16755b.webp",
           "gameplay": "",
           "year": "2013",
           "platform": "M0lodex",
@@ -4926,7 +4926,7 @@
         },
         {
           "name": "Mad Max",
-          "cover": "https://cdn2.steamgriddb.com/grid/11146d62a6c31fb9fac8ac8ac991e08d.png",
+          "cover": "img/cover/mad-max-f1cd6f.webp",
           "gameplay": "",
           "year": "2015",
           "platform": "M0lodex",
@@ -4996,7 +4996,7 @@
         },
         {
           "name": "The Long Dark",
-          "cover": "https://cdn2.steamgriddb.com/grid/edb0cd7f8358be6e2273b25a97ee95e4.png",
+          "cover": "img/cover/the-long-dark-059d94.webp",
           "gameplay": "",
           "year": "2017",
           "platform": "M0lodex",
@@ -5006,7 +5006,7 @@
         },
         {
           "name": "Thronebreaker: The Witcher Tales",
-          "cover": "https://cdn2.steamgriddb.com/grid/def6041160f19b89fa04d897b71aac98.png",
+          "cover": "img/cover/thronebreaker-the-witcher-tales-92569a.webp",
           "gameplay": "",
           "year": "2018",
           "platform": "M0lodex",
@@ -5026,7 +5026,7 @@
         },
         {
           "name": "RAGE",
-          "cover": "https://cdn2.steamgriddb.com/grid/748a516769a5b4377bd4d2febd8b452e.jpg",
+          "cover": "img/cover/rage-47df62.webp",
           "gameplay": "",
           "year": "2011",
           "platform": "M0lodex",
@@ -5036,7 +5036,7 @@
         },
         {
           "name": "Need for Speed: The Run",
-          "cover": "https://cdn2.steamgriddb.com/grid/635d6ac5890c766cfddd67b3e0bafab2.png",
+          "cover": "img/cover/need-for-speed-the-run-08d802.webp",
           "gameplay": "",
           "year": "2011",
           "platform": "M0lodex",
@@ -5046,7 +5046,7 @@
         },
         {
           "name": "Beyond: Two Souls",
-          "cover": "https://cdn2.steamgriddb.com/grid/871a84d1202eb7690577cdadfee758d7.png",
+          "cover": "img/cover/beyond-two-souls-9c747b.webp",
           "gameplay": "",
           "year": "2013",
           "platform": "M0lodex",
@@ -5056,7 +5056,7 @@
         },
         {
           "name": "Detroit: Become Human",
-          "cover": "https://cdn2.steamgriddb.com/grid/2078750ea356ba9fd472655dec36c068.png",
+          "cover": "img/cover/detroit-become-human-c3a385.webp",
           "gameplay": "",
           "year": "2020",
           "platform": "M0lodex",
@@ -5066,7 +5066,7 @@
         },
         {
           "name": "Heavy Rain",
-          "cover": "https://cdn2.steamgriddb.com/grid/931d35c12aaf15a8091baaae8ccb3e18.png",
+          "cover": "img/cover/heavy-rain-99e315.webp",
           "gameplay": "",
           "year": "2010",
           "platform": "M0lodex",
@@ -5076,7 +5076,7 @@
         },
         {
           "name": "Lego City Undercover",
-          "cover": "https://cdn2.steamgriddb.com/grid/efe0ef8a495f5639a1d2ccc80684f5d8.jpg",
+          "cover": "img/cover/lego-city-undercover-013ea1.webp",
           "gameplay": "",
           "year": "2017",
           "platform": "M0lodex",
@@ -5086,7 +5086,7 @@
         },
         {
           "name": "Death Stranding",
-          "cover": "https://cdn2.steamgriddb.com/grid/b4bd0050a889379bcec828d6f03ad227.png",
+          "cover": "img/cover/death-stranding-b4b225.webp",
           "gameplay": "",
           "year": "2019",
           "platform": "M0lodex",
@@ -5096,7 +5096,7 @@
         },
         {
           "name": "Firewatch",
-          "cover": "https://cdn2.steamgriddb.com/grid/aa9264d85b7225106a396c7816efc645.png",
+          "cover": "img/cover/firewatch-e4b134.webp",
           "gameplay": "",
           "year": "2016",
           "platform": "M0lodex",
@@ -5106,7 +5106,7 @@
         },
         {
           "name": "Max Payne 3",
-          "cover": "https://cdn2.steamgriddb.com/grid/c91d989c82b339a78ce0c05964eb2aaf.png",
+          "cover": "img/cover/max-payne-3-0bdfe5.webp",
           "gameplay": "",
           "year": "2012",
           "platform": "M0lodex",
@@ -5116,7 +5116,7 @@
         },
         {
           "name": "Bully: Scholarship Edition",
-          "cover": "https://cdn2.steamgriddb.com/grid/4b6291c280039eefb1bb0bb9c443e0bb.jpg",
+          "cover": "img/cover/bully-scholarship-edition-3c8044.webp",
           "gameplay": "",
           "year": "2008",
           "platform": "M0lodex",
@@ -5126,7 +5126,7 @@
         },
         {
           "name": "Dead Space",
-          "cover": "https://cdn2.steamgriddb.com/grid/26203c6ab63ff66fef12bbc3b8dad1c0.png",
+          "cover": "img/cover/dead-space-200d2f.webp",
           "gameplay": "",
           "year": "2008",
           "platform": "M0lodex",
