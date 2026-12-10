@@ -11,12 +11,12 @@
           "platform": "Nes",
           "comment": "Прохождение с варпами и без",
           "completed": false,
-          "gameplay": "https://igroutka.ru/uploads/posts/2017-01/1485945505_igra-super-mario-bros.jpg",
+          "gameplay": "img/gameplay/super-mario-bros-62f347.webp",
           "link": "https://mingame.ru/game/super-mario-bros"
         },
         {
           "name": "Battle City",
-          "cover": "https://yandex-images.clstorage.net/4zAN8b222/1e0127Dk_pU/3inatF5jd7ACEI2-fJxq_GKGwzGWpCCgCqUSEq9qyEVRnl08mmaLcQsh7Io2PoMSrj1lJi3qR5LqLzC_FNNuRcs5TKVM5GezRYNKP3vOLrh0RgLwVOXgNh99idvzohKPCYEBN0W1C2OacqJQMmCDTrztaLE4_Q0NPuX_81IJM9vdaBzxFvixMsvBAf0832b4t0GHfkgsMmbGeceSeaNchwlDzLMGeohxlzLtFqKuy4W4aiHzsDqKD_wh-jbdATeXF-_TdFJ9PD8FTwJ0MlAoMXWHST_Hpj_qBrbO0vDoWwqLC4O5gvcCuZJ0bJHk70GCMeAoNfU0iY05YzJy00Z8EBXmk3SZfXj4xkAJervZqX_0i0qwhiu1JEa7j9G94hRCjgPDOEQ1QvnVM-hS6uJBzXcj7Db9MooCPG0yedNKtJAc4t-z17zwMo4DzfX3nav0cAdHMU0vdqbCsEpQ_igQiY8NRPSFOktwk3RkkaqogU_-I2Q2-HwEjPNjdHAZA_Rd1adTfJLzunmCD838v5Tv_PzIzD8Ir_1gBrgKFfgq0QCGQcSzCn_GNp2zYZGjYkZHOGumNzk0Sor2rnl_m823EN1vF_3ZuD36z81HtfXfYHK6gwF1D6O0J0Y2A5L6b9-JgEAD8Et3S_sV-ikZ4u0Ny7LobvKz-ASNP-Y6cRbEOFEdpR6zE_I4uwwHxjL1nyIxsU7KMU4k_-dItgBaPiSdj8ANATZPNcl2l3djFK9tDwf4bW_1dP7PRvurNPqSCXbQ3OrWNVAz-fRHh8M8NFFrcTHMSrgHb3JoQzdN2fCokMEGiok2CH0C8pr-6x9ma8MAt6FgsnF3BIT9bzY5XgZy1x3gn_HX-rcyhEUGPTuZqj4wgAu2yaM0IcH6wlc-pt8HRA-ItUfxDXXUceiXb-7CS_ToLXGx9s1OvWd3vt2F_9cUJpb92nK6scsOyfi93CF-O4QI9oNk-iqNOA1X9w",
+          "cover": "img/cover/battle-city-c59a6e.webp",
           "year": "",
           "platform": "Nes",
           "comment": "Прохождение 50 уровней",
@@ -31,7 +31,7 @@
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/nTuMho1L6K8/maxresdefault.jpg",
+          "gameplay": "img/gameplay/battletoads-double-dragon-273183.webp",
           "link": "https://mingame.ru/game/battletoads-and-double-dragon-the-ultimate-team"
         },
         {
@@ -51,7 +51,7 @@
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/rlqYs05ySqQ/maxresdefault.jpg",
+          "gameplay": "img/gameplay/bomberman-5df8f6.webp",
           "link": "https://mingame.ru/game/bomberman"
         },
         {
@@ -61,28 +61,28 @@
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=379e29d8855c31879ce34d61346557ea-4872471-images-thumbs&n=13",
+          "gameplay": "img/gameplay/teenage-mutant-ninja-turtles-ii-the-arcade-game-e9054e.webp",
           "link": "https://mingame.ru/game/teenage-mutant-ninja-turtles-2-arcade-game-ru"
         },
         {
           "name": "Tom & Jerry: The Ultimate Game of Cat and Mouse!",
-          "cover": "https://howlongtobeat.com/games/Tom_and_Jerry_-_NES_-_EU.jpg?width=250",
+          "cover": "img/cover/tom-jerry-the-ultimate-game-of-cat-and-mouse-f431ba.webp",
           "year": "1991",
           "platform": "Nes",
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/tom-jerry-ru",
-          "gameplay": "https://avatars.mds.yandex.net/i?id=81d8e5921a07edfc53d78517bc4be1ef_sr-7045635-images-thumbs&n=13"
+          "gameplay": "img/gameplay/tom-jerry-the-ultimate-game-of-cat-and-mouse-23f3a6.webp"
         },
         {
           "name": "RoboCop 3",
-          "cover": "https://howlongtobeat.com/games/15138_RoboCop_3.png?width=250",
+          "cover": "img/cover/robocop-3-3cc07e.webp",
           "year": "1993",
           "platform": "Nes",
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/robocop-3-ru",
-          "gameplay": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_662128dbde15c92606f9c03a_662f5c9e5d04f00af1ddf24c/scale_1200"
+          "gameplay": "img/gameplay/robocop-3-c42d59.webp"
         },
         {
           "name": "Lode Runner",
@@ -92,37 +92,37 @@
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/lode-runner",
-          "gameplay": "https://asst2game.ru/uploads/posts/2022-11/lode-runner-4.webp"
+          "gameplay": "img/gameplay/lode-runner-60584f.webp"
         },
         {
           "name": "Mighty Final Fight",
-          "cover": "https://howlongtobeat.com/games/220px-Mighty_Final_Fight_(American_cover).jpg?width=250",
+          "cover": "img/cover/mighty-final-fight-a7a769.webp",
           "year": "1993",
           "platform": "Nes",
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/mighty-final-fight",
-          "gameplay": "https://i.ytimg.com/vi/oAs1ad7LSM8/hqdefault.jpg"
+          "gameplay": "img/gameplay/mighty-final-fight-02d276.webp"
         },
         {
           "name": "Teenage Mutant Ninja Turtles",
-          "cover": "https://howlongtobeat.com/games/256px-Tmnt-box.jpg?width=250",
+          "cover": "img/cover/teenage-mutant-ninja-turtles-57c5ee.webp",
           "year": "1989",
           "platform": "Nes",
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/teenage-mutant-ninja-turtles-ru",
-          "gameplay": "https://images.stopgame.ru/uploads/users/2024/533263/r1694x948/a89nqKcCWNxJ5nTj-pv3IA/00048.XJ1YaJE.jpg"
+          "gameplay": "img/gameplay/teenage-mutant-ninja-turtles-03db39.webp"
         },
         {
           "name": "Shatterhand",
-          "cover": "https://howlongtobeat.com/games/210px-Shatterhand_cover.jpg?width=250",
+          "cover": "img/cover/shatterhand-607787.webp",
           "year": "1991",
           "platform": "Nes",
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/shatterhand-ru",
-          "gameplay": "https://stratege.ru/sites/default/files/gallery/2/883/2ae/5215c6d1698665235d5d782812c0d3e3.png"
+          "gameplay": "img/gameplay/shatterhand-1fba62.webp"
         },
         {
           "name": "Castlevania",
@@ -132,7 +132,7 @@
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/castlevania-ru",
-          "gameplay": "https://images.stopgame.ru/uploads/users/2025/717782/00018.iWZhNnC.png"
+          "gameplay": "img/gameplay/castlevania-7debd5.webp"
         },
         {
           "name": "Ice Climber",
@@ -142,7 +142,7 @@
           "comment": "Пройти версию с тюленями(пиратка) 50лвл",
           "completed": false,
           "link": "https://mingame.ru/game/ice-climber-ru",
-          "gameplay": "https://i.ytimg.com/vi/bDatoEuNPJ0/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH2A4ACvAOKAgwIABABGH8gUCgTMA8=&amp;rs=AOn4CLC4NNuHvOHZep55IOmna5VfMaZKvw"
+          "gameplay": "img/gameplay/ice-climber-02620c.webp"
         },
         {
           "name": "Batman: The Video Game NES",
@@ -152,7 +152,7 @@
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/batman",
-          "gameplay": "https://avatars.mds.yandex.net/i?id=09ba0e82f1feab91b0c7190e299a5f78516192a7-5478356-images-thumbs&n=13"
+          "gameplay": "img/gameplay/batman-the-video-game-nes-43c3c0.webp"
         },
         {
           "name": "Captain America and the Avengers",
@@ -172,7 +172,7 @@
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/hudsons-adventure-island-ru",
-          "gameplay": "https://i.ytimg.com/vi/2RYKCFonkY0/maxresdefault.jpg"
+          "gameplay": "img/gameplay/adventure-island-693fd5.webp"
         },
         {
           "name": "Ninja Gaiden 1-3",
@@ -182,47 +182,47 @@
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/ninja-gaiden-ru",
-          "gameplay": "https://cubiq.ru/wp-content/uploads/2025/07/image25-3.png"
+          "gameplay": "img/gameplay/ninja-gaiden-1-3-34f104.webp"
         },
         {
           "name": "Terminator 2: Judgment Day",
-          "cover": "https://howlongtobeat.com/games/206641-the_terminator_2_large.jpg?width=250",
+          "cover": "img/cover/terminator-2-judgment-day-299cdc.webp",
           "year": "",
           "platform": "Nes",
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/the-terminator-2-judgment-day-ru",
-          "gameplay": "https://iv.okcdn.ru/getVideoPreview?id=9379910978223&idx=2&type=39&tkn=jtChvikcYvY79WKG02C4Hx8pMAI&fn=vid_w"
+          "gameplay": "img/gameplay/terminator-2-judgment-day-9f74e2.webp"
         },
         {
           "name": "Batman: Return of the Joker NES",
-          "cover": "https://howlongtobeat.com/games/885_Batman_Return_of_the_Joker.png?width=250",
+          "cover": "img/cover/batman-return-of-the-joker-nes-86f69b.webp",
           "year": "",
           "platform": "",
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/batman-return-of-the-joker-ru",
-          "gameplay": "https://dosgames.ru/public/images/game/22487/screenshot/nes-batman-return-of-the-joker-autor-5168.png"
+          "gameplay": "img/gameplay/batman-return-of-the-joker-nes-7d357d.webp"
         },
         {
           "name": "Metal Gear",
-          "cover": "https://howlongtobeat.com/games/1251476-0metalgear2_large.jpg?width=250",
+          "cover": "img/cover/metal-gear-c0dd30.webp",
           "year": "1987",
           "platform": "Nes",
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/metal-gear-ru",
-          "gameplay": "https://i.ytimg.com/vi/kQkITK5zCrg/maxresdefault.jpg"
+          "gameplay": "img/gameplay/metal-gear-25f432.webp"
         },
         {
           "name": "Batman Returns NES",
-          "cover": "https://avatars.mds.yandex.net/i?id=ffd0207da3189c2f0aa3751e6f87b04f_l-5232766-images-thumbs&n=13",
+          "cover": "img/cover/batman-returns-nes-6e05b6.webp",
           "year": "1992",
           "platform": "Nes",
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/batman-returns-ru",
-          "gameplay": "https://www.inverteddungeon.com/asteroidg/images/screenshots/batman_1992_nes_04.png"
+          "gameplay": "img/gameplay/batman-returns-nes-ecf5e2.webp"
         },
         {
           "name": "P.O.W.: Prisoners of War",
@@ -232,7 +232,7 @@
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/pow-prisoners-of-war-ru",
-          "gameplay": "https://avatars.mds.yandex.net/i?id=8d77ee5f3d9f143d591eba98903793e7_l-9842162-images-thumbs&n=13"
+          "gameplay": "img/gameplay/p-o-w-prisoners-of-war-167f3f.webp"
         },
         {
           "name": "Zen: Intergalactic Ninja",
@@ -242,75 +242,75 @@
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/zen-intergalactic-ninja-ru",
-          "gameplay": "https://stratege.ru/sites/default/files/gallery/2/883/2ae/bdac825b6c53fa7fefbb6fed9ff5446c.png"
+          "gameplay": "img/gameplay/zen-intergalactic-ninja-53c57d.webp"
         },
         {
           "name": "Young Indiana Jones Chronicles, The",
-          "cover": "https://cdn2.steamgriddb.com/grid/67e13cd3cf1d4aa2faf6d1fc615e23a7.jpg",
+          "cover": "img/cover/young-indiana-jones-chronicles-the-7992d4.webp",
           "year": "1993",
           "platform": "Nes",
           "comment": "",
           "completed": false,
           "link": "https://mingame.ru/game/the-young-indiana-jones-chronicles-ru",
-          "gameplay": "https://cubiq.ru/wp-content/uploads/2020/02/the-young-indiana-jones-chronicles.jpg"
+          "gameplay": "img/gameplay/young-indiana-jones-chronicles-the-2cd57c.webp"
         },
         {
           "name": "Legend of Zelda, The",
-          "cover": "https://cdn2.steamgriddb.com/grid/e49cc7c344acaf1160fd6c2a0190f056.png",
+          "cover": "img/cover/legend-of-zelda-the-5b1f5f.webp",
           "year": "1986",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://images.stopgame.ru/uploads/images/556726/form/2020/03/19/1584571270.jpg"
+          "gameplay": "img/gameplay/legend-of-zelda-the-74a5c3.webp"
         },
         {
           "name": "Bucky O'Hare",
-          "cover": "https://cdn2.steamgriddb.com/grid/7cda6a6ef6435d9f88ce616a9be7f598.png",
+          "cover": "img/cover/bucky-o-hare-139d9f.webp",
           "year": "1992",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://gamebomb.ru/files/galleries/001/b/bd/138789.jpg"
+          "gameplay": "img/gameplay/bucky-o-hare-5144e0.webp"
         },
         {
           "name": "Blaster Master",
-          "cover": "https://cdn2.steamgriddb.com/grid/768a658fabf9c53584a5e0c1cab6e3de.jpg",
+          "cover": "img/cover/blaster-master-1ae168.webp",
           "year": "1988",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/0vt4nTsg5q8/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGCUgZSgpMA8=&amp;rs=AOn4CLDal4UUDlw5JOyQYzh121oYdq71Xg"
+          "gameplay": "img/gameplay/blaster-master-2b4bca.webp"
         },
         {
           "name": "Kirby's Adventure",
-          "cover": "https://cdn2.steamgriddb.com/grid/549fbcedc81aeae88e6f566545d7baf3.jpg",
+          "cover": "img/cover/kirby-s-adventure-2c22c1.webp",
           "year": "1993",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=19b1803bf4b4571d3cb0e7e374b6d07e_l-8495915-images-thumbs&n=13"
+          "gameplay": "img/gameplay/kirby-s-adventure-66a2fb.webp"
         },
         {
           "name": "Alien 3",
-          "cover": "https://cdn2.steamgriddb.com/grid/95b05417ffc8fb50e79f1c69266d4598.png",
+          "cover": "img/cover/alien-3-aed66e.webp",
           "year": "1992",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/uTbUyYS0zvc/maxresdefault.jpg"
+          "gameplay": "img/gameplay/alien-3-75dc4e.webp"
         },
         {
           "name": "Metroid",
-          "cover": "https://cdn2.steamgriddb.com/grid/3f1f477b13ae93243c16cc90e518ee09.png",
+          "cover": "img/cover/metroid-0dfd8c.webp",
           "year": "1986",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=570b1ef988be2a0edb2850a6b6c7626247d0e09d-4218911-images-thumbs&n=13"
+          "gameplay": "img/gameplay/metroid-add1b4.webp"
         },
         {
           "name": "Blades of Steel",
-          "cover": "https://cdn2.steamgriddb.com/grid/8b73a16f10caac1a99f3df219c37a89c.png",
+          "cover": "img/cover/blades-of-steel-4f767d.webp",
           "year": "",
           "platform": "Nes",
           "comment": "",
@@ -319,7 +319,7 @@
         },
         {
           "name": "Rockin' Kats",
-          "cover": "https://cdn2.steamgriddb.com/grid/747ab677d86e03ceb0ad76f94bcc7b3f.png",
+          "cover": "img/cover/rockin-kats-ddffef.webp",
           "year": "",
           "platform": "Nes",
           "comment": "",
@@ -328,71 +328,71 @@
         },
         {
           "name": "Ghosts 'n Goblins",
-          "cover": "https://cdn2.steamgriddb.com/grid/bece005119a18546b9a4be3e6e299ec4.png",
+          "cover": "img/cover/ghosts-n-goblins-0d5438.webp",
           "year": "",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nes_5/H2x1_NES_GhostNGoblins.jpg"
+          "gameplay": "img/gameplay/ghosts-n-goblins-9653a1.webp"
         },
         {
           "name": "Lunar Pool",
-          "cover": "https://cdn2.steamgriddb.com/grid/24ae3cc57407baf2c740ce413fed2dce.png",
+          "cover": "img/cover/lunar-pool-180855.webp",
           "year": "",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=c2106c2276cdcf09f2c6bfabd755fb46_l-5318046-images-thumbs&n=13"
+          "gameplay": "img/gameplay/lunar-pool-3703a2.webp"
         },
         {
           "name": "Zelda II: The Adventure of Link",
-          "cover": "https://cdn2.steamgriddb.com/grid/657b0ad0569f3ceae3427be2623753cc.png",
+          "cover": "img/cover/zelda-ii-the-adventure-of-link-bc97b9.webp",
           "year": "1987",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/nq_O9qCftyM/maxresdefault.jpg"
+          "gameplay": "img/gameplay/zelda-ii-the-adventure-of-link-8dbd50.webp"
         },
         {
           "name": "Bram Stoker's Dracula",
-          "cover": "https://cdn2.steamgriddb.com/grid/0ec9b53298f22c499d45a3bfab49944b.png",
+          "cover": "img/cover/bram-stoker-s-dracula-10028e.webp",
           "year": "1993",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_667c4d2c2e8c0c244ddab6bd_667c6ff6ab7d4774f965c0af/scale_1200"
+          "gameplay": "img/gameplay/bram-stoker-s-dracula-d16930.webp"
         },
         {
           "name": "Little Samson",
-          "cover": "https://cdn2.steamgriddb.com/grid/241f3360c114425c150ff1a38d70d6b2.png",
+          "cover": "img/cover/little-samson-39d73e.webp",
           "year": "1992",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=8cc0c53e913a3de824d8b4dab2067a69_l-5244715-images-thumbs&n=13"
+          "gameplay": "img/gameplay/little-samson-326d33.webp"
         },
         {
           "name": "Rollergames",
-          "cover": "https://cdn2.steamgriddb.com/grid/a68ee8e8d2ca1cea83c67e9a9c887c5e.jpg",
+          "cover": "img/cover/rollergames-1eafac.webp",
           "year": "1990",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=019dcc0c32d78dff842bc0f55db7d0001874586e-10868638-images-thumbs&n=13"
+          "gameplay": "img/gameplay/rollergames-64d21a.webp"
         },
         {
           "name": "Snow Brothers",
-          "cover": "https://cdn2.steamgriddb.com/grid/6545a32087c3341e11d520648697f7e2.png",
+          "cover": "img/cover/snow-brothers-f2c921.webp",
           "year": "",
           "platform": "Nes",
           "comment": "",
           "completed": false,
           "status": "replay",
-          "gameplay": "https://cubiq.ru/wp-content/uploads/2024/04/izobrazhenie-8-4.jpeg"
+          "gameplay": "img/gameplay/snow-brothers-fc55ef.webp"
         },
         {
           "name": "MetalMech: Man & Machine",
-          "cover": "https://cdn2.steamgriddb.com/grid/d20cd97b179264772cd68d4deefffbd4.png",
+          "cover": "img/cover/metalmech-man-machine-ae51ae.webp",
           "year": "",
           "platform": "Nes",
           "comment": "",
@@ -401,25 +401,25 @@
         },
         {
           "name": "Mickey Mousecapade",
-          "cover": "https://cdn2.steamgriddb.com/grid/0dd7f0b6ee268d7ae402c25c36cb0d3b.png",
+          "cover": "img/cover/mickey-mousecapade-d52770.webp",
           "year": "1987",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/gff42oAxD2o/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG-B4AC0AWKAgwIABABGBUgcigRMA8=&rs=AOn4CLDZ_6HX2LHMXc3Xg76gJMGx1lHMrQ"
+          "gameplay": "img/gameplay/mickey-mousecapade-3b7915.webp"
         },
         {
           "name": "Legend of Kage, The",
-          "cover": "https://cdn2.steamgriddb.com/grid/6b627bbefa313e033064931628b1dbd7.png",
+          "cover": "img/cover/legend-of-kage-the-25384a.webp",
           "year": "1986",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=c1644ecd8b04a3a8c7a50b90ec4120b8_l-4289847-images-thumbs&n=13"
+          "gameplay": "img/gameplay/legend-of-kage-the-33fefa.webp"
         },
         {
           "name": "Final Fantasy 1-3",
-          "cover": "https://cdn2.steamgriddb.com/thumb/394c1ae2f6d71a956dbc6350d4551d57.jpg",
+          "cover": "img/cover/final-fantasy-1-3-569ee7.webp",
           "year": "2009",
           "platform": "Nes",
           "comment": "",
@@ -428,79 +428,79 @@
         },
         {
           "name": "Toxic Crusaders",
-          "cover": "https://img.byrutgame.org/uploads/posts/2026-09/a0393dc071_toxic-crusaders.webp",
+          "cover": "img/cover/toxic-crusaders-0fea5f.webp",
           "year": "1992",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://ru-files.vgtimes.ru/gallery/thumb/193949/2442991758_ss_e309aabf19fc33973ea2f0aaf409593dab00e.webp"
+          "gameplay": "img/gameplay/toxic-crusaders-b25310.webp"
         },
         {
           "name": "Heavy Barrel",
-          "cover": "https://cdn2.steamgriddb.com/grid/5f5d055af1b5351322ff061a914aa272.png",
+          "cover": "img/cover/heavy-barrel-b01d15.webp",
           "year": "",
           "platform": "Nes",
           "comment": "Пиратский хак \"Чип и дейл 3\"",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/get-mpic/6583032/img_id5964796803787857567.jpeg/orig"
+          "gameplay": "img/gameplay/heavy-barrel-c4d52a.webp"
         },
         {
           "name": "Cliffhanger",
-          "cover": "https://cdn2.steamgriddb.com/grid/5e4895500dbde306d029b711e2ea238b.png",
+          "cover": "img/cover/cliffhanger-43a791.webp",
           "year": "1993",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://emula.org/images/romsgallery/10497_6bfb3ba0c9e6a4e510c50c39aeb97b9_400.png"
+          "gameplay": "img/gameplay/cliffhanger-211d1b.webp"
         },
         {
           "name": "Karateka",
-          "cover": "https://cdn2.steamgriddb.com/grid/994a421b0909cb88574479db2e715b4e.png",
+          "cover": "img/cover/karateka-ca917e.webp",
           "year": "2012",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=41d053ec58d2c9f952477260d275c3ca1c98315d-3162694-images-thumbs&n=13"
+          "gameplay": "img/gameplay/karateka-f0f7c8.webp"
         },
         {
           "name": "Gremlins 2: The New Batch",
-          "cover": "https://cdn2.steamgriddb.com/grid/d8f93309ae153d1beaf0e5d83088e4ea.png",
+          "cover": "img/cover/gremlins-2-the-new-batch-9f325e.webp",
           "year": "",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://yandex-images.clstorage.net/RjVH53130/6b3190XsAHiF/v8EHx2lPzUo1ljBpq6HFcMOHQbWxUPbtQjiRd4ifNkOygyT6yVrr178srME9VQAsr6fq1b3VVI7hYdfVzaVc0Ou0I2KNP80bcSaUqAtgxCQCU3DhkMC2mNL4guRPuAFlNQUWfZuob8Ka-bnlyaFhHzw2r0PqIxbr41AXM9pTCVVe43f0HD2_mTJH4zkI0aaUwgcB4wE3VJ3WTXC1_woAd6a09s8byu5DKkl5Jy1QUs3fcg6wegBF-IJxVIJ60QtXnDBX9I-dvmuRx8KL-xDGBUE3ACIBJgUt9TyiVsy5MSR1BXRtinivcqp7i4aOYvIuTsJ-48uAJcrCY1dyeMIqpY6jtmbNv34rYmUgiVsAB4dwVaGSE0Z1XFV_YZecKZJkhJSkHSn7vWJLW1nWbuFzz4yALrHoExbbcGCF8eii-QcsA_RE_c9_SiJlIpmJ82XVs1VD49F31D5UzMC2vZjBpcdXZp2KGp1Dm1ibpi9yIQ7-4Z5CKyIGufIxNBHLUIt2zsGFl23OLdpxR4CL6aNGhqJ0c2JR5lT8BQ8AF21rcGZ1xnTe-pr-YShLuYZv0pCMb7CdYGoSFcshQOVjuWApFr8SBpcfTb24Q7VT6HjytGVQZhKTUuX2b4UOkkWPCTBUtpZ0rTnbzgDKmQi3DlNgL50D3LIocEf7YYJXclhBWVSvIcaXDP-d6YHkwrs7wSSk48YToaE1lf-XvIG1zriiFvVXd08am5yxiXu618xR4AwPcd9RunAUaIOjB4GKE2mFD-MGpI_dzTlyRuFbW1Hn1FIUcOGw1pSeR9whNc3o0ASlB0av-eguQxjoq1QcElDv_zPckMiTlfnwApdQOsBJp94QthVcz54aMzfiu3uh5jZjlaCjEwfU7oV9cQePCEA1lmUlnbhYPjH7KzsE7TJQDr2BvMEYM7f4YHAUU-rDK2S9gSXkbT9sKcGkAJoaQvals8Wg4EGUNg5lXYBEM"
+          "gameplay": "img/gameplay/gremlins-2-the-new-batch-e96e63.webp"
         },
         {
           "name": "Wrecking Crew",
-          "cover": "https://cdn2.steamgriddb.com/grid/f06067263051b3f5a73ddeebadf6faab.png",
+          "cover": "img/cover/wrecking-crew-b03695.webp",
           "year": "1984",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6995a270d2ab01060366eadb_6995ae96d56e1b3a49b14ad0/scale_1200"
+          "gameplay": "img/gameplay/wrecking-crew-d587a9.webp"
         },
         {
           "name": "Choujikuu Yousai: Macross",
-          "cover": "https://cdn2.steamgriddb.com/grid/e911087c91c63c9d3e7ee83e372d10f7.png",
+          "cover": "img/cover/choujikuu-yousai-macross-9b20a7.webp",
           "year": "1985",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://habrastorage.org/r/w780/getpro/geektimes/post_images/140/831/630/140831630505ec8b9b38de6affff2d28.jpg"
+          "gameplay": "img/gameplay/choujikuu-yousai-macross-9d5eea.webp"
         },
         {
           "name": "Hello Kitty World",
-          "cover": "https://cdn2.steamgriddb.com/grid/1d766651fcec0fa25b2750d296b73c2e.png",
+          "cover": "img/cover/hello-kitty-world-05af94.webp",
           "year": "1992",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://images.igdb.com/igdb/image/upload/t_1080p/sc9rl8.jpg"
+          "gameplay": "img/gameplay/hello-kitty-world-c8265c.webp"
         },
         {
           "name": "Mega Man 1-6",
-          "cover": "https://cdn2.steamgriddb.com/grid/20f16dbde9f389fb902074b9a48881a3.png",
+          "cover": "img/cover/mega-man-1-6-06ed1d.webp",
           "year": "1987",
           "platform": "Nes",
           "comment": "",
@@ -509,16 +509,16 @@
         },
         {
           "name": "Prince of Persia",
-          "cover": "https://cdn2.steamgriddb.com/thumb/c9fbf64b4fc0f9c54754262003c7d798.jpg",
+          "cover": "img/cover/prince-of-persia-713125.webp",
           "year": "2008",
           "platform": "Nes",
           "comment": "",
           "completed": false,
-          "gameplay": "https://img.gamepix.com/games/prince-of-persia/cover/prince-of-persia.png?w=1200&amp;ar=16:10"
+          "gameplay": "img/gameplay/prince-of-persia-424342.webp"
         }
       ],
       "name": "NES",
-      "heroBg": "https://img.goodfon.ru/wallpaper/nbig/b/e6/dendi-igrovaia-pristavka-dendy-super-mario-bros-games-nostal.webp"
+      "heroBg": "img/hero/nes-c9a0ca.webp"
     },
     {
       "id": "tab_1796541285557",
