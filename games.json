@@ -3719,7 +3719,8 @@
           "platform": "GTA",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": true,
+          "status": "completed"
         },
         {
           "name": "Grand Theft Auto IV 2008",
