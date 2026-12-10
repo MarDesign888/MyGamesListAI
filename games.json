@@ -3669,7 +3669,8 @@
           "platform": "GTA",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": true,
+          "status": "completed"
         },
         {
           "name": "Grand Theft Auto: Vice City 2002",
