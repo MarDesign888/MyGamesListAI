@@ -4861,7 +4861,7 @@
         {
           "name": "Grand Theft Auto: London 1969 / 1961 1999",
           "cover": "img/cover/grand-theft-auto-london-1969-1961-1999-805cd1.webp",
-          "gameplay": "https://upload.wikimedia.org/wikipedia/ru/0/05/GTA_London_1961_Screenshot.png?20170703191835",
+          "gameplay": "img/gameplay/grand-theft-auto-london-1969-1961-1999-112b4a.webp",
           "year": "1999",
           "platform": "GTA",
           "comment": "",
@@ -4871,7 +4871,7 @@
         {
           "name": "Grand Theft Auto 2",
           "cover": "img/cover/grand-theft-auto-2-26df54.webp",
-          "gameplay": "https://media.2x2tv.ru/content/images/2024/01/MV5BMGE4ZTBkZWQtNDYwMi00Zjc1LTliNmItZThlNDBjYjdhYTBlXkEyXkFqcGdeQXVyNTY0MDIzNzM@._V1_.jpg",
+          "gameplay": "img/gameplay/grand-theft-auto-2-04adbd.webp",
           "year": "1999",
           "platform": "GTA",
           "comment": "",
@@ -4881,7 +4881,7 @@
         {
           "name": "Grand Theft Auto 3 2001",
           "cover": "img/cover/grand-theft-auto-3-2001-e62f64.webp",
-          "gameplay": "https://websoftex.ru/wp-content/uploads/2019/12/grand-theft-auto3.jpg",
+          "gameplay": "img/gameplay/grand-theft-auto-3-2001-e3a256.webp",
           "year": "2001",
           "platform": "GTA",
           "comment": "",
@@ -4901,7 +4901,7 @@
         {
           "name": "Grand Theft Auto: Advance 2004 GBA",
           "cover": "img/cover/grand-theft-auto-advance-2004-gba-1f183e.webp",
-          "gameplay": "https://avatars.mds.yandex.net/i?id=65ec82685250cec4d9e8d53c7a9ca9bf_l-5354250-images-thumbs&n=13",
+          "gameplay": "img/gameplay/grand-theft-auto-advance-2004-gba-bcc03b.webp",
           "year": "1997",
           "platform": "GTA",
           "comment": "",
@@ -4911,7 +4911,7 @@
         {
           "name": "Grand Theft Auto: San Andreas 2004",
           "cover": "img/cover/grand-theft-auto-san-andreas-2004-62f0a5.webp",
-          "gameplay": "https://gamemag.ru/images/imagemanager/cache/d6/a301/d6a301_1-.jpg",
+          "gameplay": "img/gameplay/grand-theft-auto-san-andreas-2004-cd0da7.webp",
           "year": "2005",
           "platform": "GTA",
           "comment": "",
@@ -4921,7 +4921,7 @@
         {
           "name": "Grand Theft Auto: Liberty City Stories 2005 PSP",
           "cover": "img/cover/grand-theft-auto-liberty-city-stories-2005-psp-8f67c4.webp",
-          "gameplay": "https://i.ytimg.com/vi/Kk3yJtgArMs/maxresdefault.jpg",
+          "gameplay": "img/gameplay/grand-theft-auto-liberty-city-stories-2005-psp-06ff74.webp",
           "year": "2005",
           "platform": "GTA",
           "comment": "",
@@ -4931,7 +4931,7 @@
         {
           "name": "Grand Theft Auto: Vice City Stories 2006  PSP",
           "cover": "img/cover/grand-theft-auto-vice-city-stories-2006-psp-9817b0.webp",
-          "gameplay": "https://kiberzona72.ru/upload/iblock/1a2/in3zhb9wkt95dz2qhcskfcjc2dtbwkru.jpg",
+          "gameplay": "img/gameplay/grand-theft-auto-vice-city-stories-2006-psp-301186.webp",
           "year": "2002",
           "platform": "GTA",
           "comment": "",
@@ -4941,7 +4941,7 @@
         {
           "name": "Grand Theft Auto IV 2008",
           "cover": "img/cover/grand-theft-auto-iv-2008-ae6d29.webp",
-          "gameplay": "https://avatars.mds.yandex.net/i?id=e3b614dcebe16dc17b60f111b85e33e1_l-5210406-images-thumbs&n=13",
+          "gameplay": "img/gameplay/grand-theft-auto-iv-2008-ee8328.webp",
           "year": "2008",
           "platform": "GTA",
           "comment": "",
@@ -4951,7 +4951,7 @@
         {
           "name": "Grand Theft Auto: Chinatown Wars 2009",
           "cover": "img/cover/grand-theft-auto-chinatown-wars-2009-d1bd21.webp",
-          "gameplay": "https://cdn.mos.cms.futurecdn.net/tNgP3uoafGr3mch7vKef8R.jpg",
+          "gameplay": "img/gameplay/grand-theft-auto-chinatown-wars-2009-c5d447.webp",
           "year": "2009",
           "platform": "GTA",
           "comment": "",
@@ -4961,7 +4961,7 @@
         {
           "name": "Grand Theft Auto V 2013",
           "cover": "img/cover/grand-theft-auto-v-2013-83f486.webp",
-          "gameplay": "https://img.ixbt.site/live/images/original/32/47/74/2024/07/08/dbbeca0c88.png",
+          "gameplay": "img/gameplay/grand-theft-auto-v-2013-86fe9b.webp",
           "year": "2013",
           "platform": "GTA",
           "comment": "",
@@ -4970,8 +4970,8 @@
         },
         {
           "name": "Grand Theft Auto VI 2026 PS6",
-          "cover": "https://iwant.games/wp-content/uploads/grand-theft-auto-gta-6-thumb-2.jpg",
-          "gameplay": "https://vkplay.ru/hotbox/content_files/StoriesFile/2023/11/23/06ba959bfb04461e96fa73f46112024f.jpeg",
+          "cover": "img/cover/grand-theft-auto-vi-2026-ps6-6e97db.webp",
+          "gameplay": "img/gameplay/grand-theft-auto-vi-2026-ps6-3c2d03.webp",
           "year": "1997",
           "platform": "GTA",
           "comment": "",
