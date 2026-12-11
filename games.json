@@ -4857,7 +4857,8 @@
           "platform": "M0lodex",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": true,
+          "status": "completed"
         },
         {
           "name": "The Legend of Zelda: Skyward Sword HD",
