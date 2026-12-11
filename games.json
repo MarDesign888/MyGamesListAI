@@ -4797,7 +4797,8 @@
           "platform": "M0lodex",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "planned_no"
         },
         {
           "name": "Star Wars Jedi: Fallen Order",
