@@ -4485,7 +4485,8 @@
           "platform": "M0lodex",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": true,
+          "status": "completed"
         },
         {
           "name": "DARK SOULS II: Scholar of the First Sin",
