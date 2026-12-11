@@ -4343,7 +4343,8 @@
           "platform": "M0lodex",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": true,
+          "status": "completed"
         },
         {
           "name": "Alone in the Dark 2008",
