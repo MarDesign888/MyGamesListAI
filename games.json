@@ -4648,8 +4648,8 @@
           "platform": "M0lodex",
           "comment": "",
           "link": "",
-          "completed": false,
-          "status": "replay"
+          "completed": true,
+          "status": "completed"
         },
         {
           "name": "Horizon Zero Dawn: Complete Edition",
