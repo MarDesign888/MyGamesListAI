@@ -4837,7 +4837,8 @@
           "platform": "M0lodex",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": true,
+          "status": "completed"
         },
         {
           "name": "The Elder Scrolls V: Skyrim Special Edition",
