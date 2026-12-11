@@ -825,142 +825,142 @@
       "games": [
         {
           "name": "Lara Croft: Guardian of Light",
-          "cover": "https://cdn2.steamgriddb.com/grid/b17d01ad1d318ebada604f4e75fff8e1.png",
+          "cover": "img/cover/lara-croft-guardian-of-light-f3ed07.webp",
           "year": "2010",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://cdn.kanobu.ru/images/2010/03/06/41eb26af-d2fa-48a0-9508-cee68fae4d52.jpg"
+          "gameplay": "img/gameplay/lara-croft-guardian-of-light-aca327.webp"
         },
         {
           "name": "Prince of Persia: Lost Crown",
-          "cover": "https://cdn2.steamgriddb.com/grid/8dd416ae211439aa0860ce5e9579627b.png",
+          "cover": "img/cover/prince-of-persia-lost-crown-2dd681.webp",
           "year": "2024",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/get-mpic/5418200/2a0000018e6107a14c5984f75deb0664a313/orig"
+          "gameplay": "img/gameplay/prince-of-persia-lost-crown-259b83.webp"
         },
         {
           "name": "The Bard's Tale",
-          "cover": "https://cdn2.steamgriddb.com/grid/fadfdf637107815db80af769d997a32d.png",
+          "cover": "img/cover/the-bard-s-tale-407d79.webp",
           "year": "2005",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://newcdn.igromania.ru/mnt/game_screenshots_gallery/3/0/2/0/5/355780/d362af8e9b3d8842_original.jpg"
+          "gameplay": "img/gameplay/the-bard-s-tale-8f56a3.webp"
         },
         {
           "name": "The Walking Dead: Season One - Three",
-          "cover": "https://cdn2.steamgriddb.com/grid/add7ef939fdb278717731689fc456f66.png",
+          "cover": "img/cover/the-walking-dead-season-one-three-bd44c8.webp",
           "year": "2013",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=20976314e53b89c7a9bff032eb6f0c8a_l-5273370-images-thumbs&n=13"
+          "gameplay": "img/gameplay/the-walking-dead-season-one-three-f4160a.webp"
         },
         {
           "name": "This War of Mine",
-          "cover": "https://avatars.mds.yandex.net/i?id=552120cdad2b6f23d9b0de10499063cf4bc8eda4-5235709-images-thumbs&n=13",
+          "cover": "img/cover/this-war-of-mine-f0f88e.webp",
           "year": "2014",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://chameleon-games.ru/images/cms/data/img_product/this_war_of_mine/this_war_of_mine_screenshot_4.webp"
+          "gameplay": "img/gameplay/this-war-of-mine-1aa1c4.webp"
         },
         {
           "name": "GTA: Liberty City Stories",
-          "cover": "https://cdn2.steamgriddb.com/thumb/6ba32142b6b23ecd32a4c0aff11c2c41.jpg",
+          "cover": "img/cover/gta-liberty-city-stories-e00448.webp",
           "year": "2015",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://images.stopgame.ru/news/2015/12/18/r50Aq6o6764kesy.jpg"
+          "gameplay": "img/gameplay/gta-liberty-city-stories-3c9fec.webp"
         },
         {
           "name": "Oddworld: Stranger's Wrath",
-          "cover": "https://cdn2.steamgriddb.com/grid/68b6001ca39c4ebf82b21d214a4dd07c.png",
+          "cover": "img/cover/oddworld-stranger-s-wrath-d9c733.webp",
           "year": "2005",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/get-mpic/5362248/img_id5523056877651053514.jpeg/orig"
+          "gameplay": "img/gameplay/oddworld-stranger-s-wrath-c2b341.webp"
         },
         {
           "name": "Titan Quest: Ultimate Edition",
-          "cover": "https://cdn2.steamgriddb.com/grid/54612a6d3936e08c7dd0cea318ac84c9.png",
+          "cover": "img/cover/titan-quest-ultimate-edition-d82139.webp",
           "year": "2007",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://pdalife.to/app/5ffde7b495bbd/img7.jpg"
+          "gameplay": "img/gameplay/titan-quest-ultimate-edition-eda42f.webp"
         },
         {
           "name": "Life is Strange",
-          "cover": "https://cdn2.steamgriddb.com/grid/759bb631d23a3535c2b55dfd91c4807b.jpg",
+          "cover": "img/cover/life-is-strange-6e831b.webp",
           "year": "2015",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://images.stopgame.ru/uploads/images/442857/form/2017/05/09/1494329680.jpg"
+          "gameplay": "img/gameplay/life-is-strange-00c6ca.webp"
         },
         {
           "name": "Leo's Fortune",
-          "cover": "https://cdn2.steamgriddb.com/grid/c578b62099f8ac80c1f66028b53f7f07.png",
+          "cover": "img/cover/leo-s-fortune-436990.webp",
           "year": "2015",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://newcdn.igromania.ru/mnt/game_screenshots_gallery/3/3/0/d/2/106227/44223b362fd898b7_original.jpg"
+          "gameplay": "img/gameplay/leo-s-fortune-7566e0.webp"
         },
         {
           "name": "DOOM",
-          "cover": "https://cdn2.steamgriddb.com/grid/ef58f7ffe086514aa0164c7fc4f6cea8.png",
+          "cover": "img/cover/doom-66624d.webp",
           "year": "1993",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://yandex-images.clstorage.net/RjVH53130/6b3190XsAHiF/v8EHx2lPzUo1ljBpq6HFcMOHQbWxUPbtQjiBd-2KVjPntmHfzK8OZw8MafRYJXU56rK_8J3wdP7EgdfVzaVMwIukA6KNP80bcSaUqAtgxCQCU3DhkMC2mNL4guRPuAFlNQUWfZuob8Ka-bnlyaFhHzw2r0PqIxbr41AXM9pTCVVe43f0HD2_mTJH4zkI0aaUwgcB4wE3VJ3WTXC1_woAd6a09s8byu5DKkl5Jy1QUs3fcg6wegBF-IJxVIJ60QtXnDBX9I-dvmuRx8KL-xDGBUE3ACIBJgUt9TyiVsy5MSR1BXRtinivcqp7i4aOYvIuTsJ-48uAJcrCY1dyeMIqpY6jtmbNv34rYmUgiVsAB4dwVaGSE0Z1XFV_YZecKZJkhJSkHSn7vWJLW1nWbuFzz4yALrHoExbbcGCF8eii-QcsA_RE_c9_SiJlIpmJ82XVs1VD49F31D5UzMC2vZjBpcdXZp2KGp1Dm1ibpi9yIQ7-4Z5CKyIGufIxNBHLUIt2zsGFl23OLdpxR4CL6aNGhqJ0c2JR5lT8BQ8AF21rcGZ1xnTe-pr-YShLuYZv0pCMb7CdYGoSFcshQOVjuWApFr8SBpcfTb24Q7VT6HjytGVQZhKTUuX2b4UOkkWPCTBUtpZ0rTnbzgDKmQi3DlNgL50D3LIocEf7YYJXclhBWVSvIcaXDP-d6YHkwrs7wSSk48YToaE1lf-XvIG1zriiFvVXd08am5yxiXu618xR4AwPcd9RunAUaIOjB4GKE2mFD-MGpI_dzTlyRuFbW1Hn1FIUcOGw1pSeR9whNc3o0ASlB0av-eguQxjoq1QcElDv_zPckMiTlfnwApdQOsBJp94QthVcz54aMzfiu3uh5jZjlaCjEwfU7oV9cQePCEA1lmUlnbhYPjH7KzsE7TJQDr2BvMEYM7f4YHAUU-rDK2S9gSXkbT9sKcGkAJoaQvals8Wg4EGUNg5lXYBEM"
+          "gameplay": "img/gameplay/doom-c13105.webp"
         },
         {
           "name": "Kingdom Two Crowns",
-          "cover": "https://store-images.s-microsoft.com/image/apps.50703.71673052342730938.755a1636-e311-4e76-b788-08cd89fc0781.6b300305-6096-42c6-a3b6-58256debb2ef",
+          "cover": "img/cover/kingdom-two-crowns-8dff7c.webp",
           "year": "2018",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://coop-land.ru/uploads/posts/2018-12/1544515910_5.jpg"
+          "gameplay": "img/gameplay/kingdom-two-crowns-61f1e9.webp"
         },
         {
           "name": "Serious Sam",
-          "cover": "https://cdn2.steamgriddb.com/grid/0a1e1d8da51f5dd7077a7f2748b10d58.png",
+          "cover": "img/cover/serious-sam-fea0e3.webp",
           "year": "2011",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://indie-torrent.ru/_pu/2/45567900.jpg"
+          "gameplay": "img/gameplay/serious-sam-edff82.webp"
         },
         {
           "name": "LEGO Batman: Beyond Gotham",
-          "cover": "https://cdn2.steamgriddb.com/grid/22a7338a58e71ec0243bd42bf4fc36c2.png",
+          "cover": "img/cover/lego-batman-beyond-gotham-99a2a4.webp",
           "year": "2014",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/get-mpic/4725655/2a0000018a9def72d5eb8618706383ad14c5/orig"
+          "gameplay": "img/gameplay/lego-batman-beyond-gotham-0943ff.webp"
         },
         {
           "name": "Diablo Immortal",
-          "cover": "https://cdn2.steamgriddb.com/grid/07bebe11d855e84b702360749fcbc9b9.png",
+          "cover": "img/cover/diablo-immortal-2cf23e.webp",
           "year": "",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=73ef19eee70a56fc16fb7255428fe541_l-5161315-images-thumbs&n=13"
+          "gameplay": "img/gameplay/diablo-immortal-c97981.webp"
         },
         {
           "name": "DOOM II",
-          "cover": "https://cdn2.steamgriddb.com/grid/2b4a31d8f333db874891affd5ca41593.png",
+          "cover": "img/cover/doom-ii-8c73f3.webp",
           "year": "1994",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -969,16 +969,16 @@
         },
         {
           "name": "This Is the Police",
-          "cover": "https://cdn2.steamgriddb.com/grid/709a76e418675b743018a0e6824b5c03.png",
+          "cover": "img/cover/this-is-the-police-706acb.webp",
           "year": "2016",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://newcdn.igromania.ru/mnt/game_screenshots_gallery/1/4/0/1/b/90294/f330dd99bf0877e6_original.jpg"
+          "gameplay": "img/gameplay/this-is-the-police-01664d.webp"
         },
         {
           "name": "Beholder",
-          "cover": "https://cdn2.steamgriddb.com/grid/898071a054f0e8c95a736fc773b4d872.png",
+          "cover": "img/cover/beholder-999a63.webp",
           "year": "2016",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -987,124 +987,124 @@
         },
         {
           "name": "Final Fantasy IV (3D REMAKE)",
-          "cover": "https://cdn2.steamgriddb.com/grid/37f4c213b804c6c482950f625ca80f0e.png",
+          "cover": "img/cover/final-fantasy-iv-3d-remake-08d5d0.webp",
           "year": "1991",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://i.ytimg.com/vi/m8fs_s0jako/maxresdefault.jpg"
+          "gameplay": "img/gameplay/final-fantasy-iv-3d-remake-7bb717.webp"
         },
         {
           "name": "LEGO Batman: DC Super Heroes",
-          "cover": "https://cdn2.steamgriddb.com/grid/054aa0c776ea3619ab5edbc4f7b819da.png",
+          "cover": "img/cover/lego-batman-dc-super-heroes-e0938b.webp",
           "year": "2012",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/get-mpic/4012682/2a00000193b58bdca2d83c14d3c14c9ddcef/orig"
+          "gameplay": "img/gameplay/lego-batman-dc-super-heroes-6dc798.webp"
         },
         {
           "name": "Oddmar",
-          "cover": "https://cdn2.steamgriddb.com/grid/ff928e71244fa01b6bf70d18b02d0205.jpg",
+          "cover": "img/cover/oddmar-1bff75.webp",
           "year": "2018",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=067b409e91fc529baada5491af12b4e9_l-5257302-images-thumbs&n=13"
+          "gameplay": "img/gameplay/oddmar-e0dc42.webp"
         },
         {
           "name": "This Is the Police 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/e57c2ea8bc374f42905b2aaa709b257e.png",
+          "cover": "img/cover/this-is-the-police-2-079e8c.webp",
           "year": "2018",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://cdn.kanobu.ru/screenshots/88/9ad80cb2-4d5f-4a27-b5de-2277c5384eb3.jpg"
+          "gameplay": "img/gameplay/this-is-the-police-2-ddd237.webp"
         },
         {
           "name": "Life is Strange: Before the Storm",
-          "cover": "https://yandex-images.clstorage.net/4zAN8b222/1e0127Dk_pU/3inatF5jd7ACEI2-fJxq_GKGwzGWpCCgCqUTh27riASRH90rWGeKpkthrB-i_xeGbCkkJ7h_UhGpO7C4wxZvxQr4zmTJ8rexRwJPLXofbvkxgZP0xiJhodzmEtx0ItUMSsCEd0f5ALZetGyepHiHQ7WmNHh4NkGAM60_ONpJu5te5Fi503p39cDCx7Z63qa4ewZBtogksSaOuItZ_u4Qj0SKirTP8Id4mrnl1iEqigP64KS2MP1FB3rvt_9dS3lfWyHXsdc2vXIPR4Mz99NoNniPTznG7XPgQPkE0_Ni0EBNygP_yH0FMNWzYVur4o9Fe2fi97r6zI1zKfLxXsm8HZNl2facsb97T0dIM7MUqzlzgcawR6Py7EN2RV55rJBNDMlO9Yc1ADiVMqeZ66LIAv-k7Pq6tYpOtyr6911GuROTbtn6VDG2fwOABvI73uN6tw6K9EUodmBO945aui4URslIDT-D_gE2Ev5mluIrjkVzZ6ywejcDTj8q_7nTyHYd1WcTsxT8fzqPT0O9cZXvdrcHwv0BIPqvxfnL2jHo0E6JDQs9QncIepK56dNvbYCCdmeler0_xQb9Kz7xnc5z0NhokX1XsXfyy84I9vYWorQ9Toi2jq685AizzNZ4r5DAgIoJeEz-DntV-qjb4qAIyz7v5PX2s0-FNe60PdPJupibZhx02PC3OMKAwrzzV2F-vMmI9szttynD941RM2-eQINCzTMO-E42VzysmWAtikZ04ql19H8FADTpczsYAn7Vle2YuZZxdncKBoF9Mhgq_rnHSTiFrTerQ37EGr7glcHOwQO_A7aIsd8869GrqYfP_Olgczh4Ssw7rnay08B4EZcuVLaSdrd9Q8IGtHze6Tx8xkbwROI25wJwCtb4qRcMQU_NsUxwyjTev6RdpC7JQP9hafY5MwmFdm22MxoKOBnWqdc1H3a-u0rOCzxxXaZ3swPAtc-iPeMBMEARNo",
+          "cover": "img/cover/life-is-strange-before-the-storm-0ec240.webp",
           "year": "2017",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://images.stopgame.ru/uploads/images/560022/form/2020/04/27/1587987558.jpg"
+          "gameplay": "img/gameplay/life-is-strange-before-the-storm-2f6384.webp"
         },
         {
           "name": "Just Cause: Mobile",
-          "cover": "https://cdn2.steamgriddb.com/grid/9707fe6c04d0d1a0e611ad54ec908ceb.png",
+          "cover": "img/cover/just-cause-mobile-aebbba.webp",
           "year": "2006",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://ru5-files.vgtimes.ru/gallery/thumb/178508/bandicam-2020-12-14-20-30-29-264.webp"
+          "gameplay": "img/gameplay/just-cause-mobile-a1778c.webp"
         },
         {
           "name": "This War of Mine: Stories",
-          "cover": "https://cdn2.steamgriddb.com/grid/e089cde0cb1dba5629577807517594e5.png",
+          "cover": "img/cover/this-war-of-mine-stories-bc7f4c.webp",
           "year": "2014",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=4c6d313a8617b311af4900e52624bc34_l-12885208-images-thumbs&n=13"
+          "gameplay": "img/gameplay/this-war-of-mine-stories-775ace.webp"
         },
         {
           "name": "Castlevania: Symphony of the Night",
-          "cover": "https://cdn2.steamgriddb.com/grid/13e50e203d8be253cc8cd7fbe1509c63.png",
+          "cover": "img/cover/castlevania-symphony-of-the-night-d5ed45.webp",
           "year": "1997",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://cdn.mos.cms.futurecdn.net/wnwkoeMExNFpxRtRDyQwRD.jpg"
+          "gameplay": "img/gameplay/castlevania-symphony-of-the-night-22f484.webp"
         },
         {
           "name": "Final Fantasy VII: Ever Crisis",
-          "cover": "https://cdn2.steamgriddb.com/grid/7bbb477346965a6f16096cff9b9c0af1.png",
+          "cover": "img/cover/final-fantasy-vii-ever-crisis-9fa16e.webp",
           "year": "2023",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=72f8504003e2ac830407936db3091f82df47fb3d-10092505-images-thumbs&n=13"
+          "gameplay": "img/gameplay/final-fantasy-vii-ever-crisis-5e240a.webp"
         },
         {
           "name": "Skul: The Hero Slayer",
-          "cover": "https://cdn2.steamgriddb.com/grid/d8a45190fc521b50c81b835ebefa2cf9.png",
+          "cover": "img/cover/skul-the-hero-slayer-c86b16.webp",
           "year": "2020",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://yandex-images.clstorage.net/RjVH53130/6b3190GZsSjk/myXiFkzPDEsQVpSZm6CgFbN38LEQQeadVqlBZ-zuw5fHZgAavB_bd99MjUFtVUVJyseq9R3FIcv0Z7c0GOAJxcuxA3N4Kg1ehCfl6X5h9JDTljBhMjb0bxXOQ-SfOGHUJmYkD6lrCrOrSgpATeMiz-2yjbK4gvY4obLXc3niKHcMEyXWHu9eOzMXQRla89QGcYfBUYBnRN0U3NBVf4rhtqfnlL9pqe5CmJjpBOwQsuy-oeyT-zNWuqOwFaBZ4rvXDeGGVj9drfpThsIpWzLUFyA34iBShHduJY8D5P0ocATm1hSNmwhNcDh7eLScQwNs3pOsgfjDVKmCQgczuHD59c2hdfTdXw3qkgTzS_qCxndQRkJjkUUn_obP8nUtWNOH9Mb1rUlYrfO5mrr2zBEg_-2CHoIqQMTJUeClk_pSyYXMwDX030_fGfBWMEsY8wRG8SRD0DBkBk_VDrG279hwZtTnJa6LKOxg61vIl3zi48794JzTm6DnOyORR1GLgVmEnlBm1n1dv0nTBSFqKHKE13HmEhPwxda8ZM0DJ_2bAOa3xZa9qQiswFrZWcZ_wKL-7pJPokrSlQuB8TaCCIErBw4yVCSuPi4YIebTeEmDh9TTdZISYpc03iT_wHf96MOnh6R0bxg5zUGqeqt1PhLgnLyiD2D4w3Qq8bMmsciBOLUuY5Z1P21tK7EnYNhIsXQEsOWAoHFndW-2vYO2_grg59UVN42qWQ9DKlk5Bz3xcpzvMe1BqDCmeMFihnMIsruXfrNl1xyNDbtyV9EKK_Fl57GEUMDR53Y_xK_T5s_qA5Rn56Yeu9rfAJq6yUU-MAB_bqCe4DjhFqvhQFeAuANohS2QJKYfbS1Lc7Xgi_uzxjbx9JJhgdU031Se4ISs2EIkd5VF3SuKLiCaW4v3XmHQ30yhDpK74saog4M0ESvyWXXfo9Y1_UxMqGMmMNv78JSlExRyQXCWh-2mfsOF0"
+          "gameplay": "img/gameplay/skul-the-hero-slayer-bdcf25.webp"
         },
         {
           "name": "Spy Fox in Dry Cereal",
-          "cover": "https://cdn2.steamgriddb.com/grid/7289106c3ebccb21877f9a50b697e761.png",
+          "cover": "img/cover/spy-fox-in-dry-cereal-16bbcb.webp",
           "year": "1997",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/i?id=f6d352ceaee3c754ef42edb1719a76ff_l-5208099-images-thumbs&n=13"
+          "gameplay": "img/gameplay/spy-fox-in-dry-cereal-1479f2.webp"
         },
         {
           "name": "Thimbleweed Park",
-          "cover": "https://cdn2.steamgriddb.com/grid/dd75d67912095a58866697d129fdd0e7.png",
+          "cover": "img/cover/thimbleweed-park-29a718.webp",
           "year": "2017",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/store/software/switch/70010000000494/94c2ce369bace5fbe3074d7a10397f56fdb58e6876ff52e07f28f66fccf8c6e1"
+          "gameplay": "img/gameplay/thimbleweed-park-1e23e1.webp"
         },
         {
           "name": "FINAL FANTASY V",
-          "cover": "https://cdn2.steamgriddb.com/grid/577ec2ef9f9451f9fbace1d089f8d09f.png",
+          "cover": "img/cover/final-fantasy-v-6d9ead.webp",
           "year": "1992",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://images.stopgame.ru/screenshots/20624/final_fantasy_v-1.jpg"
+          "gameplay": "img/gameplay/final-fantasy-v-d03f8e.webp"
         },
         {
           "name": "FINAL FANTASY VIII Remastered",
-          "cover": "https://cdn2.steamgriddb.com/grid/bd3619a717aa2d6eb7f05c22ee5156f1.jpg",
+          "cover": "img/cover/final-fantasy-viii-remastered-654c3c.webp",
           "year": "2019",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1113,43 +1113,43 @@
         },
         {
           "name": "Streets of Rage 4",
-          "cover": "https://images.gog-statics.com/f5858805cdb9d5a5e01e055ea03cbcea0b02e98d2a11d6a6ac10bab0db8ffc08.jpg",
+          "cover": "img/cover/streets-of-rage-4-c38a71.webp",
           "year": "2020",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://newcdn.igromania.ru/mnt/game_screenshots_gallery/8/7/c/f/9/1030640/ee410870e30b0256_original.jpg"
+          "gameplay": "img/gameplay/streets-of-rage-4-cc1045.webp"
         },
         {
           "name": "Beholder 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/8453f7c7a8a7490a7b772c1dae143fd1.png",
+          "cover": "img/cover/beholder-2-c4cb03.webp",
           "year": "2018",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://cdn.kanobu.ru/screenshots/58/33c83836-c29b-4e70-838c-5b013033077a.jpg"
+          "gameplay": "img/gameplay/beholder-2-429af7.webp"
         },
         {
           "name": "SpellForce: Heroes & Magic",
-          "cover": "https://cdn2.steamgriddb.com/grid/2d869290175b1b7ee948e97f44b0fcbd.png",
+          "cover": "img/cover/spellforce-heroes-magic-8dd21b.webp",
           "year": "2006",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://trashbox.ru/ifiles2/1263835_d32e12_screen-2.jpg_minx2.jpg/spellforce-heroes-magic-1.2.5-9.webp"
+          "gameplay": "img/gameplay/spellforce-heroes-magic-a8306d.webp"
         },
         {
           "name": "Despotism 3k",
-          "cover": "https://cdn2.steamgriddb.com/grid/29f4077e442da394330b94591c122cd3.jpg",
+          "cover": "img/cover/despotism-3k-7da2e5.webp",
           "year": "2018",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://ru-files.vgtimes.ru/gallery/thumb/180583/0eb9f29dee05954995d1ba4bfd1246eb.webp"
+          "gameplay": "img/gameplay/despotism-3k-6443ed.webp"
         },
         {
           "name": "Baldur's Gate: Dark Alliance",
-          "cover": "https://cdn2.steamgriddb.com/grid/8c96e86e1741e694e08303f09e906eef.png",
+          "cover": "img/cover/baldur-s-gate-dark-alliance-5d5696.webp",
           "year": "2001",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1157,7 +1157,7 @@
         },
         {
           "name": "DREDGE",
-          "cover": "https://cdn2.steamgriddb.com/grid/8acfa9f115e0586c27db3edc6857942c.png",
+          "cover": "img/cover/dredge-694586.webp",
           "year": "2022",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1165,7 +1165,7 @@
         },
         {
           "name": "Metal Slug 3",
-          "cover": "https://cdn2.steamgriddb.com/grid/a49646ec0f73e4f4d604ace0f5772dfb.png",
+          "cover": "img/cover/metal-slug-3-c65d77.webp",
           "year": "2000",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1173,7 +1173,7 @@
         },
         {
           "name": "The Final Station on SHIELD",
-          "cover": "https://cdn2.steamgriddb.com/grid/8fa991e05a3e4f5850929cc1f474de00.png",
+          "cover": "img/cover/the-final-station-on-shield-e73636.webp",
           "year": "2016",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1181,7 +1181,7 @@
         },
         {
           "name": "Oddworld: Munch's Oddysee",
-          "cover": "https://cdn2.steamgriddb.com/grid/48dabb65fcf645f8d7f8a8ec26b3e010.png",
+          "cover": "img/cover/oddworld-munch-s-oddysee-b7cc8c.webp",
           "year": "2010",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1189,7 +1189,7 @@
         },
         {
           "name": "Castlevania Grimoire of Souls",
-          "cover": "https://cdn2.steamgriddb.com/grid/a3b6769352978b936f543df8ad630c31.png",
+          "cover": "img/cover/castlevania-grimoire-of-souls-824187.webp",
           "year": "2019",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1197,7 +1197,7 @@
         },
         {
           "name": "Children of Morta",
-          "cover": "https://cdn2.steamgriddb.com/grid/0e541ef1a7e2524dbde7e3d7b5f64923.png",
+          "cover": "img/cover/children-of-morta-8d3454.webp",
           "year": "2019",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1205,7 +1205,7 @@
         },
         {
           "name": "CHRONO TRIGGER",
-          "cover": "https://cdn2.steamgriddb.com/grid/abc617f05e41620356626cf7761d5143.png",
+          "cover": "img/cover/chrono-trigger-38a00a.webp",
           "year": "1995",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1213,7 +1213,7 @@
         },
         {
           "name": "Fran Bow",
-          "cover": "https://cdn2.steamgriddb.com/grid/4dfc4b81e77387298bc1b6beb5cfdc10.jpg",
+          "cover": "img/cover/fran-bow-d977e5.webp",
           "year": "2015",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1221,7 +1221,7 @@
         },
         {
           "name": "River City Girls",
-          "cover": "https://cdn2.steamgriddb.com/grid/c126e32469eebe76edca3299f6c9e775.jpg",
+          "cover": "img/cover/river-city-girls-4944cb.webp",
           "year": "2019",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1229,7 +1229,7 @@
         },
         {
           "name": "Return to Monkey Island",
-          "cover": "https://cdn2.steamgriddb.com/grid/e7783c5ca74aaf0232de4929017b6832.png",
+          "cover": "img/cover/return-to-monkey-island-90a7c5.webp",
           "year": "2022",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1237,7 +1237,7 @@
         },
         {
           "name": "Moonlighter",
-          "cover": "https://avatars.mds.yandex.net/i?id=c0b34ee565d5f0c5bb5fa2bdc95f284a_l-5710085-images-thumbs&n=13",
+          "cover": "img/cover/moonlighter-ef05d3.webp",
           "year": "2007",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1245,7 +1245,7 @@
         },
         {
           "name": "Full Pipe Adventure",
-          "cover": "https://cdn2.steamgriddb.com/grid/6927a744d2710f212027cb117a2dd8dc.png",
+          "cover": "img/cover/full-pipe-adventure-ab5e14.webp",
           "year": "2006",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1253,7 +1253,7 @@
         },
         {
           "name": "Leisure Suit Larry: Reloaded",
-          "cover": "https://cdn2.steamgriddb.com/grid/885c854510f9551e52b27825d24ddf5c.jpg",
+          "cover": "img/cover/leisure-suit-larry-reloaded-55f74e.webp",
           "year": "2013",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1261,25 +1261,25 @@
         },
         {
           "name": "Angelo and Deemon: One Hell of a Quest",
-          "cover": "https://avatars.mds.yandex.net/i?id=9d1472eeae710b4a92b133092f910d79_l-9083123-images-thumbs&n=13",
+          "cover": "img/cover/angelo-and-deemon-one-hell-of-a-quest-753785.webp",
           "year": "2019",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc6gtr.jpg"
+          "gameplay": "img/gameplay/angelo-and-deemon-one-hell-of-a-quest-1c7cd7.webp"
         },
         {
           "name": "Shovel Knight Pocket Dungeon",
-          "cover": "https://yandex-images.clstorage.net/4zAN8b222/1e0127Dk_pU/3inatF5jd7ACEI2-fJxq_GKGwzGWpCCgCqUTU-2_CRARSx3pT3PfMR93e550fhZH-j-wsu1rB9AquqkuBBR6xN_sSaWOZOGkktbYvHxdKns11gd2gCU35poyBVetKQoQkcSHNUZ7xPvSfaRVqe1DhXtoomB8O0jLb2R_85bEttOeL9D5Wzr0eYSKAjS8Ga27vU0Ht0hkfWFIcEtRfa5YTghBDfmD-Mqx3L4sXC4jh4jyICcycXsHjf-qNziSQ_-RFuhX-5n-8bwLggZ4dp5iPvnIirqG6n7oRv8FmL9olg-HywB1QzfD8VX1K9Gsa8iCdq2t-nQ9hgq5670_G8n2V1PmVHlcvDn4BcVN_3SXIj4yyM59ReV15s92hNY-ZJWAxkaKuwM6gvIY_2SZqWOIA7Bv7bozegLJt-a9cF0KMlRb4Ff2WbI58wXJhX99k275fAlGtw2msWmDMoZduuiYAQ1CSTmHMUdzWzVgUqhtD89xYOQzdT2OCvesffLUCrpUXq7ZeJa8f_rPgMWytNbiNjlGDPwBqrFgyzvCVTYnEw9IwsL_QzkHNl03oduhIY-I_iVpdXv6iwr-Zrr6EkJ4VZ_ml36TcXL1TU6G_7weprdyDYt_TGg7KYFwTdtwbN5FT86LuAO3DrFfcq9SpyBIy78t5Ljzs8OCv-nxdpjBsJAVKtl5Wjkx-8BHCb581K_5uEeOPo-iuq6BMA-Ye6EVAQ5JwHgNNw15mzntVOdtSg27b2Y1cT6Jj_Jp87rSRLGX0iwSsp50P3BEikc_vZtnf_uGT3HEIr-gQP5G2PsjlYhHAk33BrZA-lW14Boh6sIN_CetsXy3AYQ7bz-9nYi-0Nel2XCYsD2ziIVDOHyRLrt8TwG3B-B6oU82h5f6b9SGic4LvoR7z3Sbu6_cY2_DjrOrojYyOAIMMuo-9t7B8xMXJBC62Lh8NAsGzjh1Vye3cccMNEirtWTJcwzX8U",
+          "cover": "img/cover/shovel-knight-pocket-dungeon-3b1533.webp",
           "year": "2021",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://ru-files.vgtimes.ru/gallery/thumb/182955/1639336246_3973.webp"
+          "gameplay": "img/gameplay/shovel-knight-pocket-dungeon-f11e05.webp"
         },
         {
           "name": "The Revenge of Shinobi Classic",
-          "cover": "https://cdn2.steamgriddb.com/grid/7dc9600dd3d594ab6a4017596a7b8f0f.png",
+          "cover": "img/cover/the-revenge-of-shinobi-classic-06d4b1.webp",
           "year": "",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1295,7 +1295,7 @@
         },
         {
           "name": "Leisure Suit Larry - Wet Dreams Dry Twice",
-          "cover": "https://cdn2.steamgriddb.com/grid/aebf825f224710bf5838e6826297ea57.png",
+          "cover": "img/cover/leisure-suit-larry-wet-dreams-dry-twice-f2debc.webp",
           "year": "2020",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1303,7 +1303,7 @@
         },
         {
           "name": "River City Girls 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/7f7e29fe75750ce7eea726cc8e8f4238.png",
+          "cover": "img/cover/river-city-girls-2-52324c.webp",
           "year": "2022",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1311,7 +1311,7 @@
         },
         {
           "name": "The Banner Saga 1-2",
-          "cover": "https://cdn2.steamgriddb.com/grid/20511798b8e64f95501c65475c2319c5.png",
+          "cover": "img/cover/the-banner-saga-1-2-d3a270.webp",
           "year": "2014",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1319,7 +1319,7 @@
         },
         {
           "name": "Bad North",
-          "cover": "https://cdn2.steamgriddb.com/grid/7a78e42e31cdc44023ae8558c26e5261.png",
+          "cover": "img/cover/bad-north-49eba6.webp",
           "year": "2018",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1327,7 +1327,7 @@
         },
         {
           "name": "Disco Elysium: The Final Cut",
-          "cover": "https://cdn2.steamgriddb.com/grid/e17233dc1c4e3457d5a259c06c7eb502.jpg",
+          "cover": "img/cover/disco-elysium-the-final-cut-e3f837.webp",
           "year": "2019",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1335,7 +1335,7 @@
         },
         {
           "name": "XCOM 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/4ef7777b93b5ab78ecda776e9b28f158.png",
+          "cover": "img/cover/xcom-2-5cb303.webp",
           "year": "2016",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1343,7 +1343,7 @@
         },
         {
           "name": "Fallout: A Post Nuclear Role Playing Game",
-          "cover": "https://cdn2.steamgriddb.com/grid/dd2087cb0a1847a79e93fd58ddfb8cce.png",
+          "cover": "img/cover/fallout-a-post-nuclear-role-playing-game-30c920.webp",
           "year": "1997",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1351,7 +1351,7 @@
         },
         {
           "name": "Into the Breach",
-          "cover": "https://cdn2.steamgriddb.com/grid/57cc6cf1085483203f401a3517b3b520.png",
+          "cover": "img/cover/into-the-breach-262429.webp",
           "year": "2018",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1359,7 +1359,7 @@
         },
         {
           "name": "The Wolf Among Us",
-          "cover": "https://cdn2.steamgriddb.com/grid/5fb272a4907bbea419e44c2d624fdb72.png",
+          "cover": "img/cover/the-wolf-among-us-55d986.webp",
           "year": "2013",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1367,7 +1367,7 @@
         },
         {
           "name": "Party Hard",
-          "cover": "https://cdn2.steamgriddb.com/grid/5db913f047a7130c1836652b2ee21e8e.jpg",
+          "cover": "img/cover/party-hard-b4f6a1.webp",
           "year": "2015",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1380,11 +1380,11 @@
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://newcdn.igromania.ru/mnt/news/4/3/7/3/1/2/102723/dd49fcfb45619fc0_original.jpg"
+          "gameplay": "img/gameplay/octopath-traveler-9c5152.webp"
         },
         {
           "name": "Minecraft: Story Mode",
-          "cover": "https://cdn2.steamgriddb.com/grid/7a42d04dbcdcccece898bfbc2bb6d326.png",
+          "cover": "img/cover/minecraft-story-mode-77fae0.webp",
           "year": "2015",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1392,7 +1392,7 @@
         },
         {
           "name": "Space Rangers: Quest",
-          "cover": "https://cdn2.steamgriddb.com/grid/45de4c355fdadb97e2d3711ebcc5ba1d.png",
+          "cover": "img/cover/space-rangers-quest-ba081c.webp",
           "year": "2016",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1400,16 +1400,16 @@
         },
         {
           "name": "Encodya",
-          "cover": "https://images.gog-statics.com/b65a62abb2ca07a0bc0155e87e9944b5d19b6159f6931a592e26ffe63d0eac14.jpg",
+          "cover": "img/cover/encodya-6d78ae.webp",
           "year": "2020",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://avatars.mds.yandex.net/get-mpic/18716369/2a0000019c99eb3e014a18a3dfaca167eefe/orig"
+          "gameplay": "img/gameplay/encodya-2de869.webp"
         },
         {
           "name": "Commandos 2 HD Remaster",
-          "cover": "https://cdn2.steamgriddb.com/grid/11e9539b6df19acdf0a006c73157fbc3.png",
+          "cover": "img/cover/commandos-2-hd-remaster-110e7c.webp",
           "year": "2020",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1417,7 +1417,7 @@
         },
         {
           "name": "Hextech Mayhem: A League of Legends Story",
-          "cover": "https://cdn2.steamgriddb.com/grid/343ed2913977ca075a7dfdcaaef7720f.png",
+          "cover": "img/cover/hextech-mayhem-a-league-of-legends-story-c2b40d.webp",
           "year": "2021",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1425,16 +1425,16 @@
         },
         {
           "name": "The House of Da Vinci 3",
-          "cover": "https://avatars.mds.yandex.net/get-mpic/18765649/2a0000019e30e5d77b5bd3dfe747f53a7c89/orig",
+          "cover": "img/cover/the-house-of-da-vinci-3-ce2a39.webp",
           "year": "2022",
           "platform": "Пк порты на андроид",
           "comment": "",
           "completed": false,
-          "gameplay": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/store/software/switch/70010000062250/2a33cd15c67e1c80caae1b2c0762130a37a05df1fc361195b0958d4648680b4d"
+          "gameplay": "img/gameplay/the-house-of-da-vinci-3-7810b5.webp"
         },
         {
           "name": "Figment",
-          "cover": "https://cdn2.steamgriddb.com/grid/17657dbabfc95adb4878bce40ab53089.png",
+          "cover": "img/cover/figment-445071.webp",
           "year": "2017",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1442,7 +1442,7 @@
         },
         {
           "name": "XCOM: Enemy Within",
-          "cover": "https://cdn2.steamgriddb.com/grid/6a019821260511efa2adc3c3841c8241.png",
+          "cover": "img/cover/xcom-enemy-within-93a312.webp",
           "year": "2012",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1450,7 +1450,7 @@
         },
         {
           "name": "Risen",
-          "cover": "https://cdn2.steamgriddb.com/grid/60c1cedfd4af78670239984473424814.png",
+          "cover": "img/cover/risen-445499.webp",
           "year": "2009",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1458,7 +1458,7 @@
         },
         {
           "name": "Knock-knock",
-          "cover": "https://cdn2.steamgriddb.com/grid/97cdaade24d073d4f1f8861514054790.png",
+          "cover": "img/cover/knock-knock-79bb2e.webp",
           "year": "2013",
           "platform": "Пк порты на андроид",
           "comment": "",
@@ -1466,7 +1466,7 @@
         }
       ],
       "name": "ПК порты на андроид",
-      "heroBg": "https://static.tildacdn.net/tild3066-3165-4037-b163-393565333666/172006.jpg"
+      "heroBg": "img/hero/pk-porty-na-android-1dd4e5.webp"
     },
     {
       "id": "tab_1796552894226",
