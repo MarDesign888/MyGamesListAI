@@ -5203,6 +5203,16 @@
           "link": "",
           "completed": false,
           "status": "none"
+        },
+        {
+          "name": "Darksiders 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/9590e23de21c8f452d2f9ad63d6238e8.png",
+          "gameplay": "",
+          "year": "2015",
+          "platform": "Др. концовки/длс",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
