@@ -5189,6 +5189,90 @@
       ]
     },
     {
+      "id": "tab_1797041806053",
+      "name": "Др. концовки/длс",
+      "heroBg": "",
+      "games": [
+        {
+          "name": "Bloodborne",
+          "cover": "img/cover/bloodborne-942692.webp",
+          "gameplay": "img/gameplay/bloodborne-038c65.webp",
+          "year": "2015",
+          "platform": "Др. концовки/длс",
+          "comment": "Пройдти чаши (по гайду)",
+          "link": "",
+          "completed": false,
+          "status": "replay"
+        },
+        {
+          "name": "Darksiders 2",
+          "cover": "https://cdn2.steamgriddb.com/grid/9590e23de21c8f452d2f9ad63d6238e8.png",
+          "gameplay": "",
+          "year": "2015",
+          "platform": "Др. концовки/длс",
+          "comment": "Пройти 3 длс. 1/3",
+          "link": "",
+          "completed": false,
+          "status": "replay"
+        },
+        {
+          "name": "Order of the Sinking Star",
+          "cover": "https://cdn2.steamgriddb.com/thumb/fb7381e489925d705568679154e1b9bf.jpg",
+          "gameplay": "",
+          "year": "2019",
+          "platform": "PC",
+          "comment": "Пройти другие концовки. 1/3",
+          "link": "",
+          "completed": false,
+          "status": "replay"
+        },
+        {
+          "name": "Hollow Knight Silksong",
+          "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxhx.jpg",
+          "gameplay": "",
+          "year": "2025",
+          "platform": "Др. концовки/длс",
+          "comment": "Пройти DLC",
+          "link": "",
+          "completed": false,
+          "status": "replay"
+        },
+        {
+          "name": "PRAGMATA",
+          "cover": "https://cdn2.steamgriddb.com/grid/2c655140a81f8a27d57576e3bf76fb90.png",
+          "gameplay": "",
+          "year": "2026",
+          "platform": "Др. концовки/длс",
+          "comment": "Пройти на плохую концовку, игнорирую Диану 2/3",
+          "link": "",
+          "completed": false,
+          "status": "replay"
+        },
+        {
+          "name": "Hollow Knight: Godmaster",
+          "cover": "https://cdn2.steamgriddb.com/grid/38f5886826f327ecb6acae9808ed7ddf.png",
+          "gameplay": "",
+          "year": "2018",
+          "platform": "Др. концовки/длс",
+          "comment": "Пройти DLC и Пантеоны",
+          "link": "",
+          "completed": false,
+          "status": "replay"
+        },
+        {
+          "name": "Batman: Arkham Knight",
+          "cover": "img/cover/batman-arkham-knight-000a8e.webp",
+          "gameplay": "img/gameplay/batman-arkham-knight-e934c8.webp",
+          "year": "2015",
+          "platform": "Joseph",
+          "comment": "Пройти на концовку со всеми загадками. Поймать Джокера",
+          "link": "",
+          "completed": false,
+          "status": "replay"
+        }
+      ]
+    },
+    {
       "id": "tab_1797046419523",
       "name": "Демки",
       "heroBg": "",
@@ -5298,90 +5382,6 @@
           "link": "",
           "completed": false,
           "status": "planned_no"
-        }
-      ]
-    },
-    {
-      "id": "tab_1797041806053",
-      "name": "Др. концовки/длс",
-      "heroBg": "",
-      "games": [
-        {
-          "name": "Bloodborne",
-          "cover": "img/cover/bloodborne-942692.webp",
-          "gameplay": "img/gameplay/bloodborne-038c65.webp",
-          "year": "2015",
-          "platform": "Др. концовки/длс",
-          "comment": "Пройдти чаши (по гайду)",
-          "link": "",
-          "completed": false,
-          "status": "replay"
-        },
-        {
-          "name": "Darksiders 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/9590e23de21c8f452d2f9ad63d6238e8.png",
-          "gameplay": "",
-          "year": "2015",
-          "platform": "Др. концовки/длс",
-          "comment": "Пройти 3 длс. 1/3",
-          "link": "",
-          "completed": false,
-          "status": "replay"
-        },
-        {
-          "name": "Order of the Sinking Star",
-          "cover": "https://cdn2.steamgriddb.com/thumb/fb7381e489925d705568679154e1b9bf.jpg",
-          "gameplay": "",
-          "year": "2019",
-          "platform": "PC",
-          "comment": "Пройти другие концовки. 1/3",
-          "link": "",
-          "completed": false,
-          "status": "replay"
-        },
-        {
-          "name": "Hollow Knight Silksong",
-          "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxhx.jpg",
-          "gameplay": "",
-          "year": "2025",
-          "platform": "Др. концовки/длс",
-          "comment": "Пройти DLC",
-          "link": "",
-          "completed": false,
-          "status": "replay"
-        },
-        {
-          "name": "PRAGMATA",
-          "cover": "https://cdn2.steamgriddb.com/grid/2c655140a81f8a27d57576e3bf76fb90.png",
-          "gameplay": "",
-          "year": "2026",
-          "platform": "Др. концовки/длс",
-          "comment": "Пройти на плохую концовку, игнорирую Диану 2/3",
-          "link": "",
-          "completed": false,
-          "status": "replay"
-        },
-        {
-          "name": "Hollow Knight: Godmaster",
-          "cover": "https://cdn2.steamgriddb.com/grid/38f5886826f327ecb6acae9808ed7ddf.png",
-          "gameplay": "",
-          "year": "2018",
-          "platform": "Др. концовки/длс",
-          "comment": "Пройти DLC и Пантеоны",
-          "link": "",
-          "completed": false,
-          "status": "replay"
-        },
-        {
-          "name": "Batman: Arkham Knight",
-          "cover": "img/cover/batman-arkham-knight-000a8e.webp",
-          "gameplay": "img/gameplay/batman-arkham-knight-e934c8.webp",
-          "year": "2015",
-          "platform": "Joseph",
-          "comment": "Пройти на концовку со всеми загадками. Поймать Джокера",
-          "link": "",
-          "completed": false,
-          "status": "replay"
         }
       ]
     }
