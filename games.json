@@ -5485,6 +5485,16 @@
           "comment": "Игра похожа на ии. Играется криво и не понятно, Перевода местами нет, управление кривое, выйти даже нормально нельзя.",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "The 9th Dragon Demo",
+          "cover": "https://cdn2.steamgriddb.com/grid/3ff7621fb54a08f8cb57f56ce4ddcf37.png",
+          "gameplay": "",
+          "year": "",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
