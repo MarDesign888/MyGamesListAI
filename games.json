@@ -5369,7 +5369,8 @@
           "platform": "Демки",
           "comment": "Не зацепило. Механики Mirror’s Edge в Киберпанк стилистике, идет хорошо, быстрая динамина. Не захотелось играть",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "planned_no"
         },
         {
           "name": "The Eternal Life of Goldman Demo",
