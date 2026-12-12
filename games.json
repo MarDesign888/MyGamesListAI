@@ -5245,7 +5245,8 @@
           "platform": "Др. концовки/длс",
           "comment": "Пройти на плохую концовку, игнорирую Диану 2/3",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "replay"
         },
         {
           "name": "Hollow Knight: Godmaster",
