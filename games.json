@@ -5496,6 +5496,16 @@
           "link": "",
           "completed": false,
           "status": "planned_no"
+        },
+        {
+          "name": "Seaside Wash Demo",
+          "cover": "https://placehold.co/600x900/1e1e1e/ff5555?text=No%20Grid",
+          "gameplay": "",
+          "year": "",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
