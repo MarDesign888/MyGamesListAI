@@ -5306,6 +5306,16 @@
           "comment": "Сделали как никетсу, ходишь туда сюда выполняешь задание, дерешься. Не выкупил пока. Хз, маловероятно. если делать нечего будет совсем",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "FINAL FANTASY XVI",
+          "cover": "https://cdn2.steamgriddb.com/grid/818efb7d312c7baa2a0af45c3c959837.png",
+          "gameplay": "",
+          "year": "2023",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
