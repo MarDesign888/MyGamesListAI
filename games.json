@@ -5382,6 +5382,16 @@
           "link": "",
           "completed": false,
           "status": "planned_no"
+        },
+        {
+          "name": "Oddworld Soulstorm Enhanced Edition Demo",
+          "cover": "https://cdn2.steamgriddb.com/grid/fa9700558a79f2053d3d1a6d0f3c5587.png",
+          "gameplay": "",
+          "year": "2022",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
