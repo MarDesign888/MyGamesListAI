@@ -5414,6 +5414,16 @@
           "comment": "Квест с осенним вайбом, похож на женский квест, Игра тоже не первая часть, начинается с середины. Начинается головокружение, стоит играть в окне. Настроения под эту игру сейчас нет",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Shadow Gambit The Cursed Crew",
+          "cover": "https://cdn2.steamgriddb.com/grid/1efb6c3ce88f9ef789a52d90eccf996e.png",
+          "gameplay": "",
+          "year": "2023",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
