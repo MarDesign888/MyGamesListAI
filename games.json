@@ -5360,6 +5360,16 @@
           "comment": "Боссы норм, но японская тематика не заходит, артефакты, открытый мир для соулслайка очень спорно",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Ghostrunner Demo",
+          "cover": "https://cdn2.steamgriddb.com/grid/ad16c88d17870c1cbf2b00d416d82fde.png",
+          "gameplay": "",
+          "year": "2020",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
