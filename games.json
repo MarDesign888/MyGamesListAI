@@ -5424,6 +5424,16 @@
           "comment": "Прикольно, затягивает, надо настроение под стратегии и поискать русскую озвучку, если есть, можно пройти если захочется современный командовс",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Neon Inferno Demo",
+          "cover": "https://cdn2.steamgriddb.com/grid/82046e26b49ba794cc4a1ab9e4b21584.png",
+          "gameplay": "",
+          "year": "2025",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
