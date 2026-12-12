@@ -5530,6 +5530,16 @@
           "link": "",
           "completed": false,
           "status": "planned_no"
+        },
+        {
+          "name": "DungeonBox",
+          "cover": "https://placehold.co/600x900/1e1e1e/ff5555?text=No%20Grid",
+          "gameplay": "",
+          "year": "2025",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
