@@ -5243,6 +5243,16 @@
           "comment": "Пройти на плохую концовку, игнорирую Диану 2/3",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Hollow Knight: Godmaster",
+          "cover": "https://cdn2.steamgriddb.com/grid/38f5886826f327ecb6acae9808ed7ddf.png",
+          "gameplay": "",
+          "year": "2018",
+          "platform": "Др. концовки/длс",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
