@@ -5305,7 +5305,8 @@
           "platform": "Демки",
           "comment": "Сделали как никетсу, ходишь туда сюда выполняешь задание, дерешься. Не выкупил пока. Хз, маловероятно. если делать нечего будет совсем",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "planned_no"
         },
         {
           "name": "FINAL FANTASY XVI (Demo)",
