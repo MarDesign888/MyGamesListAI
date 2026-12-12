@@ -5296,6 +5296,16 @@
           "comment": "Выглядит не обычно, под вопросом, стоит сначало пройти классическую  вторую часть",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Scott Pilgrim EX",
+          "cover": "https://cdn2.steamgriddb.com/grid/083b4ae2eb6cfaef35af98c4479a6d2e.png",
+          "gameplay": "",
+          "year": "2026",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
