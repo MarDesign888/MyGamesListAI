@@ -5475,6 +5475,16 @@
           "comment": "Игра от капком, Не досоулс, недослешер, приколюченческая игра, играется норм, но японская тематрика. Если не во что будет играть можно и поиграть.",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Football Story Demo",
+          "cover": "https://placehold.co/600x900/1e1e1e/ff5555?text=No%20Grid",
+          "gameplay": "",
+          "year": "2020",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
