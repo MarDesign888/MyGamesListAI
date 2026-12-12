@@ -5223,6 +5223,16 @@
           "comment": "Пройти другие концовки. 1/3",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Hollow Knight Silksong",
+          "cover": "https://cdn2.steamgriddb.com/grid/352b19056ce934568b956d68cbcde3b5.png",
+          "gameplay": "",
+          "year": "2025",
+          "platform": "Др. концовки/длс",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
