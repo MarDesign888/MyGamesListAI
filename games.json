@@ -5286,6 +5286,16 @@
           "comment": "Атмосфера есть, Рус перевод отдельный. Может быть расмотреть на прохождение",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Disciples: Liberation",
+          "cover": "https://cdn2.steamgriddb.com/grid/f5046dcc937826f24ee682e4dc41c931.jpg",
+          "gameplay": "",
+          "year": "2021",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
