@@ -1,6 +1,305 @@
 {
   "tabs": [
     {
+      "id": "tab_1796541285557",
+      "title": "Sega",
+      "games": [
+        {
+          "name": "Contra: Hard Corps",
+          "cover": "img/cover/contra-hard-corps-295c12.webp",
+          "completed": false,
+          "gameplay": "img/gameplay/contra-hard-corps-67fc16.webp"
+        },
+        {
+          "name": "Sonic The Hedgehog 2",
+          "cover": "img/cover/sonic-the-hedgehog-2-657b0d.webp",
+          "completed": false,
+          "gameplay": "img/gameplay/sonic-the-hedgehog-2-3b6249.webp"
+        },
+        {
+          "name": "Dune: The Battle for Arrakis",
+          "cover": "img/cover/dune-the-battle-for-arrakis-ad7561.webp",
+          "completed": false,
+          "comment": "2 фракции оставались, синие вроде прошел",
+          "status": "replay",
+          "gameplay": "https://newgame.ru/image/catalog/stat/velikiudrakon/n22drakon/dune2.jpg"
+        },
+        {
+          "name": "Road Rash 3",
+          "cover": "img/cover/road-rash-3-31c3dc.webp",
+          "completed": false,
+          "gameplay": "img/gameplay/road-rash-3-9b1a46.webp"
+        },
+        {
+          "name": "Streets of Rage 2-3",
+          "cover": "img/cover/streets-of-rage-2-3-2d6173.webp",
+          "completed": false,
+          "gameplay": "img/gameplay/streets-of-rage-2-3-7886ea.webp"
+        },
+        {
+          "name": "Sonic & Knuckles",
+          "cover": "img/cover/sonic-knuckles-2eaeca.webp",
+          "completed": false,
+          "gameplay": "img/gameplay/sonic-knuckles-9dc306.webp"
+        },
+        {
+          "name": "RoboCop Versus The Terminator",
+          "cover": "img/cover/robocop-versus-the-terminator-ec50a4.webp",
+          "completed": false
+        },
+        {
+          "name": "Golden Axe III",
+          "cover": "img/cover/golden-axe-iii-1984e4.webp",
+          "completed": false
+        },
+        {
+          "name": "Sunset Riders",
+          "cover": "img/cover/sunset-riders-14b1a3.webp",
+          "completed": false
+        },
+        {
+          "name": "Doom Troopers: The Mutant Chronicles",
+          "cover": "img/cover/doom-troopers-the-mutant-chronicles-b8898f.webp",
+          "completed": false
+        },
+        {
+          "name": "Desert Strike: Return to the Gulf (3 части вроде)",
+          "cover": "img/cover/desert-strike-return-to-the-gulf-3-chasti-vrode-9903f0.webp",
+          "completed": false
+        },
+        {
+          "name": "Urban Strike",
+          "cover": "img/cover/urban-strike-5b4a74.webp",
+          "completed": false
+        },
+        {
+          "name": "Jungle Strike",
+          "cover": "img/cover/jungle-strike-26296e.webp",
+          "completed": false
+        },
+        {
+          "name": "Castlevania: Bloodlines",
+          "cover": "img/cover/castlevania-bloodlines-acdc54.webp",
+          "completed": false
+        },
+        {
+          "name": "Adventures of Batman and Robin, The",
+          "cover": "img/cover/adventures-of-batman-and-robin-the-0755ec.webp",
+          "completed": false,
+          "comment": "все бетманы"
+        },
+        {
+          "name": "Batman Forever SEGA",
+          "cover": "img/cover/batman-forever-sega-afd30f.webp",
+          "completed": false
+        },
+        {
+          "name": "Batman",
+          "cover": "img/cover/batman-21f9dd.webp",
+          "completed": false
+        },
+        {
+          "name": "Batman: Revenge of the Joker",
+          "cover": "img/cover/batman-revenge-of-the-joker-613cc1.webp",
+          "completed": false
+        },
+        {
+          "name": "Demolition Man",
+          "cover": "img/cover/demolition-man-e4984e.webp",
+          "completed": false
+        },
+        {
+          "name": "Beyond Oasis",
+          "cover": "img/cover/beyond-oasis-209390.webp",
+          "completed": false
+        },
+        {
+          "name": "BattleTech: A Game of Armored Combat",
+          "cover": "img/cover/battletech-a-game-of-armored-combat-2dbcf8.webp",
+          "completed": false
+        },
+        {
+          "name": "Vectorman 2",
+          "cover": "img/cover/vectorman-2-41a5f5.webp",
+          "completed": false
+        },
+        {
+          "name": "Shinobi III: Return of the Ninja Master",
+          "cover": "img/cover/shinobi-iii-return-of-the-ninja-master-7eb066.webp",
+          "completed": false
+        },
+        {
+          "name": "Michael Jackson's Moonwalker",
+          "cover": "img/cover/michael-jackson-s-moonwalker-f18d1f.webp",
+          "completed": false
+        },
+        {
+          "name": "QuackShot Starring Donald Duck",
+          "cover": "img/cover/quackshot-starring-donald-duck-d112c9.webp",
+          "completed": false
+        },
+        {
+          "name": "Ecco: The Tides of Time",
+          "cover": "img/cover/ecco-the-tides-of-time-4f1128.webp",
+          "completed": false
+        },
+        {
+          "name": "Pitfall: The Mayan Adventure",
+          "cover": "img/cover/pitfall-the-mayan-adventure-55848f.webp",
+          "completed": false
+        },
+        {
+          "name": "Command & Conquer",
+          "cover": "img/cover/command-conquer-282bbe.webp",
+          "completed": false
+        },
+        {
+          "name": "Astérix and the Power of The Gods",
+          "cover": "img/cover/ast-rix-and-the-power-of-the-gods-59c6df.webp",
+          "completed": false
+        },
+        {
+          "name": "Stargate",
+          "cover": "img/cover/stargate-695b35.webp",
+          "completed": false
+        },
+        {
+          "name": "Snake Rattle 'n' Roll",
+          "cover": "img/cover/snake-rattle-n-roll-ba1271.webp",
+          "completed": false
+        },
+        {
+          "name": "Chase H.Q. II",
+          "cover": "img/cover/chase-h-q-ii-08aa3f.webp",
+          "completed": false
+        },
+        {
+          "name": "Revenge of Shinobi, The",
+          "cover": "img/cover/revenge-of-shinobi-the-bdb9e2.webp",
+          "completed": false
+        },
+        {
+          "name": "Landstalker",
+          "cover": "img/cover/landstalker-ff5cb1.webp",
+          "completed": false
+        },
+        {
+          "name": "Donald in Maui Mallard",
+          "cover": "img/cover/donald-in-maui-mallard-f22aaf.webp",
+          "completed": false
+        },
+        {
+          "name": "Animaniacs",
+          "cover": "img/cover/animaniacs-17e225.webp",
+          "completed": false,
+          "platform": "Sega",
+          "year": ""
+        },
+        {
+          "name": "Judge Dredd",
+          "cover": "img/cover/judge-dredd-d4657e.webp",
+          "completed": false
+        },
+        {
+          "name": "Taz in Escape from Mars",
+          "cover": "img/cover/taz-in-escape-from-mars-3d1ab2.webp",
+          "completed": false
+        },
+        {
+          "name": "Daffy Duck in Hollywood",
+          "cover": "img/cover/daffy-duck-in-hollywood-986094.webp",
+          "completed": false
+        },
+        {
+          "name": "Syndicate",
+          "cover": "img/cover/syndicate-5a1a78.webp",
+          "completed": false
+        },
+        {
+          "name": "Joe & Mac",
+          "cover": "img/cover/joe-mac-0b9120.webp",
+          "completed": false
+        },
+        {
+          "name": "Fantastic Dizzy",
+          "cover": "img/cover/fantastic-dizzy-9ae06f.webp",
+          "completed": false
+        },
+        {
+          "name": "Fantasia",
+          "cover": "img/cover/fantasia-3b587a.webp",
+          "completed": false
+        },
+        {
+          "name": "Spot Goes to Hollywood",
+          "cover": "img/cover/spot-goes-to-hollywood-8921e8.webp",
+          "completed": false
+        },
+        {
+          "name": "Dragon: The Bruce Lee Story",
+          "cover": "img/cover/dragon-the-bruce-lee-story-29d7ea.webp",
+          "completed": false
+        },
+        {
+          "name": "Mega Bomberman",
+          "cover": "img/cover/mega-bomberman-a7c5e5.webp",
+          "completed": false
+        },
+        {
+          "name": "B.O.B.",
+          "cover": "img/cover/b-o-b-a33b92.webp",
+          "completed": false
+        },
+        {
+          "name": "Great Circus Mystery, The: Starring Mickey & Minnie",
+          "cover": "img/cover/great-circus-mystery-the-starring-mickey-minnie-fa0db8.webp",
+          "completed": false
+        },
+        {
+          "name": "ToeJam & Earl in Panic on Funkotron",
+          "cover": "img/cover/toejam-earl-in-panic-on-funkotron-c45620.webp",
+          "completed": false
+        },
+        {
+          "name": "Rocket Knight Adventures",
+          "cover": "img/cover/rocket-knight-adventures-b5bd34.webp",
+          "completed": false
+        },
+        {
+          "name": "Monster World IV",
+          "cover": "img/cover/monster-world-iv-59a6b7.webp",
+          "completed": false
+        },
+        {
+          "name": "Bonkers",
+          "cover": "img/cover/bonkers-158da3.webp",
+          "completed": false
+        },
+        {
+          "name": "Wonder Boy in Monster World",
+          "cover": "img/cover/wonder-boy-in-monster-world-42bb6c.webp",
+          "completed": false
+        },
+        {
+          "name": "Addams Family Values",
+          "cover": "img/cover/addams-family-values-f271a1.webp",
+          "completed": false
+        },
+        {
+          "name": "OutRun (легкая, на все концовки)",
+          "cover": "img/cover/outrun-legkaya-na-vse-kontsovki-751b2d.webp",
+          "completed": false
+        },
+        {
+          "name": "Zombies Ate My Neighbors",
+          "cover": "img/cover/zombies-ate-my-neighbors-f9a7cc.webp",
+          "completed": false
+        }
+      ],
+      "name": "SEGA",
+      "heroBg": "img/hero/sega-89a6ea.webp"
+    },
+    {
       "id": "tab_1796545040474",
       "title": "Nes",
       "games": [
@@ -519,305 +818,6 @@
       ],
       "name": "NES",
       "heroBg": "img/hero/nes-c9a0ca.webp"
-    },
-    {
-      "id": "tab_1796541285557",
-      "title": "Sega",
-      "games": [
-        {
-          "name": "Contra: Hard Corps",
-          "cover": "img/cover/contra-hard-corps-295c12.webp",
-          "completed": false,
-          "gameplay": "img/gameplay/contra-hard-corps-67fc16.webp"
-        },
-        {
-          "name": "Sonic The Hedgehog 2",
-          "cover": "img/cover/sonic-the-hedgehog-2-657b0d.webp",
-          "completed": false,
-          "gameplay": "img/gameplay/sonic-the-hedgehog-2-3b6249.webp"
-        },
-        {
-          "name": "Dune: The Battle for Arrakis",
-          "cover": "img/cover/dune-the-battle-for-arrakis-ad7561.webp",
-          "completed": false,
-          "comment": "2 фракции оставались, синие вроде прошел",
-          "status": "replay",
-          "gameplay": "https://newgame.ru/image/catalog/stat/velikiudrakon/n22drakon/dune2.jpg"
-        },
-        {
-          "name": "Road Rash 3",
-          "cover": "img/cover/road-rash-3-31c3dc.webp",
-          "completed": false,
-          "gameplay": "img/gameplay/road-rash-3-9b1a46.webp"
-        },
-        {
-          "name": "Streets of Rage 2-3",
-          "cover": "img/cover/streets-of-rage-2-3-2d6173.webp",
-          "completed": false,
-          "gameplay": "img/gameplay/streets-of-rage-2-3-7886ea.webp"
-        },
-        {
-          "name": "Sonic & Knuckles",
-          "cover": "img/cover/sonic-knuckles-2eaeca.webp",
-          "completed": false,
-          "gameplay": "img/gameplay/sonic-knuckles-9dc306.webp"
-        },
-        {
-          "name": "RoboCop Versus The Terminator",
-          "cover": "img/cover/robocop-versus-the-terminator-ec50a4.webp",
-          "completed": false
-        },
-        {
-          "name": "Golden Axe III",
-          "cover": "img/cover/golden-axe-iii-1984e4.webp",
-          "completed": false
-        },
-        {
-          "name": "Sunset Riders",
-          "cover": "img/cover/sunset-riders-14b1a3.webp",
-          "completed": false
-        },
-        {
-          "name": "Doom Troopers: The Mutant Chronicles",
-          "cover": "img/cover/doom-troopers-the-mutant-chronicles-b8898f.webp",
-          "completed": false
-        },
-        {
-          "name": "Desert Strike: Return to the Gulf (3 части вроде)",
-          "cover": "img/cover/desert-strike-return-to-the-gulf-3-chasti-vrode-9903f0.webp",
-          "completed": false
-        },
-        {
-          "name": "Urban Strike",
-          "cover": "img/cover/urban-strike-5b4a74.webp",
-          "completed": false
-        },
-        {
-          "name": "Jungle Strike",
-          "cover": "img/cover/jungle-strike-26296e.webp",
-          "completed": false
-        },
-        {
-          "name": "Castlevania: Bloodlines",
-          "cover": "img/cover/castlevania-bloodlines-acdc54.webp",
-          "completed": false
-        },
-        {
-          "name": "Adventures of Batman and Robin, The",
-          "cover": "img/cover/adventures-of-batman-and-robin-the-0755ec.webp",
-          "completed": false,
-          "comment": "все бетманы"
-        },
-        {
-          "name": "Batman Forever SEGA",
-          "cover": "img/cover/batman-forever-sega-afd30f.webp",
-          "completed": false
-        },
-        {
-          "name": "Batman",
-          "cover": "img/cover/batman-21f9dd.webp",
-          "completed": false
-        },
-        {
-          "name": "Batman: Revenge of the Joker",
-          "cover": "img/cover/batman-revenge-of-the-joker-613cc1.webp",
-          "completed": false
-        },
-        {
-          "name": "Demolition Man",
-          "cover": "img/cover/demolition-man-e4984e.webp",
-          "completed": false
-        },
-        {
-          "name": "Beyond Oasis",
-          "cover": "img/cover/beyond-oasis-209390.webp",
-          "completed": false
-        },
-        {
-          "name": "BattleTech: A Game of Armored Combat",
-          "cover": "img/cover/battletech-a-game-of-armored-combat-2dbcf8.webp",
-          "completed": false
-        },
-        {
-          "name": "Vectorman 2",
-          "cover": "img/cover/vectorman-2-41a5f5.webp",
-          "completed": false
-        },
-        {
-          "name": "Shinobi III: Return of the Ninja Master",
-          "cover": "img/cover/shinobi-iii-return-of-the-ninja-master-7eb066.webp",
-          "completed": false
-        },
-        {
-          "name": "Michael Jackson's Moonwalker",
-          "cover": "img/cover/michael-jackson-s-moonwalker-f18d1f.webp",
-          "completed": false
-        },
-        {
-          "name": "QuackShot Starring Donald Duck",
-          "cover": "img/cover/quackshot-starring-donald-duck-d112c9.webp",
-          "completed": false
-        },
-        {
-          "name": "Ecco: The Tides of Time",
-          "cover": "img/cover/ecco-the-tides-of-time-4f1128.webp",
-          "completed": false
-        },
-        {
-          "name": "Pitfall: The Mayan Adventure",
-          "cover": "img/cover/pitfall-the-mayan-adventure-55848f.webp",
-          "completed": false
-        },
-        {
-          "name": "Command & Conquer",
-          "cover": "img/cover/command-conquer-282bbe.webp",
-          "completed": false
-        },
-        {
-          "name": "Astérix and the Power of The Gods",
-          "cover": "img/cover/ast-rix-and-the-power-of-the-gods-59c6df.webp",
-          "completed": false
-        },
-        {
-          "name": "Stargate",
-          "cover": "img/cover/stargate-695b35.webp",
-          "completed": false
-        },
-        {
-          "name": "Snake Rattle 'n' Roll",
-          "cover": "img/cover/snake-rattle-n-roll-ba1271.webp",
-          "completed": false
-        },
-        {
-          "name": "Chase H.Q. II",
-          "cover": "img/cover/chase-h-q-ii-08aa3f.webp",
-          "completed": false
-        },
-        {
-          "name": "Revenge of Shinobi, The",
-          "cover": "img/cover/revenge-of-shinobi-the-bdb9e2.webp",
-          "completed": false
-        },
-        {
-          "name": "Landstalker",
-          "cover": "img/cover/landstalker-ff5cb1.webp",
-          "completed": false
-        },
-        {
-          "name": "Donald in Maui Mallard",
-          "cover": "img/cover/donald-in-maui-mallard-f22aaf.webp",
-          "completed": false
-        },
-        {
-          "name": "Animaniacs",
-          "cover": "img/cover/animaniacs-17e225.webp",
-          "completed": false,
-          "platform": "Sega",
-          "year": ""
-        },
-        {
-          "name": "Judge Dredd",
-          "cover": "img/cover/judge-dredd-d4657e.webp",
-          "completed": false
-        },
-        {
-          "name": "Taz in Escape from Mars",
-          "cover": "img/cover/taz-in-escape-from-mars-3d1ab2.webp",
-          "completed": false
-        },
-        {
-          "name": "Daffy Duck in Hollywood",
-          "cover": "img/cover/daffy-duck-in-hollywood-986094.webp",
-          "completed": false
-        },
-        {
-          "name": "Syndicate",
-          "cover": "img/cover/syndicate-5a1a78.webp",
-          "completed": false
-        },
-        {
-          "name": "Joe & Mac",
-          "cover": "img/cover/joe-mac-0b9120.webp",
-          "completed": false
-        },
-        {
-          "name": "Fantastic Dizzy",
-          "cover": "img/cover/fantastic-dizzy-9ae06f.webp",
-          "completed": false
-        },
-        {
-          "name": "Fantasia",
-          "cover": "img/cover/fantasia-3b587a.webp",
-          "completed": false
-        },
-        {
-          "name": "Spot Goes to Hollywood",
-          "cover": "img/cover/spot-goes-to-hollywood-8921e8.webp",
-          "completed": false
-        },
-        {
-          "name": "Dragon: The Bruce Lee Story",
-          "cover": "img/cover/dragon-the-bruce-lee-story-29d7ea.webp",
-          "completed": false
-        },
-        {
-          "name": "Mega Bomberman",
-          "cover": "img/cover/mega-bomberman-a7c5e5.webp",
-          "completed": false
-        },
-        {
-          "name": "B.O.B.",
-          "cover": "img/cover/b-o-b-a33b92.webp",
-          "completed": false
-        },
-        {
-          "name": "Great Circus Mystery, The: Starring Mickey & Minnie",
-          "cover": "img/cover/great-circus-mystery-the-starring-mickey-minnie-fa0db8.webp",
-          "completed": false
-        },
-        {
-          "name": "ToeJam & Earl in Panic on Funkotron",
-          "cover": "img/cover/toejam-earl-in-panic-on-funkotron-c45620.webp",
-          "completed": false
-        },
-        {
-          "name": "Rocket Knight Adventures",
-          "cover": "img/cover/rocket-knight-adventures-b5bd34.webp",
-          "completed": false
-        },
-        {
-          "name": "Monster World IV",
-          "cover": "img/cover/monster-world-iv-59a6b7.webp",
-          "completed": false
-        },
-        {
-          "name": "Bonkers",
-          "cover": "img/cover/bonkers-158da3.webp",
-          "completed": false
-        },
-        {
-          "name": "Wonder Boy in Monster World",
-          "cover": "img/cover/wonder-boy-in-monster-world-42bb6c.webp",
-          "completed": false
-        },
-        {
-          "name": "Addams Family Values",
-          "cover": "img/cover/addams-family-values-f271a1.webp",
-          "completed": false
-        },
-        {
-          "name": "OutRun (легкая, на все концовки)",
-          "cover": "img/cover/outrun-legkaya-na-vse-kontsovki-751b2d.webp",
-          "completed": false
-        },
-        {
-          "name": "Zombies Ate My Neighbors",
-          "cover": "img/cover/zombies-ate-my-neighbors-f9a7cc.webp",
-          "completed": false
-        }
-      ],
-      "name": "SEGA",
-      "heroBg": "img/hero/sega-89a6ea.webp"
     },
     {
       "id": "tab_1796546083033",
