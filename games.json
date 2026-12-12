@@ -4345,6 +4345,119 @@
       ]
     },
     {
+      "id": "tab_1797046419523",
+      "name": "Демки",
+      "heroBg": "",
+      "games": [
+        {
+          "name": "Asleep: Act 1 (Demo)",
+          "cover": "https://cdn2.steamgriddb.com/grid/9e87c3e958454e82d837fc49ef3262d7.png",
+          "gameplay": "",
+          "year": "2023",
+          "platform": "Демки",
+          "comment": "Атмосфера есть, Рус перевод отдельный. Может быть расмотреть на прохождение",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Disciples: Liberation (Demo)",
+          "cover": "https://cdn2.steamgriddb.com/grid/f5046dcc937826f24ee682e4dc41c931.jpg",
+          "gameplay": "",
+          "year": "2021",
+          "platform": "Демки",
+          "comment": "Выглядит не обычно, под вопросом, стоит сначало пройти классическую  вторую часть",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Scott Pilgrim EX (Demo)",
+          "cover": "https://cdn2.steamgriddb.com/grid/083b4ae2eb6cfaef35af98c4479a6d2e.png",
+          "gameplay": "",
+          "year": "2026",
+          "platform": "Демки",
+          "comment": "Сделали как никетсу, ходишь туда сюда выполняешь задание, дерешься. Не выкупил пока. Хз, маловероятно. если делать нечего будет совсем",
+          "link": "",
+          "completed": false,
+          "status": "planned_no"
+        },
+        {
+          "name": "FINAL FANTASY XVI (Demo)",
+          "cover": "https://cdn2.steamgriddb.com/grid/818efb7d312c7baa2a0af45c3c959837.png",
+          "gameplay": "",
+          "year": "2023",
+          "platform": "Демки",
+          "comment": "Заблокировали скачиваение демки, нельзя поставить со стима",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Clair Obscur: Expedition 33 (Demo)",
+          "cover": "https://cdn2.steamgriddb.com/grid/e7fff0c2739cf86c8aa5559eefe74220.png",
+          "gameplay": "",
+          "year": "2025",
+          "platform": "Демки",
+          "comment": "Выглядит спорно, По видео артефакты на rx570",
+          "link": "",
+          "completed": false,
+          "status": "planned_no"
+        },
+        {
+          "name": "CODE VEIN II (Demo)",
+          "cover": "https://cdn2.steamgriddb.com/grid/019ecf2a40279128480882a2e588d8e4.png",
+          "gameplay": "",
+          "year": "2026",
+          "platform": "Демки",
+          "comment": "Выглядит как говно, аниме, мишанные отзывы, первая часть даже лучше выглядит",
+          "link": "",
+          "completed": false,
+          "status": "planned_no"
+        },
+        {
+          "name": "Wo Long: Fallen Dynasty (Demo)",
+          "cover": "https://cdn2.steamgriddb.com/grid/77f2de998d291ded2573171c666b5565.jpg",
+          "gameplay": "",
+          "year": "2023",
+          "platform": "Демки",
+          "comment": "Выглядит еще хуже неоха, боссы не интересные боевка хуже, стили остнованные на боевых искуствах. Играть не хочется, устаревшая игра.",
+          "link": "",
+          "completed": false,
+          "status": "planned_no"
+        },
+        {
+          "name": "Nioh 3 Demo",
+          "cover": "https://cdn2.steamgriddb.com/grid/ff780b55451f6516ccb007d9fe237e02.png",
+          "gameplay": "",
+          "year": "2026",
+          "platform": "Демки",
+          "comment": "Боссы норм, но японская тематика не заходит, артефакты, открытый мир для соулслайка очень спорно",
+          "link": "",
+          "completed": false
+        },
+        {
+          "name": "Ghostrunner Demo",
+          "cover": "https://cdn2.steamgriddb.com/grid/ad16c88d17870c1cbf2b00d416d82fde.png",
+          "gameplay": "",
+          "year": "2020",
+          "platform": "Демки",
+          "comment": "Не зацепило. Механики Mirror’s Edge в Киберпанк стилистике, идет хорошо, быстрая динамина. Не захотелось играть",
+          "link": "",
+          "completed": false,
+          "status": "planned_no"
+        },
+        {
+          "name": "The Eternal Life of Goldman Demo",
+          "cover": "https://cdn2.steamgriddb.com/grid/ef78cf01082710045e6bb775b35b53e1.png",
+          "gameplay": "",
+          "year": "",
+          "platform": "Демки",
+          "comment": "Похоже на платформер метроидвании. Демка перенасыщена  графикой эффектами, сюжетом, механиками. Разбиратся в этом нет ни какого желания.",
+          "link": "",
+          "completed": false,
+          "status": "planned_no"
+        }
+      ]
+    },
+    {
       "id": "tab_1796902180518",
       "name": "M0lodec",
       "heroBg": "",
@@ -5185,119 +5298,6 @@
           "link": "",
           "completed": true,
           "status": "completed"
-        }
-      ]
-    },
-    {
-      "id": "tab_1797046419523",
-      "name": "Демки",
-      "heroBg": "",
-      "games": [
-        {
-          "name": "Asleep: Act 1 (Demo)",
-          "cover": "https://cdn2.steamgriddb.com/grid/9e87c3e958454e82d837fc49ef3262d7.png",
-          "gameplay": "",
-          "year": "2023",
-          "platform": "Демки",
-          "comment": "Атмосфера есть, Рус перевод отдельный. Может быть расмотреть на прохождение",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Disciples: Liberation (Demo)",
-          "cover": "https://cdn2.steamgriddb.com/grid/f5046dcc937826f24ee682e4dc41c931.jpg",
-          "gameplay": "",
-          "year": "2021",
-          "platform": "Демки",
-          "comment": "Выглядит не обычно, под вопросом, стоит сначало пройти классическую  вторую часть",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Scott Pilgrim EX (Demo)",
-          "cover": "https://cdn2.steamgriddb.com/grid/083b4ae2eb6cfaef35af98c4479a6d2e.png",
-          "gameplay": "",
-          "year": "2026",
-          "platform": "Демки",
-          "comment": "Сделали как никетсу, ходишь туда сюда выполняешь задание, дерешься. Не выкупил пока. Хз, маловероятно. если делать нечего будет совсем",
-          "link": "",
-          "completed": false,
-          "status": "planned_no"
-        },
-        {
-          "name": "FINAL FANTASY XVI (Demo)",
-          "cover": "https://cdn2.steamgriddb.com/grid/818efb7d312c7baa2a0af45c3c959837.png",
-          "gameplay": "",
-          "year": "2023",
-          "platform": "Демки",
-          "comment": "Заблокировали скачиваение демки, нельзя поставить со стима",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Clair Obscur: Expedition 33 (Demo)",
-          "cover": "https://cdn2.steamgriddb.com/grid/e7fff0c2739cf86c8aa5559eefe74220.png",
-          "gameplay": "",
-          "year": "2025",
-          "platform": "Демки",
-          "comment": "Выглядит спорно, По видео артефакты на rx570",
-          "link": "",
-          "completed": false,
-          "status": "planned_no"
-        },
-        {
-          "name": "CODE VEIN II (Demo)",
-          "cover": "https://cdn2.steamgriddb.com/grid/019ecf2a40279128480882a2e588d8e4.png",
-          "gameplay": "",
-          "year": "2026",
-          "platform": "Демки",
-          "comment": "Выглядит как говно, аниме, мишанные отзывы, первая часть даже лучше выглядит",
-          "link": "",
-          "completed": false,
-          "status": "planned_no"
-        },
-        {
-          "name": "Wo Long: Fallen Dynasty (Demo)",
-          "cover": "https://cdn2.steamgriddb.com/grid/77f2de998d291ded2573171c666b5565.jpg",
-          "gameplay": "",
-          "year": "2023",
-          "platform": "Демки",
-          "comment": "Выглядит еще хуже неоха, боссы не интересные боевка хуже, стили остнованные на боевых искуствах. Играть не хочется, устаревшая игра.",
-          "link": "",
-          "completed": false,
-          "status": "planned_no"
-        },
-        {
-          "name": "Nioh 3 Demo",
-          "cover": "https://cdn2.steamgriddb.com/grid/ff780b55451f6516ccb007d9fe237e02.png",
-          "gameplay": "",
-          "year": "2026",
-          "platform": "Демки",
-          "comment": "Боссы норм, но японская тематика не заходит, артефакты, открытый мир для соулслайка очень спорно",
-          "link": "",
-          "completed": false
-        },
-        {
-          "name": "Ghostrunner Demo",
-          "cover": "https://cdn2.steamgriddb.com/grid/ad16c88d17870c1cbf2b00d416d82fde.png",
-          "gameplay": "",
-          "year": "2020",
-          "platform": "Демки",
-          "comment": "Не зацепило. Механики Mirror’s Edge в Киберпанк стилистике, идет хорошо, быстрая динамина. Не захотелось играть",
-          "link": "",
-          "completed": false,
-          "status": "planned_no"
-        },
-        {
-          "name": "The Eternal Life of Goldman Demo",
-          "cover": "https://cdn2.steamgriddb.com/grid/ef78cf01082710045e6bb775b35b53e1.png",
-          "gameplay": "",
-          "year": "",
-          "platform": "Демки",
-          "comment": "Похоже на платформер метроидвании. Демка перенасыщена  графикой эффектами, сюжетом, механиками. Разбиратся в этом нет ни какого желания.",
-          "link": "",
-          "completed": false,
-          "status": "planned_no"
         }
       ]
     },
