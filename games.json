@@ -5256,7 +5256,8 @@
           "platform": "Др. концовки/длс",
           "comment": "Пройти DLC и Пантеоны",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "replay"
         }
       ]
     }
