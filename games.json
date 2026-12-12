@@ -5316,7 +5316,8 @@
           "platform": "Демки",
           "comment": "Заблокировали скачиваение демки, нельзя поставить со стима",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "planned_no"
         },
         {
           "name": "Clair Obscur: Expedition 33 (Demo)",
