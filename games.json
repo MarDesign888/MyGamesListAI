@@ -5484,7 +5484,8 @@
           "platform": "Демки",
           "comment": "Игра похожа на ии. Играется криво и не понятно, Перевода местами нет, управление кривое, выйти даже нормально нельзя.",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "planned_no"
         },
         {
           "name": "The 9th Dragon Demo",
