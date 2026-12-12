@@ -5360,7 +5360,8 @@
           "platform": "Демки",
           "comment": "Боссы норм, но японская тематика не заходит, артефакты, открытый мир для соулслайка очень спорно",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "planned_no"
         },
         {
           "name": "Ghostrunner Demo",
