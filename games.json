@@ -5187,6 +5187,23 @@
           "status": "completed"
         }
       ]
+    },
+    {
+      "id": "tab_1797041806053",
+      "name": "Др. концовки/длс",
+      "heroBg": "",
+      "games": [
+        {
+          "name": "PRAGMATA",
+          "cover": "https://placehold.co/600x900/1b2838/ff6b6b?text=No+Cover",
+          "gameplay": "",
+          "year": "",
+          "platform": "Др. концовки/длс",
+          "comment": "",
+          "link": "",
+          "completed": false
+        }
+      ]
     }
   ],
   "navLinks": [
