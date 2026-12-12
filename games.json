@@ -5336,7 +5336,8 @@
           "platform": "Демки",
           "comment": "Выглядит как говно, аниме, мишанные отзывы, первая часть даже лучше выглядит",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "planned_no"
         }
       ]
     }
