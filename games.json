@@ -5258,6 +5258,17 @@
           "link": "",
           "completed": false,
           "status": "replay"
+        },
+        {
+          "name": "Batman: Arkham Knight",
+          "cover": "img/cover/batman-arkham-knight-000a8e.webp",
+          "gameplay": "img/gameplay/batman-arkham-knight-e934c8.webp",
+          "year": "2015",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false,
+          "status": "none"
         }
       ]
     }
