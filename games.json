@@ -5494,7 +5494,8 @@
           "platform": "Демки",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "planned_no"
         }
       ]
     }
