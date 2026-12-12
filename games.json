@@ -5349,6 +5349,16 @@
           "comment": "Выглядит еще хуже неоха, боссы не интересные боевка хуже, стили остнованные на боевых искуствах. Играть не хочется, устаревшая игра.",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Nioh 3 Demo",
+          "cover": "https://cdn2.steamgriddb.com/grid/ff780b55451f6516ccb007d9fe237e02.png",
+          "gameplay": "",
+          "year": "2026",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
