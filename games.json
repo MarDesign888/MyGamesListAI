@@ -5402,6 +5402,16 @@
           "comment": "Что-то не понятное и сложное, явно не сейчас, потом можно попробовать демку еще раз.",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Syberia - The World Before",
+          "cover": "https://cdn2.steamgriddb.com/grid/4bbab414bbc774437300738d81cc9ccc.png",
+          "gameplay": "",
+          "year": "2022",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
