@@ -5505,7 +5505,8 @@
           "platform": "Демки",
           "comment": "Вроде похожа на ии. чилово играется, демки хватило больше не хочется. Заходелось в  сюжетную дейв дайвер пойти",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "planned_no"
         },
         {
           "name": "Moomin: Midsummer Madness",
