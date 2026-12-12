@@ -5435,6 +5435,16 @@
           "link": "",
           "completed": true,
           "status": "completed"
+        },
+        {
+          "name": "Stronghold 4 Demo",
+          "cover": "https://cdn2.steamgriddb.com/grid/f4c9b739126de95687ceecf2ac6637c4.png",
+          "gameplay": "",
+          "year": "2008",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
