@@ -5326,7 +5326,8 @@
           "platform": "Демки",
           "comment": "Выглядит спорно, По видео артефакты на rx570",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "planned_no"
         },
         {
           "name": "CODE VEIN II",
