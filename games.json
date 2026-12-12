@@ -5203,17 +5203,6 @@
           "link": "",
           "completed": false,
           "status": "none"
-        },
-        {
-          "name": "Bloodborne",
-          "cover": "img/cover/bloodborne-942692.webp",
-          "gameplay": "img/gameplay/bloodborne-038c65.webp",
-          "year": "2015",
-          "platform": "PS4",
-          "comment": "Пройдти чаши (по гайду)",
-          "link": "",
-          "completed": false,
-          "status": "none"
         }
       ]
     }
