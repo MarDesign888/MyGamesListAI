@@ -5233,6 +5233,16 @@
           "comment": "Пройти DLC",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "PRAGMATA",
+          "cover": "https://cdn2.steamgriddb.com/grid/2c655140a81f8a27d57576e3bf76fb90.png",
+          "gameplay": "",
+          "year": "2026",
+          "platform": "Др. концовки/длс",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
