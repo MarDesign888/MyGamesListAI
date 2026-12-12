@@ -5339,6 +5339,16 @@
           "link": "",
           "completed": false,
           "status": "planned_no"
+        },
+        {
+          "name": "Wo Long: Fallen Dynasty",
+          "cover": "https://cdn2.steamgriddb.com/grid/77f2de998d291ded2573171c666b5565.jpg",
+          "gameplay": "",
+          "year": "2023",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
