@@ -5192,7 +5192,19 @@
       "id": "tab_1797041806053",
       "name": "Др. концовки/длс",
       "heroBg": "",
-      "games": []
+      "games": [
+        {
+          "name": "Bloodborne",
+          "cover": "img/cover/bloodborne-942692.webp",
+          "gameplay": "img/gameplay/bloodborne-038c65.webp",
+          "year": "2015",
+          "platform": "PS4",
+          "comment": "",
+          "link": "",
+          "completed": false,
+          "status": "none"
+        }
+      ]
     }
   ],
   "navLinks": [
