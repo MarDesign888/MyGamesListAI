@@ -5317,6 +5317,16 @@
           "comment": "Заблокировали скачиваение демки, нельзя поставить со стима",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Clair Obscur: Expedition 33",
+          "cover": "https://cdn2.steamgriddb.com/grid/e7fff0c2739cf86c8aa5559eefe74220.png",
+          "gameplay": "",
+          "year": "2025",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
