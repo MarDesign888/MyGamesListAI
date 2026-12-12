@@ -5223,7 +5223,8 @@
           "platform": "PC",
           "comment": "Пройти другие концовки. 1/3",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "replay"
         },
         {
           "name": "Hollow Knight Silksong",
