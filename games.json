@@ -3962,7 +3962,8 @@
           "year": "2015",
           "platform": "Серия NFS",
           "comment": "",
-          "completed": false
+          "completed": false,
+          "status": "replay"
         },
         {
           "name": "Need For Speed (2015)",
