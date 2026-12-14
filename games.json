@@ -3493,7 +3493,7 @@
       "games": [
         {
           "name": "Fallout",
-          "cover": "https://cdn2.steamgriddb.com/grid/838b5a042f1761ef0b5981585a0a7f38.png",
+          "cover": "img/cover/fallout-06e27a.webp",
           "year": "2008",
           "platform": "Семейная группа",
           "comment": "",
@@ -3501,7 +3501,7 @@
         },
         {
           "name": "Fallout 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/5609571bd6572cdb562cea3562df8b83.png",
+          "cover": "img/cover/fallout-2-5cb40a.webp",
           "year": "1998",
           "platform": "Семейная группа",
           "comment": "",
@@ -3514,11 +3514,11 @@
           "platform": "Семейная группа",
           "comment": "",
           "completed": false,
-          "gameplay": "https://newcdn.igromania.ru/editor/images/19/5759aff8-e299-4bab-bd21-43645390f86e.jpg"
+          "gameplay": "img/gameplay/fallout-4-857adb.webp"
         },
         {
           "name": "Fallout Tactics: Brotherhood of Steel",
-          "cover": "https://cdn2.steamgriddb.com/grid/59d669b722b6fe9f492c5d7ec134f63e.png",
+          "cover": "img/cover/fallout-tactics-brotherhood-of-steel-6b946f.webp",
           "year": "2001",
           "platform": "Семейная группа",
           "comment": "",
@@ -3526,7 +3526,7 @@
         },
         {
           "name": "Fallout New Vegas",
-          "cover": "https://cdn2.steamgriddb.com/grid/0088f68f9e771f24b774dce80886fc25.png",
+          "cover": "img/cover/fallout-new-vegas-d6b217.webp",
           "year": "2010",
           "platform": "Семейная группа",
           "comment": "",
@@ -3534,7 +3534,7 @@
         },
         {
           "name": "Darkwood",
-          "cover": "https://cdn2.steamgriddb.com/grid/ec4bc13eae49a9ea0d83deeb4ebd5127.png",
+          "cover": "img/cover/darkwood-a60935.webp",
           "year": "2017",
           "platform": "Семейная группа",
           "comment": "",
@@ -3542,7 +3542,7 @@
         },
         {
           "name": "Half-Life Alyx",
-          "cover": "https://cdn2.steamgriddb.com/grid/980c9d1c2752a29a8cdc5669b9e22e6f.png",
+          "cover": "img/cover/half-life-alyx-50ce9f.webp",
           "year": "2020",
           "platform": "Семейная группа",
           "comment": "",
@@ -3550,7 +3550,7 @@
         },
         {
           "name": "HITMAN 2016",
-          "cover": "https://cdn2.steamgriddb.com/grid/94b4f1c7033b10801cd7696329c5d15d.png",
+          "cover": "img/cover/hitman-2016-a43d9b.webp",
           "year": "2016",
           "platform": "Семейная группа",
           "comment": "",
@@ -3558,7 +3558,7 @@
         },
         {
           "name": "HITMAN 2",
-          "cover": "https://cdn2.steamgriddb.com/grid/4d516fbc2b9e8863f443f3a58b9da44f.png",
+          "cover": "img/cover/hitman-2-59f48c.webp",
           "year": "2018",
           "platform": "Семейная группа",
           "comment": "",
@@ -3566,7 +3566,7 @@
         },
         {
           "name": "Shadow Tactics: Blades of the Shogun",
-          "cover": "https://cdn2.steamgriddb.com/grid/602452081f39ae918b5aabcacd29719b.jpg",
+          "cover": "img/cover/shadow-tactics-blades-of-the-shogun-c89bb6.webp",
           "year": "2016",
           "platform": "Семейная группа",
           "comment": "",
@@ -3574,7 +3574,7 @@
         },
         {
           "name": "Risen 3",
-          "cover": "https://cdn2.steamgriddb.com/grid/9484d3d801e7a0c0cbf0db0f64fbfabe.png",
+          "cover": "img/cover/risen-3-c4ef8f.webp",
           "year": "2014",
           "platform": "Семейная группа",
           "comment": "",
@@ -3582,7 +3582,7 @@
         },
         {
           "name": "The Binding of Isaac: Rebirth",
-          "cover": "https://cdn2.steamgriddb.com/grid/6dc83d2991a673298f4804a5ba075e16.png",
+          "cover": "img/cover/the-binding-of-isaac-rebirth-27cdd7.webp",
           "year": "2014",
           "platform": "Семейная группа",
           "comment": "",
@@ -3590,16 +3590,16 @@
         },
         {
           "name": "This War of Mine",
-          "cover": "https://avatars.mds.yandex.net/i?id=552120cdad2b6f23d9b0de10499063cf4bc8eda4-5235709-images-thumbs&n=13",
+          "cover": "img/cover/this-war-of-mine-09eddf.webp",
           "year": "2014",
           "platform": "Семейная группа",
           "comment": "",
           "completed": false,
-          "gameplay": "https://chameleon-games.ru/images/cms/data/img_product/this_war_of_mine/this_war_of_mine_screenshot_4.webp"
+          "gameplay": "img/gameplay/this-war-of-mine-0ef3f0.webp"
         },
         {
           "name": "Tom Clancy's Rainbow Six® Vegas",
-          "cover": "https://cdn2.steamgriddb.com/grid/6385db535c50d5bfe89bee1e5dd7cedb.png",
+          "cover": "img/cover/tom-clancy-s-rainbow-six-vegas-c5b777.webp",
           "year": "2006",
           "platform": "Семейная группа",
           "comment": "",
@@ -3607,7 +3607,7 @@
         }
       ],
       "name": "Семейная группа",
-      "heroBg": "https://cdn2.steamgriddb.com/hero_thumb/1accdd0ee4cf7775f311ee228d73d074.jpg"
+      "heroBg": "img/hero/semeynaya-gruppa-218255.webp"
     },
     {
       "id": "tab_1796892664487",
