@@ -5270,6 +5270,15 @@
           "link": "",
           "completed": false,
           "status": "replay"
+        },
+        {
+          "name": "Titan Quest: Ultimate Edition",
+          "cover": "img/cover/titan-quest-ultimate-edition-d82139.webp",
+          "year": "2007",
+          "platform": "Пк порты на андроид",
+          "comment": "",
+          "completed": false,
+          "gameplay": "img/gameplay/titan-quest-ultimate-edition-eda42f.webp"
         }
       ]
     },
