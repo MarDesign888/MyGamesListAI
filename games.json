@@ -4115,6 +4115,16 @@
           "comment": "",
           "completed": false,
           "gameplay": "img/gameplay/in-the-valley-of-gods-7c3c5b.webp"
+        },
+        {
+          "name": "The Concrete Sutra #1",
+          "cover": "https://placehold.co/600x900/1e1e1e/ff5555?text=No%20Grid",
+          "gameplay": "",
+          "year": "2027",
+          "platform": "Ожидаемые",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     },
