@@ -2503,6 +2503,248 @@
       ]
     },
     {
+      "id": "tab_1796551490039",
+      "title": "Серия NFS",
+      "games": [
+        {
+          "name": "The Need for Speed (1994)",
+          "cover": "img/cover/the-need-for-speed-1994-f2ce53.webp",
+          "year": "1996",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed II (1997)",
+          "cover": "img/cover/need-for-speed-ii-1997-c810df.webp",
+          "year": "1997",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed III: Hot Pursuit (1998)",
+          "cover": "img/cover/need-for-speed-iii-hot-pursuit-1998-366403.webp",
+          "year": "1998",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: High Stakes (1999)",
+          "cover": "img/cover/need-for-speed-high-stakes-1999-fcd1e9.webp",
+          "year": "1999",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: Porsche Unleashed (2000)",
+          "cover": "img/cover/need-for-speed-porsche-unleashed-2000-35862e.webp",
+          "year": "2000",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: Hot Pursuit 2 (2002)",
+          "cover": "img/cover/need-for-speed-hot-pursuit-2-2002-483770.webp",
+          "year": "2002",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: Underground (2003)",
+          "cover": "img/cover/need-for-speed-underground-2003-187cdb.webp",
+          "year": "2003",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": true
+        },
+        {
+          "name": "Need For Speed: Underground 2 (2004)",
+          "cover": "img/cover/need-for-speed-underground-2-2004-053b65.webp",
+          "year": "2004",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": true
+        },
+        {
+          "name": "Need for Speed: Underground Rivals (2005)",
+          "cover": "img/cover/need-for-speed-underground-rivals-2005-937207.webp",
+          "year": "2005",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: Most Wanted (2005)",
+          "cover": "img/cover/need-for-speed-most-wanted-2005-631596.webp",
+          "year": "2012",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need for Speed: Most Wanted 5-1-0 (2005) PSP",
+          "cover": "img/cover/need-for-speed-most-wanted-5-1-0-2005-psp-adb64e.webp",
+          "year": "2005",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: Carbon (2006)",
+          "cover": "img/cover/need-for-speed-carbon-2006-d533f6.webp",
+          "year": "2006",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need for Speed: Carbon Own the City (2006) PSP",
+          "cover": "img/cover/need-for-speed-carbon-own-the-city-2006-psp-0e5f02.webp",
+          "year": "2006",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: ProStreet (2007)",
+          "cover": "img/cover/need-for-speed-prostreet-2007-4ad95d.webp",
+          "year": "2007",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: Undercover (2008)",
+          "cover": "img/cover/need-for-speed-undercover-2008-b671e3.webp",
+          "year": "2008",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: Shift (2009)",
+          "cover": "img/cover/need-for-speed-shift-2009-eb3610.webp",
+          "year": "2009",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: Nitro (2009)",
+          "cover": "img/cover/need-for-speed-nitro-2009-c76ef5.webp",
+          "year": "2009",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: World (2010)",
+          "cover": "img/cover/need-for-speed-world-2010-f7533b.webp",
+          "year": "2010",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: Hot Pursuit (2010)",
+          "cover": "img/cover/need-for-speed-hot-pursuit-2010-cb33c0.webp",
+          "year": "2010",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": true
+        },
+        {
+          "name": "Need For Speed: Shift 2 – Unleashed (2011)",
+          "cover": "img/cover/need-for-speed-shift-2-unleashed-2011-8dc0ff.webp",
+          "year": "2009",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need For Speed: The Run (2011)",
+          "cover": "img/cover/need-for-speed-the-run-2011-696d58.webp",
+          "year": "2011",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": true
+        },
+        {
+          "name": "Need For Speed: Most Wanted (2012)",
+          "cover": "img/cover/need-for-speed-most-wanted-2012-82fcfa.webp",
+          "year": "2012",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": true,
+          "status": "completed"
+        },
+        {
+          "name": "Need for Speed Rivals (2013)",
+          "cover": "img/cover/need-for-speed-rivals-2013-9bada9.webp",
+          "year": "2013",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": true
+        },
+        {
+          "name": "Need for Speed: No Limits (2014) Андроид",
+          "cover": "img/cover/need-for-speed-no-limits-2014-android-02d90a.webp",
+          "year": "2015",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false,
+          "status": "replay"
+        },
+        {
+          "name": "Need For Speed (2015)",
+          "cover": "img/cover/need-for-speed-2015-77b5d6.webp",
+          "year": "2015",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need for Speed Payback (2017)",
+          "cover": "img/cover/need-for-speed-payback-2017-6e1b2d.webp",
+          "year": "2017",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": true
+        },
+        {
+          "name": "Need for Speed: Edge (2017)",
+          "cover": "img/cover/need-for-speed-edge-2017-8112a2.webp",
+          "year": "2017",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Need for Speed Heat (2019)",
+          "cover": "img/cover/need-for-speed-heat-2019-ab7fc9.webp",
+          "year": "2019",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": true
+        },
+        {
+          "name": "Need for Speed Unbound (2022)",
+          "cover": "img/cover/need-for-speed-unbound-2022-3e3a60.webp",
+          "year": "2022",
+          "platform": "Серия NFS",
+          "comment": "",
+          "completed": true
+        }
+      ],
+      "name": "NFS",
+      "heroBg": "img/hero/nfs-02e277.webp"
+    },
+    {
       "id": "tab_1796554840211",
       "title": "Желаемое стим",
       "games": [
@@ -3628,248 +3870,6 @@
       ],
       "name": "Желаемое",
       "heroBg": "img/hero/zhelaemoe-6f9d5d.webp"
-    },
-    {
-      "id": "tab_1796551490039",
-      "title": "Серия NFS",
-      "games": [
-        {
-          "name": "The Need for Speed (1994)",
-          "cover": "img/cover/the-need-for-speed-1994-f2ce53.webp",
-          "year": "1996",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed II (1997)",
-          "cover": "img/cover/need-for-speed-ii-1997-c810df.webp",
-          "year": "1997",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed III: Hot Pursuit (1998)",
-          "cover": "img/cover/need-for-speed-iii-hot-pursuit-1998-366403.webp",
-          "year": "1998",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: High Stakes (1999)",
-          "cover": "img/cover/need-for-speed-high-stakes-1999-fcd1e9.webp",
-          "year": "1999",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: Porsche Unleashed (2000)",
-          "cover": "img/cover/need-for-speed-porsche-unleashed-2000-35862e.webp",
-          "year": "2000",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: Hot Pursuit 2 (2002)",
-          "cover": "img/cover/need-for-speed-hot-pursuit-2-2002-483770.webp",
-          "year": "2002",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: Underground (2003)",
-          "cover": "img/cover/need-for-speed-underground-2003-187cdb.webp",
-          "year": "2003",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": true
-        },
-        {
-          "name": "Need For Speed: Underground 2 (2004)",
-          "cover": "img/cover/need-for-speed-underground-2-2004-053b65.webp",
-          "year": "2004",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": true
-        },
-        {
-          "name": "Need for Speed: Underground Rivals (2005)",
-          "cover": "img/cover/need-for-speed-underground-rivals-2005-937207.webp",
-          "year": "2005",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: Most Wanted (2005)",
-          "cover": "img/cover/need-for-speed-most-wanted-2005-631596.webp",
-          "year": "2012",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need for Speed: Most Wanted 5-1-0 (2005) PSP",
-          "cover": "img/cover/need-for-speed-most-wanted-5-1-0-2005-psp-adb64e.webp",
-          "year": "2005",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: Carbon (2006)",
-          "cover": "img/cover/need-for-speed-carbon-2006-d533f6.webp",
-          "year": "2006",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need for Speed: Carbon Own the City (2006) PSP",
-          "cover": "img/cover/need-for-speed-carbon-own-the-city-2006-psp-0e5f02.webp",
-          "year": "2006",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: ProStreet (2007)",
-          "cover": "img/cover/need-for-speed-prostreet-2007-4ad95d.webp",
-          "year": "2007",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: Undercover (2008)",
-          "cover": "img/cover/need-for-speed-undercover-2008-b671e3.webp",
-          "year": "2008",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: Shift (2009)",
-          "cover": "img/cover/need-for-speed-shift-2009-eb3610.webp",
-          "year": "2009",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: Nitro (2009)",
-          "cover": "img/cover/need-for-speed-nitro-2009-c76ef5.webp",
-          "year": "2009",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: World (2010)",
-          "cover": "img/cover/need-for-speed-world-2010-f7533b.webp",
-          "year": "2010",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: Hot Pursuit (2010)",
-          "cover": "img/cover/need-for-speed-hot-pursuit-2010-cb33c0.webp",
-          "year": "2010",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": true
-        },
-        {
-          "name": "Need For Speed: Shift 2 – Unleashed (2011)",
-          "cover": "img/cover/need-for-speed-shift-2-unleashed-2011-8dc0ff.webp",
-          "year": "2009",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need For Speed: The Run (2011)",
-          "cover": "img/cover/need-for-speed-the-run-2011-696d58.webp",
-          "year": "2011",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": true
-        },
-        {
-          "name": "Need For Speed: Most Wanted (2012)",
-          "cover": "img/cover/need-for-speed-most-wanted-2012-82fcfa.webp",
-          "year": "2012",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": true,
-          "status": "completed"
-        },
-        {
-          "name": "Need for Speed Rivals (2013)",
-          "cover": "img/cover/need-for-speed-rivals-2013-9bada9.webp",
-          "year": "2013",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": true
-        },
-        {
-          "name": "Need for Speed: No Limits (2014) Андроид",
-          "cover": "img/cover/need-for-speed-no-limits-2014-android-02d90a.webp",
-          "year": "2015",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false,
-          "status": "replay"
-        },
-        {
-          "name": "Need For Speed (2015)",
-          "cover": "img/cover/need-for-speed-2015-77b5d6.webp",
-          "year": "2015",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need for Speed Payback (2017)",
-          "cover": "img/cover/need-for-speed-payback-2017-6e1b2d.webp",
-          "year": "2017",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": true
-        },
-        {
-          "name": "Need for Speed: Edge (2017)",
-          "cover": "img/cover/need-for-speed-edge-2017-8112a2.webp",
-          "year": "2017",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Need for Speed Heat (2019)",
-          "cover": "img/cover/need-for-speed-heat-2019-ab7fc9.webp",
-          "year": "2019",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": true
-        },
-        {
-          "name": "Need for Speed Unbound (2022)",
-          "cover": "img/cover/need-for-speed-unbound-2022-3e3a60.webp",
-          "year": "2022",
-          "platform": "Серия NFS",
-          "comment": "",
-          "completed": true
-        }
-      ],
-      "name": "NFS",
-      "heroBg": "img/hero/nfs-02e277.webp"
     },
     {
       "id": "tab_1796562949385",
