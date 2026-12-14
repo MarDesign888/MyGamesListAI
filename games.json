@@ -3929,7 +3929,8 @@
           "year": "2012",
           "platform": "Серия NFS",
           "comment": "",
-          "completed": false
+          "completed": true,
+          "status": "completed"
         },
         {
           "name": "Need for Speed Rivals (2013)",
