@@ -2911,6 +2911,128 @@
       "heroBg": "img/hero/zhelaemoe-6f9d5d.webp"
     },
     {
+      "id": "tab_1796562949385",
+      "title": "Семейная группа",
+      "games": [
+        {
+          "name": "Fallout",
+          "cover": "img/cover/fallout-06e27a.webp",
+          "year": "2008",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Fallout 2",
+          "cover": "img/cover/fallout-2-5cb40a.webp",
+          "year": "1998",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Fallout 4",
+          "cover": "img/cover/fallout-4-a601f8.webp",
+          "year": "2015",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false,
+          "gameplay": "img/gameplay/fallout-4-857adb.webp"
+        },
+        {
+          "name": "Fallout Tactics: Brotherhood of Steel",
+          "cover": "img/cover/fallout-tactics-brotherhood-of-steel-6b946f.webp",
+          "year": "2001",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Fallout New Vegas",
+          "cover": "img/cover/fallout-new-vegas-d6b217.webp",
+          "year": "2010",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Darkwood",
+          "cover": "img/cover/darkwood-a60935.webp",
+          "year": "2017",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Half-Life Alyx",
+          "cover": "img/cover/half-life-alyx-50ce9f.webp",
+          "year": "2020",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "HITMAN 2016",
+          "cover": "img/cover/hitman-2016-a43d9b.webp",
+          "year": "2016",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "HITMAN 2",
+          "cover": "img/cover/hitman-2-59f48c.webp",
+          "year": "2018",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Shadow Tactics: Blades of the Shogun",
+          "cover": "img/cover/shadow-tactics-blades-of-the-shogun-c89bb6.webp",
+          "year": "2016",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "Risen 3",
+          "cover": "img/cover/risen-3-c4ef8f.webp",
+          "year": "2014",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "The Binding of Isaac: Rebirth",
+          "cover": "img/cover/the-binding-of-isaac-rebirth-27cdd7.webp",
+          "year": "2014",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        },
+        {
+          "name": "This War of Mine",
+          "cover": "img/cover/this-war-of-mine-09eddf.webp",
+          "year": "2014",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false,
+          "gameplay": "img/gameplay/this-war-of-mine-0ef3f0.webp"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six® Vegas",
+          "cover": "img/cover/tom-clancy-s-rainbow-six-vegas-c5b777.webp",
+          "year": "2006",
+          "platform": "Семейная группа",
+          "comment": "",
+          "completed": false
+        }
+      ],
+      "name": "Семейная группа",
+      "heroBg": "img/hero/semeynaya-gruppa-218255.webp"
+    },
+    {
       "id": "tab_1796714673734",
       "name": "Batman",
       "heroBg": "https://avatars.mds.yandex.net/get-mpic/11483862/2a0000019493271a012b9ba460965667103a/orig",
@@ -3486,128 +3608,6 @@
           "completed": false
         }
       ]
-    },
-    {
-      "id": "tab_1796562949385",
-      "title": "Семейная группа",
-      "games": [
-        {
-          "name": "Fallout",
-          "cover": "img/cover/fallout-06e27a.webp",
-          "year": "2008",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Fallout 2",
-          "cover": "img/cover/fallout-2-5cb40a.webp",
-          "year": "1998",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Fallout 4",
-          "cover": "img/cover/fallout-4-a601f8.webp",
-          "year": "2015",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false,
-          "gameplay": "img/gameplay/fallout-4-857adb.webp"
-        },
-        {
-          "name": "Fallout Tactics: Brotherhood of Steel",
-          "cover": "img/cover/fallout-tactics-brotherhood-of-steel-6b946f.webp",
-          "year": "2001",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Fallout New Vegas",
-          "cover": "img/cover/fallout-new-vegas-d6b217.webp",
-          "year": "2010",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Darkwood",
-          "cover": "img/cover/darkwood-a60935.webp",
-          "year": "2017",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Half-Life Alyx",
-          "cover": "img/cover/half-life-alyx-50ce9f.webp",
-          "year": "2020",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "HITMAN 2016",
-          "cover": "img/cover/hitman-2016-a43d9b.webp",
-          "year": "2016",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "HITMAN 2",
-          "cover": "img/cover/hitman-2-59f48c.webp",
-          "year": "2018",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Shadow Tactics: Blades of the Shogun",
-          "cover": "img/cover/shadow-tactics-blades-of-the-shogun-c89bb6.webp",
-          "year": "2016",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "Risen 3",
-          "cover": "img/cover/risen-3-c4ef8f.webp",
-          "year": "2014",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "The Binding of Isaac: Rebirth",
-          "cover": "img/cover/the-binding-of-isaac-rebirth-27cdd7.webp",
-          "year": "2014",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        },
-        {
-          "name": "This War of Mine",
-          "cover": "img/cover/this-war-of-mine-09eddf.webp",
-          "year": "2014",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false,
-          "gameplay": "img/gameplay/this-war-of-mine-0ef3f0.webp"
-        },
-        {
-          "name": "Tom Clancy's Rainbow Six® Vegas",
-          "cover": "img/cover/tom-clancy-s-rainbow-six-vegas-c5b777.webp",
-          "year": "2006",
-          "platform": "Семейная группа",
-          "comment": "",
-          "completed": false
-        }
-      ],
-      "name": "Семейная группа",
-      "heroBg": "img/hero/semeynaya-gruppa-218255.webp"
     },
     {
       "id": "tab_1796892664487",
