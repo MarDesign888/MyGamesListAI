@@ -5290,7 +5290,8 @@
           "platform": "Др. концовки/длс",
           "comment": "Пройти DLC",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "replay"
         }
       ]
     },
