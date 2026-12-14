@@ -2768,8 +2768,8 @@
           "year": "2018",
           "platform": "Желаемое стим",
           "comment": "",
-          "completed": false,
-          "status": "replay",
+          "completed": true,
+          "status": "completed",
           "gameplay": "img/gameplay/crosscode-cc431b.webp"
         },
         {
