@@ -5301,7 +5301,8 @@
           "platform": "Др. концовки/длс",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "replay"
         }
       ]
     },
