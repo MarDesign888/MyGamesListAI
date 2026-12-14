@@ -5220,7 +5220,7 @@
         {
           "name": "Darksiders 2",
           "cover": "img/cover/darksiders-2-ec0af6.webp",
-          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388410/ss_d83482df47786aa0de2dee2fcf764cf55afef26b.1920x1080.jpg?t=1754079066",
+          "gameplay": "img/gameplay/darksiders-2-957efd.webp",
           "year": "2015",
           "platform": "Др. концовки/длс",
           "comment": "Пройти 3 длс. 1/3",
@@ -5231,7 +5231,7 @@
         {
           "name": "Order of the Sinking Star",
           "cover": "img/cover/order-of-the-sinking-star-ab1684.webp",
-          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/499170/83564b7964dad6bc5eee3ca901b0c889c4b913b9/ss_83564b7964dad6bc5eee3ca901b0c889c4b913b9.1920x1080.jpg?t=1796021125",
+          "gameplay": "img/gameplay/order-of-the-sinking-star-633fda.webp",
           "year": "2019",
           "platform": "PC",
           "comment": "Пройти другие концовки. 1/3",
@@ -5242,7 +5242,7 @@
         {
           "name": "Hollow Knight Silksong",
           "cover": "img/cover/hollow-knight-silksong-35a0c4.webp",
-          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/09ccaa6c16f158f9df8298feb5d196098506a028/ss_09ccaa6c16f158f9df8298feb5d196098506a028.1920x1080.jpg?t=1797001238",
+          "gameplay": "img/gameplay/hollow-knight-silksong-e0afbb.webp",
           "year": "2025",
           "platform": "Др. концовки/длс",
           "comment": "Sea of Sorrow DLC + Секретный босс",
@@ -5253,7 +5253,7 @@
         {
           "name": "PRAGMATA",
           "cover": "img/cover/pragmata-3ec2d8.webp",
-          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/5b6a007e52e0b2d4a36b74736ea2fa416830bf6f/ss_5b6a007e52e0b2d4a36b74736ea2fa416830bf6f.1920x1080.jpg?t=1791454600",
+          "gameplay": "img/gameplay/pragmata-cb45f2.webp",
           "year": "2026",
           "platform": "Др. концовки/длс",
           "comment": "Пройти на плохую концовку, игнорирую Диану 2/3",
@@ -5264,7 +5264,7 @@
         {
           "name": "Hollow Knight: Godmaster",
           "cover": "img/cover/hollow-knight-godmaster-540708.webp",
-          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/ss_d5b6edd94e77ba6db31c44d8a3c09d807ab27751.1920x1080.jpg?t=1776125684",
+          "gameplay": "img/gameplay/hollow-knight-godmaster-7c37a6.webp",
           "year": "2018",
           "platform": "Др. концовки/длс",
           "comment": "Пройти DLC и Пантеоны",
@@ -5295,8 +5295,8 @@
         },
         {
           "name": "To the Moon",
-          "cover": "https://cdn2.steamgriddb.com/grid/2c439bc245533a95d51329968b9b26be.png",
-          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/206440/ss_23b844b452cacfaaef177f78f99793ae527bb273.1920x1080.jpg?t=1792212569",
+          "cover": "img/cover/to-the-moon-37dfa0.webp",
+          "gameplay": "img/gameplay/to-the-moon-2e4638.webp",
           "year": "2011",
           "platform": "Др. концовки/длс",
           "comment": "Пройти DLC",
@@ -5306,8 +5306,8 @@
         },
         {
           "name": "Celeste",
-          "cover": "https://cdn2.steamgriddb.com/grid/074aed57c243ae7020971ca7c9fe0f29.png",
-          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/ss_03bfe6bd5ddac7f747c8d2aa1a4f82cfd53c6dcb.1920x1080.jpg?t=1714089525",
+          "cover": "img/cover/celeste-97348d.webp",
+          "gameplay": "img/gameplay/celeste-ffd65b.webp",
           "year": "2018",
           "platform": "Др. концовки/длс",
           "comment": "10 глава DLC",
@@ -5317,8 +5317,8 @@
         },
         {
           "name": "Scott Pilgrim vs. the World: The Game",
-          "cover": "https://cdn2.steamgriddb.com/grid/fbfddde34e12fb3f4c579e1501f00db9.png",
-          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215260/ss_c41f739d1e6c9e3de6aed9711b9adaa920b8ad30.1920x1080.jpg?t=1777993684",
+          "cover": "img/cover/scott-pilgrim-vs-the-world-the-game-f124ba.webp",
+          "gameplay": "img/gameplay/scott-pilgrim-vs-the-world-the-game-4e40ea.webp",
           "year": "2010",
           "platform": "Др. концовки и длс",
           "comment": "",
