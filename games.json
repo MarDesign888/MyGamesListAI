@@ -5279,7 +5279,8 @@
           "platform": "Пк порты на андроид",
           "comment": "На других сложностях",
           "completed": false,
-          "gameplay": "img/gameplay/titan-quest-ultimate-edition-eda42f.webp"
+          "gameplay": "img/gameplay/titan-quest-ultimate-edition-eda42f.webp",
+          "status": "replay"
         }
       ]
     },
