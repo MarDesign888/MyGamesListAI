@@ -892,8 +892,9 @@
           "year": "2007",
           "platform": "Пк порты на андроид",
           "comment": "",
-          "completed": false,
-          "gameplay": "img/gameplay/titan-quest-ultimate-edition-eda42f.webp"
+          "completed": true,
+          "gameplay": "img/gameplay/titan-quest-ultimate-edition-eda42f.webp",
+          "status": "completed"
         },
         {
           "name": "Life is Strange",
