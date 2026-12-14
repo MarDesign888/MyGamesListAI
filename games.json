@@ -5577,6 +5577,16 @@
           "link": "",
           "completed": false,
           "status": "planned_no"
+        },
+        {
+          "name": "Silver Pines",
+          "cover": "https://cdn2.steamgriddb.com/grid/199cea4e1477cc6185076773ab1dd637.png",
+          "gameplay": "",
+          "year": "2026",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
