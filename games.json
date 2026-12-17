@@ -5411,7 +5411,7 @@
         {
           "name": "Nioh 3 Demo",
           "cover": "img/cover/nioh-3-demo-e9ff63.webp",
-          "gameplay": "https://avatars.mds.yandex.net/i?id=d2eca949c086e6040ac70c465ba24438_l-7457232-images-thumbs&n=13",
+          "gameplay": "img/gameplay/nioh-3-demo-3f2ecd.webp",
           "year": "2026",
           "platform": "Демки",
           "comment": "Боссы норм, но японская тематика не заходит, артефакты, открытый мир для соулслайка очень спорно",
@@ -5422,7 +5422,7 @@
         {
           "name": "Ghostrunner Demo",
           "cover": "img/cover/ghostrunner-demo-fdc916.webp",
-          "gameplay": "https://i.ytimg.com/vi/CfH0bXq79TA/maxresdefault.jpg",
+          "gameplay": "img/gameplay/ghostrunner-demo-4324aa.webp",
           "year": "2020",
           "platform": "Демки",
           "comment": "Не зацепило. Механики Mirror’s Edge в Киберпанк стилистике, идет хорошо, быстрая динамина. Не захотелось играть",
@@ -5433,7 +5433,7 @@
         {
           "name": "The Eternal Life of Goldman Demo",
           "cover": "img/cover/the-eternal-life-of-goldman-demo-7b719e.webp",
-          "gameplay": "https://vkplay.ru/pre_0x736_resize/hotbox/content_files/UgcStories/2024/09/06/a1c02bb2918e41ac80cdee053788bf24.png?quality=85&format=jpeg",
+          "gameplay": "img/gameplay/the-eternal-life-of-goldman-demo-c6e165.webp",
           "year": "",
           "platform": "Демки",
           "comment": "Похоже на платформер метроидвании. Демка перенасыщена  графикой эффектами, сюжетом, механиками. Разбиратся в этом нет ни какого желания.",
@@ -5444,7 +5444,7 @@
         {
           "name": "Oddworld Soulstorm Enhanced Edition Demo",
           "cover": "img/cover/oddworld-soulstorm-enhanced-edition-demo-2116e3.webp",
-          "gameplay": "https://pristavkitut.ru/upload/iblock/726/726e5488acdd56a388adec0287271fdd.png",
+          "gameplay": "img/gameplay/oddworld-soulstorm-enhanced-edition-demo-dd317d.webp",
           "year": "2022",
           "platform": "Демки",
           "comment": "Прикольно, затягивает. Как будто бы игра не сначало и надо играть в предыдешие части. ИИ пишет что это ремейк второй части с доп уровнями. Выходало 2 основные части и 2 дополонительные и 2 ремейка основных частей",
@@ -5454,7 +5454,7 @@
         {
           "name": "Wildfire Demo",
           "cover": "img/cover/wildfire-demo-01c6bc.webp",
-          "gameplay": "https://www.nintendoworldreport.com/media/55620/1/16.jpg",
+          "gameplay": "img/gameplay/wildfire-demo-7773af.webp",
           "year": "2020",
           "platform": "Демки",
           "comment": "Что-то не понятное и сложное, явно не сейчас, потом можно попробовать демку еще раз.",
@@ -5464,7 +5464,7 @@
         {
           "name": "Syberia - The World Before Demo",
           "cover": "img/cover/syberia-the-world-before-demo-5eddb4.webp",
-          "gameplay": "https://cubiq.ru/wp-content/uploads/2022/02/picture-3-19.jpeg",
+          "gameplay": "img/gameplay/syberia-the-world-before-demo-1abb85.webp",
           "year": "2022",
           "platform": "Демки",
           "comment": "Квест с осенним вайбом, похож на женский квест, Игра тоже не первая часть, начинается с середины. Начинается головокружение, стоит играть в окне. Настроения под эту игру сейчас нет",
@@ -5474,7 +5474,7 @@
         {
           "name": "Shadow Gambit The Cursed Crew Demo",
           "cover": "img/cover/shadow-gambit-the-cursed-crew-demo-261825.webp",
-          "gameplay": "https://vkplay.ru/pre_0x736_resize/hotbox/content_files/Stories/2023/06/06/21ece006068f46749ffd8386ea936682.jpg?quality=85",
+          "gameplay": "img/gameplay/shadow-gambit-the-cursed-crew-demo-68b38b.webp",
           "year": "2023",
           "platform": "Демки",
           "comment": "Прикольно, затягивает, надо настроение под стратегии и поискать русскую озвучку, если есть, можно пройти если захочется современный командовс",
@@ -5484,7 +5484,7 @@
         {
           "name": "Neon Inferno Demo",
           "cover": "img/cover/neon-inferno-demo-b919f2.webp",
-          "gameplay": "https://yandex-images.clstorage.net/GZ9c9O332/eee681-lB6D2/sgv9qzpIZyionP0HZAYipXVr7dwrilZb7Wf_AOvbFvk-9YA9nIeoh-5AH4fKSPZqzn6fA0-GiRCqRTFPhOKU84Yuua86eCe5jA08I1UG8nFFqoj4y86je01nfwYYPFTOPTI2fyvwalMrwMq3-5mCDo3tOzHt0BxGnrYje0K3QoZA2s0ZLvplqBzfnEV2xCED5_nOqEtc9KrK8FkVSl12jJ5DtZ2qk9jyiREa5JkdIV_87K9Av1Dslt_kgCvwlpK0s9iOmG_oVQscL64GtNUAo3SZ7qgbP_bp65CIxUk8Vk4v82YtOeGa46jQirYK3SNe7g4uo2_y7vethmDZkFbg1bOZXvtuuBVZr389hqcVE0AXOdwbed92mSswGocIT3eMTEB1zonQmxG4shnnmy4SvJ0sr9INEv0VHnTTa6MXkDexO1z47grUOr6trzTEpRGTZ9ocuGlO9YnroIqnu78HrOzjZb4pc8mTqfN55Ph_sb6OvB2jv5Hd9y0UU8vjV3Omsxt-qn8IF5ruPQ9lxVVzwVepjLjonAZayaDKlTv_Z8xeoWWeqXP5sivgagfZjBHun5weUL8CnAaMRkHYwdSBxLPZbhieiFfZ_IwcNVa3MYCFGf2ICw73SxuxehZ6v1avX-KnHcoByBOI0gnmum_gPZwNTnHOA94GDkawGQJ0kwTzWzybj_jlKB4NTeUWJrBS18n-WpgftIqqEJtUq352rx6h5BypMmvyO6L7lSu-w59ujN0jbbKeF3-24vkBhrAEUWpOOX7rpwu-7X_mhKYRMpWZrKhKPdZa-dLpFNrdBUyMotUOugH5E5li2GW5jDPM7AzdUJyxPeS9tuEKwYVClrJb3gq8OobLHD3eV1V3EHCnu93oS77Gqdsje2SrXHf_frOkXPsiyJP5c7pmCL0xr77cLkA-s60mD-dh60PloeUyykx5frhFeM9_fJVWl_OTtSlNm4s_havaAipmY",
+          "gameplay": "img/gameplay/neon-inferno-demo-43e95f.webp",
           "year": "2025",
           "platform": "Демки",
           "comment": "- Прикольная индюшка с новыми механиками, затягивает, есть аркадный режим, не знаю столит ли в него играть",
@@ -5495,7 +5495,7 @@
         {
           "name": "Stronghold 4 Demo",
           "cover": "img/cover/stronghold-4-demo-dab722.webp",
-          "gameplay": "https://i.ytimg.com/vi/ABa8V8u6gcM/maxresdefault.jpg",
+          "gameplay": "img/gameplay/stronghold-4-demo-223c38.webp",
           "year": "2008",
           "platform": "Демки",
           "comment": "Слишком наворочено, выглядит как та самая олдскульная игра. Может быт одну часть пройти если захочется и в конце списка, возможно будет хардкор, перед этим лучше будет классические стратегии попроходить такие как эпоха империй, старкрафт 2,",
@@ -5506,7 +5506,7 @@
         {
           "name": "Deer & Boy Demo",
           "cover": "img/cover/deer-boy-demo-3ef2c1.webp",
-          "gameplay": "https://i.ytimg.com/vi/2ihdmH9yr54/maxresdefault.jpg",
+          "gameplay": "img/gameplay/deer-boy-demo-a64945.webp",
           "year": "2021",
           "platform": "Демки",
           "comment": "Играется вроде ни чего, лучше чем выглядит, если нечего будет проходить то ради прикола можно и это, и если будет не долгая",
@@ -5516,7 +5516,7 @@
         {
           "name": "Sekiro: Shadows Die Twice Demo",
           "cover": "img/cover/sekiro-shadows-die-twice-demo-083692.webp",
-          "gameplay": "https://i.ytimg.com/vi/jLBqEaz04r4/maxresdefault.jpg",
+          "gameplay": "img/gameplay/sekiro-shadows-die-twice-demo-8acdfb.webp",
           "year": "2019",
           "platform": "Демки",
           "comment": "Выглядит просто , но на управлении и ощущения выглядит как игра FromSoftware, да японская тематика не заходит, но поиграть вроде можно , минималситично затягивает, где-то близко к онимуше. Не уверен что сейчас хочу пройти, но потом под настроение может заходется, огра может даст толчек к другим играм японской тематике (Сомнительно, но окей)",
@@ -5526,7 +5526,7 @@
         {
           "name": "Onimusha: Way of the Sword",
           "cover": "img/cover/onimusha-way-of-the-sword-480df2.webp",
-          "gameplay": "https://i.ytimg.com/vi/be4o4tz-27E/maxresdefault.jpg",
+          "gameplay": "img/gameplay/onimusha-way-of-the-sword-c31dbd.webp",
           "year": "2026",
           "platform": "Демки",
           "comment": "Игра от капком, Не досоулс, недослешер, приколюченческая игра, играется норм, но японская тематрика. Если не во что будет играть можно и поиграть.",
@@ -5536,7 +5536,7 @@
         {
           "name": "Football Story Demo",
           "cover": "img/cover/football-story-demo-92cfe5.webp",
-          "gameplay": "https://coop-land.ru/uploads/posts/2021-05/1621947753_6.jpg",
+          "gameplay": "img/gameplay/football-story-demo-ff0d6e.webp",
           "year": "2020",
           "platform": "Демки",
           "comment": "Игра похожа на ии. Играется криво и не понятно, Перевода местами нет, управление кривое, выйти даже нормально нельзя.",
@@ -5547,7 +5547,7 @@
         {
           "name": "The 9th Dragon Demo",
           "cover": "img/cover/the-9th-dragon-demo-883a1b.webp",
-          "gameplay": "https://cdn.shazoo.ru/857033_2WlD1VS_ss-d31d939b7c1c7d55a7cedf74689f643e6b75464d1920x1080.jpg",
+          "gameplay": "img/gameplay/the-9th-dragon-demo-f6ede2.webp",
           "year": "",
           "platform": "Демки",
           "comment": "Глаза вытикают по началу. Оптимизация хромает. Настроек толком нет, 9 фпс",
@@ -5558,7 +5558,7 @@
         {
           "name": "Seaside Wash Demo",
           "cover": "img/cover/seaside-wash-demo-7418b4.webp",
-          "gameplay": "https://cimg.kgl-systems.io/camion/files/famitsu/77764/a799bad5a3b514f096e69bbc4a7896cd9.jpg?x=1280",
+          "gameplay": "img/gameplay/seaside-wash-demo-637956.webp",
           "year": "",
           "platform": "Демки",
           "comment": "Вроде похожа на ии. чилово играется, демки хватило больше не хочется. Заходелось в  сюжетную дейв дайвер пойти",
@@ -5569,7 +5569,7 @@
         {
           "name": "Moomin: Midsummer Madness",
           "cover": "img/cover/moomin-midsummer-madness-ad61da.webp",
-          "gameplay": "https://yandex-images.clstorage.net/GZ9c9O332/eee681-lB6D2/sgv9qzpIZyionP0HZAYipXVr7dwrilZb7WcvZY6ec8kOkNANrMf9p_6AH5LvnXYPuzvvVjqm6TC6pTFPhOK044Y-ib9qeCe5jA08I1UG8nFFqoj4y86je01nfwYYPFTOPTI2fyvwalMrwMq3-5mCDo3tOzHt0BxGnrYje0K3QoZA2s0ZLvplqBzfnEV2xCED5_nOqEtc9KrK8FkVSl12jJ5DtZ2qk9jyiREa5JkdIV_87K9Av1Dslt_kgCvwlpK0s9iOmG_oVQscL64GtNUAo3SZ7qgbP_bp65CIxUk8Vk4v82YtOeGa46jQirYK3SNe7g4uo2_y7vethmDZkFbg1bOZXvtuuBVZr389hqcVE0AXOdwbed92mSswGocIT3eMTEB1zonQmxG4shnnmy4SvJ0sr9INEv0VHnTTa6MXkDexO1z47grUOr6trzTEpRGTZ9ocuGlO9YnroIqnu78HrOzjZb4pc8mTqfN55Ph_sb6OvB2jv5Hd9y0UU8vjV3Omsxt-qn8IF5ruPQ9lxVVzwVepjLjonAZayaDKlTv_Z8xeoWWeqXP5sivgagfZjBHun5weUL8CnAaMRkHYwdSBxLPZbhieiFfZ_IwcNVa3MYCFGf2ICw73SxuxehZ6v1avX-KnHcoByBOI0gnmum_gPZwNTnHOA94GDkawGQJ0kwTzWzybj_jlKB4NTeUWJrBS18n-WpgftIqqEJtUq352rx6h5BypMmvyO6L7lSu-w59ujN0jbbKeF3-24vkBhrAEUWpOOX7rpwu-7X_mhKYRMpWZrKhKPdZa-dLpFNrdBUyMotUOugH5E5li2GW5jDPM7AzdUJyxPeS9tuEKwYVClrJb3gq8OobLHD3eV1V3EHCnu93oS77Gqdsje2SrXHf_frOkXPsiyJP5c7pmCL0xr77cLkA-s60mD-dh60PloeUyykx5frhFeM9_fJVWl_OTtSlNm4s_havaAipmY",
+          "gameplay": "img/gameplay/moomin-midsummer-madness-8c745f.webp",
           "year": "2026",
           "platform": "Демки",
           "comment": "Не фанат мультика, игра сделана хорошо, не кажется что ии. Под настроение или заказать стримерам на сабдни",
@@ -5580,7 +5580,7 @@
         {
           "name": "Croak",
           "cover": "img/cover/croak-9247c0.webp",
-          "gameplay": "https://avatars.mds.yandex.net/i?id=bd6bb5f61c2b1a3d142acee5e68261be_l-5884257-images-thumbs&n=13",
+          "gameplay": "img/gameplay/croak-859d40.webp",
           "year": "",
           "platform": "Демки",
           "comment": "Селеста с новыми механиками, возможно будет хардкордная на сбор всех монеток. Выглядит красиво, механики не привычны, Хайпа возвожно не будет, поэтому воздержусь от прохождения данной игры",
@@ -5591,7 +5591,7 @@
         {
           "name": "DungeonBox Demo",
           "cover": "img/cover/dungeonbox-demo-4b86b4.webp",
-          "gameplay": "https://avatars.mds.yandex.net/i?id=9330751aefcfd1873dbebe6c1628d0f735418b5c-5220949-images-thumbs&n=13",
+          "gameplay": "img/gameplay/dungeonbox-demo-c615a7.webp",
           "year": "2025",
           "platform": "Демки",
           "comment": "Нет друзей. Протестировать не получилось",
@@ -5601,7 +5601,7 @@
         },
         {
           "name": "Silver Pines",
-          "cover": "https://cdn2.steamgriddb.com/grid/199cea4e1477cc6185076773ab1dd637.png",
+          "cover": "img/cover/silver-pines-a5d4f4.webp",
           "gameplay": "",
           "year": "2026",
           "platform": "Демки",
