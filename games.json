@@ -5323,7 +5323,8 @@
           "platform": "Др. концовки и длс",
           "comment": "",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "replay"
         }
       ]
     },
@@ -5335,7 +5336,7 @@
         {
           "name": "Asleep: Act 1 Demo",
           "cover": "img/cover/asleep-act-1-demo-5a116a.webp",
-          "gameplay": "https://avatars.mds.yandex.net/get-mpic/20689913/pic97841102a0107b4e869a74b9977add6a/orig",
+          "gameplay": "img/gameplay/asleep-act-1-demo-0f26dd.webp",
           "year": "2023",
           "platform": "Демки",
           "comment": "Атмосфера есть, Рус перевод отдельный. Может быть расмотреть на прохождение",
@@ -5345,7 +5346,7 @@
         {
           "name": "Disciples: Liberation Demo",
           "cover": "img/cover/disciples-liberation-demo-24b837.webp",
-          "gameplay": "https://avatars.mds.yandex.net/i?id=bc86b5afc018a55e3bef40b536bda758_l-5499599-images-thumbs&n=13",
+          "gameplay": "img/gameplay/disciples-liberation-demo-b4f0c7.webp",
           "year": "2021",
           "platform": "Демки",
           "comment": "Выглядит не обычно, под вопросом, стоит сначало пройти классическую  вторую часть",
@@ -5355,7 +5356,7 @@
         {
           "name": "Scott Pilgrim EX Demo",
           "cover": "img/cover/scott-pilgrim-ex-demo-3ce95f.webp",
-          "gameplay": "https://i.ytimg.com/vi/-Aa7Xj1Jd1M/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgQihFMA8=&amp;rs=AOn4CLA9afF9WbUUzvmPJoAWgw0hzP9Ncw",
+          "gameplay": "img/gameplay/scott-pilgrim-ex-demo-aaf772.webp",
           "year": "2026",
           "platform": "Демки",
           "comment": "Сделали как никетсу, ходишь туда сюда выполняешь задание, дерешься. Не выкупил пока. Хз, маловероятно. если делать нечего будет совсем",
@@ -5366,7 +5367,7 @@
         {
           "name": "FINAL FANTASY XVI (Demo)",
           "cover": "img/cover/final-fantasy-xvi-demo-b26dbb.webp",
-          "gameplay": "https://i.ytimg.com/vi/Vc062NxjNrc/maxresdefault.jpg",
+          "gameplay": "img/gameplay/final-fantasy-xvi-demo-be7883.webp",
           "year": "2023",
           "platform": "Демки",
           "comment": "Заблокировали скачиваение демки, нельзя поставить со стима",
@@ -5377,7 +5378,7 @@
         {
           "name": "Clair Obscur: Expedition 33 Demo",
           "cover": "img/cover/clair-obscur-expedition-33-demo-a117df.webp",
-          "gameplay": "https://i.ytimg.com/vi/w7YtmVSvKs4/maxresdefault.jpg",
+          "gameplay": "img/gameplay/clair-obscur-expedition-33-demo-5beee0.webp",
           "year": "2025",
           "platform": "Демки",
           "comment": "Выглядит спорно, По видео артефакты на rx570",
@@ -5388,7 +5389,7 @@
         {
           "name": "CODE VEIN II Demo",
           "cover": "img/cover/code-vein-ii-demo-1391df.webp",
-          "gameplay": "https://gamegpu.com/images/1_2026/GAMES/CODE_VEIN_II_Demo/cach/cv2d_7_gpu.webp",
+          "gameplay": "img/gameplay/code-vein-ii-demo-7bd6c3.webp",
           "year": "2026",
           "platform": "Демки",
           "comment": "Выглядит как говно, аниме, мишанные отзывы, первая часть даже лучше выглядит",
@@ -5399,7 +5400,7 @@
         {
           "name": "Wo Long: Fallen Dynasty Demo",
           "cover": "img/cover/wo-long-fallen-dynasty-demo-b6dba0.webp",
-          "gameplay": "https://avatars.mds.yandex.net/i?id=cc6cae1d2a7d6d335211bb1ec228948698156d8f-10806386-images-thumbs&ref=rim&n=33&w=391&h=220",
+          "gameplay": "img/gameplay/wo-long-fallen-dynasty-demo-7233ff.webp",
           "year": "2023",
           "platform": "Демки",
           "comment": "Выглядит еще хуже неоха, боссы не интересные боевка хуже, стили остнованные на боевых искуствах. Играть не хочется, устаревшая игра.",
