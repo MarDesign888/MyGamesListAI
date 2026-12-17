@@ -5620,16 +5620,6 @@
           "status": "planned_no"
         },
         {
-          "name": "Silver Pines",
-          "cover": "img/cover/silver-pines-a5d4f4.webp",
-          "gameplay": "img/gameplay/silver-pines-65ba34.webp",
-          "year": "2026",
-          "platform": "Демки",
-          "comment": "Нет демки, но игра под вопросом. как и Asleep: Act 1 Demo",
-          "link": "",
-          "completed": false
-        },
-        {
           "name": "Made by Hand Demo",
           "cover": "img/cover/made-by-hand-a416c8.webp",
           "gameplay": "img/gameplay/made-by-hand-ce272a.webp",
