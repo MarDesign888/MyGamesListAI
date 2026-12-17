@@ -5612,7 +5612,7 @@
         {
           "name": "Silver Pines",
           "cover": "img/cover/silver-pines-a5d4f4.webp",
-          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2333000/3ab713a4a26d907522067941ecff9376bd5e7401/ss_3ab713a4a26d907522067941ecff9376bd5e7401.1920x1080.jpg?t=1793974979",
+          "gameplay": "img/gameplay/silver-pines-65ba34.webp",
           "year": "2026",
           "platform": "Демки",
           "comment": "Нет демки, но игра под вопросом. как и Asleep: Act 1 Demo",
@@ -5621,8 +5621,8 @@
         },
         {
           "name": "Made by Hand",
-          "cover": "https://shared.steamstatic.com/store_item_assets/steam/apps/4915290/c98741370695c7f12c3d973028a76a4fb48519a0/library_capsule_2x.jpg?t=1791533179",
-          "gameplay": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4915290/e727d0f84f1ae627b16760a9a8997b1cfe9df32a/ss_e727d0f84f1ae627b16760a9a8997b1cfe9df32a.1920x1080.jpg?t=1791545049",
+          "cover": "img/cover/made-by-hand-a416c8.webp",
+          "gameplay": "img/gameplay/made-by-hand-ce272a.webp",
           "year": "",
           "platform": "Демки",
           "comment": "Идея прикольно, но кривой нейросвоп",
