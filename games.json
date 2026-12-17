@@ -5618,6 +5618,16 @@
           "comment": "Нет демки, но игра под вопросом. как и Asleep: Act 1 Demo",
           "link": "",
           "completed": false
+        },
+        {
+          "name": "Made by Hand",
+          "cover": "https://placehold.co/600x900/1e1e1e/ff5555?text=No%20Grid",
+          "gameplay": "",
+          "year": "",
+          "platform": "Демки",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
