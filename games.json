@@ -5627,7 +5627,8 @@
           "platform": "Демки",
           "comment": "Идея прикольно, но кривой нейросвоп",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "planned_no"
         }
       ]
     }
