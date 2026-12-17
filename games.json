@@ -3866,6 +3866,16 @@
           "comment": "",
           "completed": false,
           "gameplay": "img/gameplay/driver-389f8e.webp"
+        },
+        {
+          "name": "Silver Pines",
+          "cover": "img/cover/silver-pines-a5d4f4.webp",
+          "gameplay": "img/gameplay/silver-pines-65ba34.webp",
+          "year": "2026",
+          "platform": "Демки",
+          "comment": "Нет демки, но игра под вопросом. как и Asleep: Act 1 Demo",
+          "link": "",
+          "completed": false
         }
       ],
       "name": "Желаемое",
