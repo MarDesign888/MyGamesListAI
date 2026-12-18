@@ -5354,7 +5354,8 @@
           "platform": "Др. концовки и длс",
           "comment": "На вторую концовку без смертей",
           "link": "",
-          "completed": false
+          "completed": false,
+          "status": "replay"
         }
       ]
     },
