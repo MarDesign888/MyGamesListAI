@@ -5647,6 +5647,16 @@
           "comment": "",
           "completed": false,
           "gameplay": "img/gameplay/sea-of-stars-sunset-edition-107d4f.webp"
+        },
+        {
+          "name": "Amnesia: The Dark Descent",
+          "cover": "img/cover/amnesia-the-dark-descent-74fa6c.webp",
+          "gameplay": "img/gameplay/amnesia-the-dark-descent-d952f8.webp",
+          "year": "2010",
+          "platform": "Joseph",
+          "comment": "",
+          "link": "",
+          "completed": false
         }
       ]
     }
